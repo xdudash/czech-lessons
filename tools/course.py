@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""Инструмент курса. Только стандартный Python 3.9+.
+"""Инструмент курса. Только стандартный Python 3.9+. Один юнит = один файл = 10 коротких уроков.
 
-  python3 tools/course.py check  [путь|id|юнит]   проверка исходников
-  python3 tools/course.py blind  <юнит|id>        задания без ответов (для слепого решения)
-  python3 tools/course.py compare <юнит|id>       сверка слепых ответов из review/ с ключами
-  python3 tools/course.py status                  что готово по плану
-  python3 tools/course.py plan                    проверка плана, сборка plan/PLAN.md
-  python3 tools/course.py export [A0 A1 ...]      сборка файлов для импорта в dist/
+  python3 tools/course.py next   [N]               следующие N юнитов без файла (по порядку плана)
+  python3 tools/course.py taken  слово, слово      какие слова уже введены и где
+  python3 tools/course.py check  [уровень|юнит]    проверка
+  python3 tools/course.py blind  <юнит>            задания без ответов для слепого решения
+  python3 tools/course.py compare <уровень|юнит>   сверка слепых ответов с ключами
+  python3 tools/course.py status                   что готово
+  python3 tools/course.py export [A0 A1 ...]       сборка файлов для импорта в dist/
 """
 import collections, hashlib, json, random, re, sys, unicodedata
 from pathlib import Path
@@ -26,7 +27,7 @@ CHOICE = {"single_choice", "multiple_select", "dialogue_choose_reply", "natural_
           "hidden_meaning", "real_document", "real_message", "real_schedule"}
 UK_OPTIONS = {"meaning_in_context", "hidden_meaning"}
 TYPED = {"fill_blank", "cloze_text", "correct_error", "transformation"}
-MAX_TYPED = {"A0": 2, "A1": 3, "A2": 4, "B1": 5, "B2": 5, "C1": 5, "C2": 5}
+MAX_TYPED = {"A0": 1, "A1": 2, "A2": 2, "B1": 2, "B2": 3, "C1": 3, "C2": 3}
 SKILL = {"single_choice": ["vocabulary"], "multiple_select": ["vocabulary"], "true_false": ["reading"],
          "true_false_list": ["reading"], "matching": ["vocabulary"], "drag_to_category": ["vocabulary"],
          "dropdown_blank": ["grammar"], "fill_blank": ["grammar", "writing"], "cloze_text": ["grammar", "writing"],
@@ -73,59 +74,50 @@ def braces(s): return re.findall(r"\{([^{}]+)\}", s)
 def brackets(s): return re.findall(r"\[([^\[\]]+)\]", s)
 
 
+PRACTICE = {3, 6, 9, 10}      # уроки без новых слов: закрепление, диалог, жизнь, игра-повторение
+BLIND = {3, 6, 10}            # эти уроки решает вслепую другой агент; в C1-C2 все десять
+HEAVY = {"branching_dialogue", "reading_comprehension", "true_false_list", "word_bank", "cloze_text", "real_menu"}
+REAL = {"real_document", "real_message", "real_schedule", "real_menu"}
+TEXT = {"A0": 120, "A1": 250, "A2": 400, "B1": 600, "B2": 800, "C1": 1000, "C2": 1200}
+SCHOOL = re.compile(r"наголос|приголосн|голосн(ий|і|ого) звук|довг\w+ голосн|абетк|відмінк|відмінок|дієслов|іменник|прикметник|займенник|інфінітив|"
+                    r"родов(ий|ого) |знахідн|давальн|орудн|(чоловіч|жіноч|середн)\w+ р(ід|оду)|однин|множин|суфікс|префікс|закінченн", re.I)
+
+
 def plan():
-    """plan.json и уроки новых юнитов из plan/units/<юнит>.json: список из 10 [название, язык, ситуация]."""
-    P = json.loads((ROOT / "plan/plan.json").read_text("utf-8")); out = {}
-    for u in P["units"]:
-        own = {k: v for k, v in P["lessons"].items() if v["unit"] == u["id"]}; f = ROOT / "plan/units" / f"{u['id']}.json"
-        if not own and f.exists():
-            for i, (t, l, s) in enumerate(json.loads(f.read_text("utf-8")), 1):
-                own[f"{u['id']}-l{i:02d}"] = {"unit": u["id"], "level": u["level"], "title": t, "language": l, "situation": s}
-        out.update(own)
-    P["lessons"] = out
-    return P
+    return json.loads((ROOT / "plan/plan.json").read_text("utf-8"))["units"]
 
 
-def cmd_plan(args):
-    """Проверка плана и сборка plan/PLAN.md."""
-    try: P = plan()
-    except ValueError as e: print("Битый файл в plan/units:", e); return 1
-    bad, seen, langs, empty = [], {}, {}, []
-    md = ["# План чешского курса", "", "Собран командой `python3 tools/course.py plan`. Руками не править.", ""]
-    for u in P["units"]:
-        ls = {k: v for k, v in P["lessons"].items() if v["unit"] == u["id"]}
-        md += [f"## {u['id']}: {u['title']}", ""] + ([f"Содержание: {u['focus']}", ""] if u.get("focus") else [])
-        if not ls: empty.append(u["id"]); md += ["Уроки ещё не расписаны.", ""]; continue
-        if len(ls) != 10: bad.append(f"{u['id']}: уроков {len(ls)}, нужно 10")
-        md += ["| ID | Урок | Язык | Ситуация |", "|---|---|---|---|"]
-        for i, (k, v) in enumerate(ls.items(), 1):
-            t, l = v["title"], v["language"]
-            if not all(isinstance(v[x], str) and v[x].strip() for x in ("title", "language", "situation")): bad.append(f"{k}: пустое поле"); continue
-            if len(t) > 50: bad.append(f"{k}: название длиннее 50 знаков")
-            if norm(t) in seen: bad.append(f"{k}: название уже есть в {seen[norm(t)]}")
-            if norm(l) in langs and not t.startswith("Повторення"): bad.append(f"{k}: тот же языковой материал, что в {langs[norm(l)]}")
-            if i == 10 and not t.startswith("Повторення"): bad.append(f"{k}: десятый урок начинается со слова «Повторення»")
-            seen[norm(t)] = k; langs[norm(l)] = k
-            md.append(f"| `{k}` | {t} | {l} | {v['situation']} |")
-        md.append("")
-    (ROOT / "plan/PLAN.md").write_text("\n".join(md) + "\n", "utf-8")
-    [print("✗", b) for b in bad]
-    print(f"Юнитов {len(P['units'])}, расписано {len(P['units']) - len(empty)}, ошибок {len(bad)}. Первый нерасписанный: {empty[0] if empty else 'нет'}")
-    return 1 if bad else 0
+def unit_file(u): return ROOT / "lessons" / u["level"] / f"{u['id']}.json"
+
+
+def number(L): return int(L["id"][-2:])
+
+
+def is_mix(L): return number(L) in PRACTICE
 
 
 def find(targets):
-    files = sorted((ROOT / "lessons").glob("*/u*/*.json"))
-    if not targets: return files
+    """Юниты плана по уровню или id. Без аргументов: все, у которых есть файл."""
+    P = plan()
+    if not targets: return [u for u in P if unit_file(u).exists()]
     out = []
     for t in targets:
-        p = Path(t)
-        if p.is_file(): out.append(p.resolve())
-        else:
-            hit = [f for f in files if f.stem == t or f.stem.startswith(t + "-") or f.parts[-3].lower() == t.lower()]
-            if not hit: sys.exit(f"Ничего не найдено: {t}")
-            out += hit
+        hit = [u for u in P if t.lower() in (u["id"], u["level"].lower())]
+        if not hit: sys.exit(f"Нет в плане: {t}")
+        got = [u for u in hit if unit_file(u).exists()]
+        if len(hit) == 1 and not got: sys.exit(f"Файла ещё нет: {unit_file(hit[0])}")
+        out += got
     return out
+
+
+def read_unit(u):
+    """Возвращает (уроки с id и level, ошибка)."""
+    D, e = load(unit_file(u))
+    if e: return [], e
+    ls = D.get("lessons") if isinstance(D, dict) else None
+    if not isinstance(ls, list) or not all(isinstance(x, dict) for x in ls): return [], "нужен объект {id, lessons: [...]}"
+    if D.get("id") != u["id"]: return [], f"id должен быть {u['id']}"
+    return [{**x, "id": f"{u['id']}-l{i:02d}", "level": u["level"]} for i, x in enumerate(ls, 1)], None if len(ls) == 10 else f"уроков {len(ls)}, нужно 10"
 
 
 # ---------- сборка в формат приложения ----------
@@ -149,7 +141,8 @@ def build_task(t, lid, n, words):
     ty, eid = t["type"], f"{lid}-ex{n:02d}"
     ex = {"id": eid, "lessonId": lid, "type": ty, "order": n, "instruction": t["instruction"], "skill": SKILL[ty],
           "explanation": t["why"]}
-    ids = [w["id"] for w in words if w["cs"] in t.get("words", [])]
+    body = json.dumps(t, ensure_ascii=False)
+    ids = [w["id"] for w in words if mentions(w["cs"], body)]
     if ids: ex["wordIds"] = ids
     if ty in CHOICE:
         uk = ty in UK_OPTIONS or bool(CYR.search(as_list(t["right"])[0]))
@@ -218,43 +211,40 @@ def build_task(t, lid, n, words):
     return ex
 
 
-def minutes(L):
-    s = 15 * len(L["theory"]) + 5 * len(L["words"]) + 90
-    s += sum(35 if t["type"] in TYPED | {"reading_comprehension", "branching_dialogue", "true_false_list", "word_bank", "real_menu"} else 20 for t in L["tasks"])
-    return max(4, round(s / 60))
+def seconds(L):
+    return 10 + 20 * bool(L.get("tip")) + 8 * len(L["words"]) + sum(35 if t.get("type") in TYPED | HEAVY else 18 for t in L["tasks"])
+
+
+DONE = ["Готово! Ще один крок зроблено.", "Чудово! Ці фрази вже твої.", "Супер! Завтра буде ще легше.", "Молодець! Рухаємось далі."]
 
 
 def build(L, order=0, topic="", nxt=None):
-    lid = L["id"]
+    lid = L["id"]; sec = lid.rsplit("-", 1)[0]
     words = [{"id": f"{lid}-w{i:02d}", **w} for i, w in enumerate(L["words"], 1)]
     W = [{"id": w["id"], "cs": w["cs"], "uk": w["uk"], "exampleCs": w["exCs"], "exampleUk": w["exUk"], "pronunciationUk": w["say"],
-          "level": L["level"], "topic": topic, "lessonId": lid, "tags": [lid[:9], L["level"].lower()]} for w in words]
+          "level": L["level"], "topic": topic, "lessonId": lid, "tags": [sec, L["level"].lower()]} for w in words]
     ex = [build_task(t, lid, i, words) for i, t in enumerate(L["tasks"], 1)]
-    f, m = L["final"], minutes(L)
-    steps = [{"id": f"f{i}", "prompt": s["prompt"], "options": [{k: v for k, v in o.items() if k != "id"} for o in
-              options(s, f"{lid}f{i}", bool(CYR.search(s["right"])))]} for i, s in enumerate(f["steps"], 1)]
-    return {
-        "id": lid, "sectionId": lid[:9], "level": L["level"], "title": L["title"], "description": L["description"], "topic": topic,
-        "order": order, "xpReward": 15, "estimatedMinutes": m, "isPublished": False, "isLocked": False, "intro": L["goal"],
-        "completionMessage": L["done"], "updatedAt": "2026-12-27T00:00:00+01:00", "words": W,
+    m = max(2, round(seconds(L) / 60)); done = DONE[number(L) % len(DONE)]; tip = L.get("tip")
+    B = {
+        "id": lid, "sectionId": sec, "level": L["level"], "title": L["title"], "description": L["goal"], "topic": topic,
+        "order": order, "xpReward": 10, "estimatedMinutes": m, "isPublished": False, "isLocked": False, "intro": L["goal"],
+        "completionMessage": done, "updatedAt": "2026-12-27T00:00:00+01:00", "words": W,
         "startScreen": {"screenType": "lesson_start", "eyebrow": f'{L["level"]} · {topic}', "title": L["title"], "shortDescription": L["goal"],
-                        "outcomes": L["outcomes"], "newWords": [w["cs"] for w in words], "exercisesCount": len(ex), "reward": "+15 XP",
+                        "outcomes": [L["goal"]], "newWords": [w["cs"] for w in words], "exercisesCount": len(ex), "reward": "+10 XP",
                         "estimatedMinutes": m, "button": "Почати урок →"},
-        "theoryScreens": [{"id": f"theory-{i}", "screenType": "theory", "order": i, "title": t["title"], "text": t["text"],
-                           "examples": t["examples"], "shortRule": t["rule"], "button": "Далі →",
-                           **({"commonMistakes": [{"mistake": a, "correct": b} for a, b in t["mistakes"]]} if t.get("mistakes") else {})}
-                          for i, t in enumerate(L["theory"], 1)],
-        # без wordId: иначе приложение теряет подсказку произношения
-        "wordsScreen": {"screenType": "lesson_words", "title": "Нові слова й фрази", "subtitle": "Прочитай кожне слово з прикладом: далі вони будуть у вправах.",
-                        "items": [{"cs": w["cs"], "uk": w["uk"], "pronunciationUk": w["say"], "exampleCs": w["exCs"], "exampleUk": w["exUk"]} for w in words],
-                        "button": "До вправ →"},
+        "theoryScreens": [{"id": "theory-1", "screenType": "theory", "order": 1, "title": tip["title"], "text": tip["text"],
+                           "examples": tip["examples"], "shortRule": tip["rule"], "button": "Далі →"}] if tip else [],
         "exercises": ex,
-        "finalSituation": {"id": "final-situation", "type": "interactive_scenario", "title": f["title"], "description": f["description"],
-                           "steps": steps, "passRequirement": f"{max(1, len(steps) - 1)}/{len(steps)}", "successMessage": "Ситуацію вирішено! " + L["done"]},
-        "resultScreen": {"screenType": "lesson_result", "title": "Урок завершено!", "text": L["done"], "nowYouKnow": L["outcomes"],
-                         "newWordsCount": len(words), "exercisesCompleted": len(ex), "xpReward": 15, "mistakesMessage": "Повторити помилки",
+        "resultScreen": {"screenType": "lesson_result", "title": "Урок завершено!", "text": done,
+                         "nowYouKnow": [f'{w["cs"]}: {w["uk"]}' for w in words] or [L["goal"]],
+                         "newWordsCount": len(words), "exercisesCompleted": len(ex), "xpReward": 10, "mistakesMessage": "Повторити помилки",
                          "buttons": ["Продовжити", "Пройти ще раз", "Повторити помилки"], **({"nextLesson": nxt} if nxt else {})},
         "localization": {"uiLanguages": ["uk"], "targetLanguage": "cs", "fallbackUiLanguage": "uk"}}
+    if words:  # без wordId: иначе приложение теряет подсказку произношения
+        B["wordsScreen"] = {"screenType": "lesson_words", "title": "Нові слова й фрази", "subtitle": "Поглянь на приклади: далі вони будуть у вправах.",
+                            "items": [{"cs": w["cs"], "uk": w["uk"], "pronunciationUk": w["say"], "exampleCs": w["exCs"], "exampleUk": w["exUk"]} for w in words],
+                            "button": "До вправ →"}
+    return B
 
 
 # ---------- проверки ----------
@@ -276,7 +266,7 @@ def mentions(word, text):
     return any(any(h.startswith(p[:max(3, len(p) - 2)]) if len(p) > 3 else h == p for h in hay) for p in big)
 
 
-def check_choice(t, where, E, W, uk_ok=True):
+def check_choice(t, where, E):
     r, w = as_list(t["right"]), t["wrong"]
     al = r + w
     if t.get("type") == "multiple_select":
@@ -287,42 +277,45 @@ def check_choice(t, where, E, W, uk_ok=True):
     if any(re.search(r"усі (варіанти|відповіді)|жоден з", x.lower()) for x in al): E(where, "запрещены «усі варіанти» и «жоден з»")
 
 
-def check(L, file, P, full=True):
-    errs, warns = [], []
+def check(L, earlier=None):
+    """earlier: слова всех предыдущих уроков курса; None, если проверять повторение не нужно."""
+    errs = []
     E = lambda w, m: errs.append(f"{w}: {m}")
-    W = lambda w, m: warns.append(f"{w}: {m}")
-    need = "id level title description goal outcomes done theory words tasks final".split()
-    miss = [k for k in need if k not in L]
-    if miss: return [f"нет полей: {', '.join(miss)}"], []
-    lid, lv = L["id"], L["level"]
-    if lv not in LEVELS: return [f"неизвестный уровень {lv}"], []
-    p = P.get(lid)
-    if full:
-        if file.stem != lid: E("id", "не совпадает с именем файла")
-        if not p: E("id", "нет в plan/plan.json")
-        elif p["level"] != lv: E("level", f"в плане {p['level']}")
-    if not 3 <= len(L["outcomes"]) <= 5: E("outcomes", "нужно 3-5 результатов")
-    lim = 2 if lv == "A0" else 4
-    if not 1 <= len(L["theory"]) <= lim: E("theory", f"нужно 1-{lim} экранов")
-    for i, t in enumerate(L["theory"], 1):
-        for k in ("title", "text", "examples", "rule"):
-            if not t.get(k): E(f"theory {i}", f"нет {k}")
-        if len(t.get("text", "")) > 450: E(f"theory {i}", "текст длиннее 450 знаков, на телефоне это стена")
-        if len(t.get("examples", [])) < 2: E(f"theory {i}", "нужно минимум 2 примера")
-    if not 5 <= len(L["words"]) <= 8: E("words", "нужно 5-8 слов")
-    T = L["tasks"]
-    lo, hi = (10, 12) if lv == "A0" else (12, 15)
-    if not lo <= len(T) <= hi: E("tasks", f"для {lv} нужно {lo}-{hi} заданий, сейчас {len(T)}")
+    miss = [k for k in ("title", "goal", "words", "tasks", "repeat") if k not in L]
+    if miss: return [f"нет полей: {', '.join(miss)}"]
+    extra = set(L) - {"id", "level", "title", "goal", "words", "tasks", "repeat", "tip", "allowSlovak"}
+    if extra: E("урок", f"лишние поля: {', '.join(sorted(extra))}")
+    lv, mix, T = L["level"], is_mix(L), L["tasks"]
+    if not 3 <= len(L["title"]) <= 45: E("title", "3-45 знаков")
+    if not 10 <= len(L["goal"]) <= 110: E("goal", "10-110 знаков: что ученик сможет сделать")
+    if mix and L["words"]: E("words", "в уроках 3, 6, 9, 10 новых слов нет")
+    if not mix and not 4 <= len(L["words"]) <= 6: E("words", "нужно 4-6 новых слов")
+    if not mix and lv in ("A0", "A1", "A2") and not any(" " in w.get("cs", "") for w in L["words"]): E("words", "хотя бы одна готовая фраза, а не только отдельные слова")
+    lo, hi = (7, 9) if mix else (6, 8)
+    if not lo <= len(T) <= hi: E("tasks", f"нужно {lo}-{hi} заданий, сейчас {len(T)}")
     blob = [json.dumps(t, ensure_ascii=False) for t in T]
-    known = {w.get("cs") for w in L["words"]}
+    if L.get("tip"):
+        t = L["tip"]
+        for k in ("title", "text", "examples", "rule"):
+            if not t.get(k): E("tip", f"нет {k}")
+        if len(t.get("text", "")) > 220: E("tip", "текст до 220 знаков")
+        if not 2 <= len(t.get("examples", [])) <= 3: E("tip", "2-3 примера")
     for w in L["words"]:
         c = w.get("cs", "?")
         for k in ("cs", "uk", "say", "exCs", "exUk"):
             if not w.get(k): E(f"слово {c}", f"нет {k}")
-        if re.search(r"[,;/()]", w.get("uk", "")): E(f"слово {c}", "uk: только один перевод, без запятых и скобок (иначе в практике его невозможно ввести)")
+        if re.search(r"[,;/()]", w.get("uk", "")): E(f"слово {c}", "uk: только один перевод, без запятых и скобок")
         if not mentions(c, w.get("exCs", "")): E(f"слово {c}", "примера с этим словом нет")
         n = sum(mentions(c, b) for b in blob)
         if n < 2: E(f"слово {c}", f"встречается в {n} заданиях, нужно минимум 2")
+    need = 6 if mix else 2
+    if earlier is not None:
+        need = min(need, len(earlier))
+        if len(set(L["repeat"])) < need: E("repeat", f"повтори минимум {need} слов из прошлых уроков")
+        for c in L["repeat"]:
+            if norm(c) not in earlier: E("repeat", f"«{c}» раньше не вводилось")
+            elif not any(mentions(c, b) for b in blob): E("repeat", f"«{c}» нет ни в одном задании")
+    if seconds(L) > (330 if lv in ("A0", "A1", "A2") else 390): E("урок", f"слишком длинный: около {round(seconds(L) / 60, 1)} мин. Убери тяжёлое задание")
     typed, seq, longest, choice_n, tf = 0, [], 0, 0, []
     for i, t in enumerate(T, 1):
         ty = t.get("type"); at = f"ex{i:02d} {ty}"
@@ -330,17 +323,15 @@ def check(L, file, P, full=True):
         seq.append(ty)
         if LEVELS.index(lv) < LEVELS.index(MIN_LEVEL[ty]): E(at, f"разрешён только с {MIN_LEVEL[ty]}")
         spec = FIELDS[ty].split(); req = [f for f in spec if f[0] != "?"] + ["instruction", "why"]
-        ok = {f.lstrip("?") for f in spec} | {"type", "instruction", "why", "words"}
+        ok = {f.lstrip("?") for f in spec} | {"type", "instruction", "why"}
         bad = [f for f in req if f not in t or t[f] in ("", [], {}, None)]
         if bad: E(at, f"нет полей: {', '.join(bad)}"); continue
         if set(t) - ok: E(at, f"лишние поля: {', '.join(set(t) - ok)}")
         if not CYR.search(t["instruction"]): E(at, "инструкция должна быть на украинском")
-        if not 15 <= len(t["why"]) <= 260 or not CYR.search(t["why"]): E(at, "why: 15-260 знаков, на украинском, с причиной")
-        for w in t.get("words", []):
-            if w not in known: E(at, f"words: «{w}» нет среди слов урока")
+        if not 10 <= len(t["why"]) <= 160 or not CYR.search(t["why"]): E(at, "why: 10-160 знаков, на украинском")
         typed += ty in TYPED
         if ty in CHOICE:
-            check_choice(t, at, E, W)
+            check_choice(t, at, E)
             if ty != "multiple_select":
                 choice_n += 1; longest += len(as_list(t["right"])[0]) > max(map(len, t["wrong"]))
         if ty in UK_OPTIONS and not CYR.search(as_list(t["right"])[0]): E(at, "варианты должны быть на украинском")
@@ -393,7 +384,7 @@ def check(L, file, P, full=True):
             if not 3 <= len(t["steps"]) <= 5: E(at, "нужно 3-5 шагов")
             for s in t["steps"]:
                 if not all(s.get(k) for k in ("speaker", "cs", "right", "wrong")): E(at, "в шаге нужны speaker, cs, right, wrong"); continue
-                check_choice(s, at, E, W)
+                check_choice(s, at, E)
         if ty == "find_error":
             b = brackets(t["sentence"])
             if len(b) != 1 or b[0].count(">") != 1: E(at, "ровно одна отметка [ошибка>верно]")
@@ -407,31 +398,27 @@ def check(L, file, P, full=True):
             if not 2 <= len(t["questions"]) <= 4: E(at, "нужно 2-4 вопроса")
             for q in t["questions"]:
                 if not all(q.get(k) for k in ("q", "right", "wrong")): E(at, "в вопросе нужны q, right, wrong"); continue
-                check_choice(q, at, E, W)
+                check_choice(q, at, E)
         if ty == "meaning_in_context" and t["target"] not in t["context"]: E(at, "target должен дословно стоять в context")
-        body = t.get("text") if ty in ("reading_comprehension", "true_false_list") else None
-        if body and len(body) > {"A0": 160, "A1": 350, "A2": 600, "B1": 900, "B2": 1200, "C1": 1500, "C2": 1800}[lv]: E(at, "текст слишком длинный для уровня")
+        body = t.get("text") or t.get("body") or t.get("context")
+        if isinstance(body, str) and len(body) > TEXT[lv]: E(at, f"текст слишком длинный для {lv}: до {TEXT[lv]} знаков")
     if typed > MAX_TYPED[lv]: E("tasks", f"набирать руками {typed} раз, для {lv} максимум {MAX_TYPED[lv]}")
-    if typed < 1: E("tasks", "нужно хотя бы одно задание с вводом")
     c = collections.Counter(seq)
     for k, n in c.items():
         if n > 2: E("tasks", f"{k} повторяется {n} раза, максимум 2")
-    if len(c) < 8: E("tasks", f"разных типов {len(c)}, нужно минимум 8")
+    if len(c) < 5: E("tasks", f"разных типов {len(c)}, нужно минимум 5")
+    if sum(c[k] for k in HEAVY) > 2: E("tasks", "длинных заданий максимум 2")
+    if number(L) == 9 and sum(c[k] for k in REAL) < 2: E("tasks", "урок 9 про жизнь: минимум 2 задания real_*")
     for a, b in zip(seq, seq[1:]):
         if a == b: E("tasks", f"два {a} подряд")
     if seq and seq[0] in TYPED: E("tasks", "урок не начинается с ввода: сначала узнавание")
     if choice_n >= 4 and longest / choice_n > 0.6: E("tasks", f"верный вариант самый длинный в {longest} из {choice_n}: ответ угадывается по длине")
     if len(tf) >= 2 and len(set(tf)) == 1: E("tasks", "все true_false с одинаковым ответом")
-    F = L["final"]
-    if not all(F.get(k) for k in ("title", "description", "steps")): E("final", "нужны title, description, steps")
-    else:
-        if not 3 <= len(F["steps"]) <= 4: E("final", "нужно 3-4 шага")
-        for s in F["steps"]:
-            if not all(s.get(k) for k in ("prompt", "right", "wrong")): E("final", "в шаге нужны prompt, right, wrong")
-            else: check_choice(s, "final", E, W)
     allow = {w.lower() for w in L.get("allowSlovak", [])}
     for path, s in strings({k: v for k, v in L.items() if k not in ("id", "level", "allowSlovak")}):
         if path.endswith(".type"): continue
+        if lv[0] != "C" and CYR.search(s) and SCHOOL.search(s) and (lv in ("A0", "A1") or not path.startswith(".tip")):
+            E(path, f"школьный термин «{SCHOOL.search(s).group(0).strip()}»: " + ("в A0-A1 грамматику не называем" if lv in ("A0", "A1") else "только в tip"))
         for w in WORD.findall(s):
             lw = w.lower()
             if CYR.search(w):
@@ -439,7 +426,7 @@ def check(L, file, P, full=True):
                 if re.search(r"[a-zA-Z]", w): E(path, f"латиница внутри кириллицы: «{w}»")
             elif lw not in allow and (lw in SLOVAK or re.search(r"[ľĺŕôä]", lw)): E(path, f"словацкое слово «{w}»")
         if s != s.strip() or "  " in s: E(path, "лишние пробелы")
-    return errs, warns
+    return errs
 
 
 def load(f):
@@ -447,34 +434,68 @@ def load(f):
     except Exception as e: return None, f"битый JSON: {e}"
 
 
+def vocabulary(upto=None):
+    """Все введённые слова по порядку плана: слово -> id урока."""
+    out = {}
+    for u in find([]):
+        if u["id"] == upto: break
+        for L in read_unit(u)[0]:
+            for w in L.get("words", []): out.setdefault(norm(w.get("cs", "")), L["id"])
+    return out
+
+
+def check_units(units):
+    """id юнита -> список ошибок. Повторы слов и заданий ищутся по всему курсу."""
+    want = {u["id"] for u in units}; out = collections.defaultdict(list); earlier, sigs = {}, {}
+    for u in find([]):
+        ls, e = read_unit(u); O = out[u["id"]]
+        if e: O.append(e)
+        seqs, titles, kinds, typed, tips = {}, {}, set(), 0, 0
+        for L in ls:
+            n = L["id"][-3:]
+            try: O += [f"{n} {x}" for x in check(L, earlier)] if u["id"] in want else []
+            except (KeyError, TypeError, IndexError, AttributeError) as x: O.append(f"{n} неверная структура: {type(x).__name__} {x}"); continue
+            q = tuple(t.get("type") for t in L.get("tasks", []))
+            if q in seqs: O.append(f"{n} порядок типов точь-в-точь как в {seqs[q]}")
+            seqs.setdefault(q, n); kinds |= set(q); typed += sum(k in TYPED for k in q); tips += bool(L.get("tip"))
+            if L.get("title") in titles: O.append(f"{n} название как в {titles[L['title']]}")
+            titles[L.get("title")] = n
+            for w in L.get("words", []):
+                c = norm(w.get("cs", ""))
+                if c in earlier: O.append(f"{n} слово «{c}» уже введено в {earlier[c]}: замени новым или поставь в repeat")
+                earlier.setdefault(c, L["id"])
+            for i, t in enumerate(L.get("tasks", []), 1):
+                g = norm(json.dumps({a: b for a, b in t.items() if a not in ("instruction", "why")}, ensure_ascii=False, sort_keys=True))
+                if g in sigs: O.append(f"{n} ex{i:02d}: такое же задание уже есть в {sigs[g]}")
+                sigs.setdefault(g, f"{L['id']} ex{i:02d}")
+        if ls:
+            if len(kinds) < 12: O.append(f"в юните {len(kinds)} типов заданий, нужно минимум 12")
+            lim = {"A0": 2, "A1": 2, "A2": 3}.get(u["level"], 4)
+            if tips > lim: O.append(f"подсказок tip {tips}, для {u['level']} максимум {lim}")
+            if typed < 3: O.append(f"заданий с вводом {typed}, нужно минимум 3 на юнит")
+    return {k: v for k, v in out.items() if k in want}
+
+
 def cmd_check(args):
-    P = plan()["lessons"]; files = find(args); bad = 0
-    want = {str(f.resolve()) for f in files}
-    seqs, owners, sigs = {}, {}, {}
-    out = collections.defaultdict(list)
-    for f in sorted({*(ROOT / "lessons").glob("*/u*/*.json"), *map(Path, files)}, key=lambda x: x.stem):
-        L, e = load(f); k = str(Path(f).resolve())
-        if e: out[k].append(e); continue
-        if "tasks" not in L or "words" not in L: out[k].append("нет tasks или words"); continue
-        try: errs, _ = check(L, Path(f), P, full="lessons" in Path(f).parts)
-        except (KeyError, TypeError, IndexError, AttributeError) as x: errs = [f"неверная структура: {type(x).__name__} {x}"]
-        out[k] += errs
-        q = tuple(t.get("type") for t in L["tasks"])
-        if q in seqs: out[k].append(f"порядок типов точь-в-точь как в {seqs[q]}")
-        seqs.setdefault(q, L["id"])
-        for w in L["words"]:
-            c = norm(w.get("cs", ""))
-            if c in owners: out[k].append(f"слово «{c}» уже введено в {owners[c]}")
-            owners.setdefault(c, L["id"])
-        for i, t in enumerate(L["tasks"], 1):
-            s = norm(json.dumps({a: b for a, b in t.items() if a not in ("instruction", "why", "words")}, ensure_ascii=False, sort_keys=True))
-            if s in sigs: out[k].append(f"ex{i:02d}: такое же задание уже есть в {sigs[s]}")
-            sigs.setdefault(s, f"{L['id']} ex{i:02d}")
-    for k in sorted(want):
-        if out[k]:
-            bad += 1; print(f"\n✗ {Path(k).stem}"); [print("   ", m) for m in out[k]]
-    print(f"\nПроверено: {len(want)}, без ошибок: {len(want) - bad}, с ошибками: {bad}")
+    units = find(args); R = check_units(units); bad = 0
+    for u in units:
+        if R.get(u["id"]): bad += 1; print(f"\n✗ {u['id']}"); [print("   ", m) for m in R[u["id"]]]
+    print(f"\nЮнитов проверено: {len(units)}, без ошибок: {len(units) - bad}, с ошибками: {bad}")
     return 1 if bad else 0
+
+
+def cmd_next(args):
+    todo = [u for u in plan() if not unit_file(u).exists()][:int(args[0]) if args else 1]
+    for u in todo: print(json.dumps(u, ensure_ascii=False))
+    return 0
+
+
+def cmd_taken(args):
+    V = vocabulary()
+    for w in " ".join(args).split(","):
+        w = norm(w)
+        if w: print(f"{w}: {V.get(w, 'свободно')}")
+    return 0
 
 
 def public_task(e):
@@ -522,66 +543,65 @@ def same(k, a):
     return isinstance(a, str) and norm(k) == norm(a)
 
 
-def digest(L): return hashlib.sha256(json.dumps([L["tasks"], L["final"]], ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:12]
+def digest(L): return hashlib.sha256(json.dumps(L["tasks"], ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:12]
 
 
-def cmd_blind(args):
-    if not args: sys.exit("Укажи юнит или id")
-    for f in find(args):
-        L, e = load(f)
-        if e: sys.exit(f"{f}: {e}")
-        print_blind(L)
-    return 0
+def need_blind(L): return number(L) in BLIND or L["level"][0] == "C"
 
 
 def print_blind(L):
     B = build(L); T = {f"ex{x['order']:02d}": public_task(x) for x in B["exercises"]}
-    for i, s in enumerate(B["finalSituation"]["steps"], 1):
-        T[f"f{i}"] = {"type": "final", "prompt": s["prompt"], "situation": L["final"]["description"], "options": [o.get("cs", o.get("text")) for o in s["options"]]}
-    print(json.dumps({"id": L["id"], "digest": digest(L), "tasks": T}, ensure_ascii=False, indent=1))
+    print(json.dumps({"lesson": L["id"][-2:], "digest": digest(L), "tasks": T}, ensure_ascii=False))
 
 
-def compare_one(f):
-    L, e = load(f)
-    return [e] if e else compare_lesson(L, ROOT / "review" / f"{L['id']}.json")
+def cmd_blind(args):
+    if not args: sys.exit("Укажи юнит")
+    for u in find(args):
+        for L in read_unit(u)[0]:
+            if need_blind(L): print_blind(L)
+    return 0
 
 
-def compare_lesson(L, r):
-    if not r.exists(): return ["нет слепого решения в review/"]
-    R, e = load(r)
-    if e: return [e]
-    if R.get("digest") != digest(L): return ["урок изменён после слепого решения: реши заново"]
-    B = build(L); keys = {f"ex{x['order']:02d}": key_of(x) for x in B["exercises"]}
-    for i, s in enumerate(L["final"]["steps"], 1): keys[f"f{i}"] = s["right"] if isinstance(s["right"], str) else s["right"][0]
-    out, A, D = [], R.get("answers", {}), R.get("doubts", {})
-    kinds = {f"ex{x['order']:02d}": x["type"] for x in B["exercises"]}
-    for k, v in keys.items():
-        a = A.get(k)
-        if kinds.get(k) == "multiple_select" and isinstance(a, list): a = sorted(a)
+def compare_lesson(L, R):
+    """R: содержимое файла review для юнита."""
+    r = R.get(L["id"][-2:])
+    if not r: return ["нет слепого решения"]
+    if r.get("digest") != digest(L): return ["урок изменён после слепого решения: реши заново"]
+    out, A, D = [], r.get("answers", {}), r.get("doubts", {})
+    for x in build(L)["exercises"]:
+        k, v = f"ex{x['order']:02d}", key_of(x); a = A.get(k)
+        if x["type"] == "multiple_select" and isinstance(a, list): a = sorted(a)
         if a is None: out.append(f"{k}: нет ответа")
         elif not same(v, a): out.append(f"{k}: ключ {json.dumps(v, ensure_ascii=False)}, решение {json.dumps(a, ensure_ascii=False)}")
         if D.get(k): out.append(f"{k}: сомнение: {D[k]}")
     return out
 
 
+def compare_unit(u, ls=None, folder="", need=need_blind):
+    f = ROOT / "review" / folder / f"{u['id']}.json"
+    R = load(f)[0] or {} if f.exists() else {}
+    return [f"{L['id'][-3:]} {m}" for L in (ls or read_unit(u)[0]) if need(L) for m in compare_lesson(L, R)]
+
+
 def cmd_compare(args):
-    bad = 0; files = find(args)
-    for f in files:
-        o = compare_one(f)
-        if o: bad += 1; print(f"\n✗ {Path(f).stem}"); [print("   ", m) for m in o]
-    print(f"\nСверено: {len(files)}, совпало полностью: {len(files) - bad}")
+    units = find(args); bad = 0
+    for u in units:
+        o = compare_unit(u)
+        if o: bad += 1; print(f"\n✗ {u['id']}"); [print("   ", m) for m in o]
+    print(f"\nЮнитов сверено: {len(units)}, совпало полностью: {len(units) - bad}")
     return 1 if bad else 0
 
 
 def cmd_status(args):
-    P = plan(); have = {f.stem: f for f in find([])}; tot = collections.Counter()
-    for u in P["units"]:
-        ids = [i for i, l in P["lessons"].items() if l["unit"] == u["id"]]
-        w = [i for i in ids if i in have]; r = [i for i in w if not compare_one(have[i])]
-        ids = ids or [""] * 10
-        tot["all"] += len(ids); tot["w"] += len(w); tot["r"] += len(r)
-        print(f'{u["id"]}  написано {len(w):2}/{len(ids)}  решено вслепую {len(r):2}/{len(ids)}  {u["title"]}')
-    print(f'\nВсего: написано {tot["w"]}/{tot["all"]}, решено вслепую {tot["r"]}/{tot["all"]}')
+    P = plan(); R = check_units(find([])); T = collections.Counter(); D = collections.Counter()
+    for u in P:
+        T[u["level"]] += 1
+        if unit_file(u).exists():
+            e = R.get(u["id"], []) + compare_unit(u)
+            if e: print(f"{u['id']}: не готов, замечаний {len(e)}")
+            else: D[u["level"]] += 1
+    for lv in LEVELS: print(f"{lv}: готово {D[lv] * 10} из {T[lv] * 10} уроков")
+    print(f"Всего: {sum(D.values()) * 10} из {len(P) * 10}. Слов введено: {len(vocabulary())}")
     return 0
 
 
@@ -591,25 +611,29 @@ def to_app(o):
     return [to_app(x) for x in o] if isinstance(o, list) else o
 
 
+def write_dist(folder, lv, ready):
+    folder.mkdir(parents=True, exist_ok=True)
+    for old in folder.glob(f"{lv}_*.json"): old.unlink()
+    for k in range(0, len(ready), 100):  # админка принимает до 100 уроков за раз
+        (folder / f"{lv}_{k // 100 + 1:02d}.json").write_text(json.dumps(ready[k:k + 100], ensure_ascii=False), "utf-8")
+
+
 def cmd_export(args):
-    P = plan(); dist = ROOT / "dist"; dist.mkdir(exist_ok=True); order = list(P["lessons"]); units = {u["id"]: u["title"] for u in P["units"]}
+    P = plan(); pos = {u["id"]: i for i, u in enumerate(P)}
     for lv in args or LEVELS:
-        fs = [f for f in find([]) if f.parts[-3] == lv]; ready = []; skipped = []
-        for f in sorted(fs, key=lambda f: order.index(f.stem) if f.stem in order else 10**6):
-            L, e = load(f)
-            try: err = [e] if e else check(L, f, P["lessons"])[0] + compare_one(f)
-            except (KeyError, TypeError, IndexError, AttributeError) as x: err = [str(x)]
-            if err: skipped.append(f.stem); continue
-            i = order.index(L["id"]); n = order[i + 1] if i + 1 < len(order) else None
-            ready.append(to_app(build(L, i + 1, units[P["lessons"][L["id"]]["unit"]], {"id": n, "title": P["lessons"][n]["title"]} if n else None)))
-        for old in dist.glob(f"{lv}_*.json"): old.unlink()
-        for k in range(0, len(ready), 100):  # админка принимает до 100 уроков за раз
-            (dist / f"{lv}_{k // 100 + 1}.json").write_text(json.dumps(ready[k:k + 100], ensure_ascii=False, indent=1), "utf-8")
-        print(f"{lv}: собрано {len(ready)}, не готово {len(skipped)}", *(skipped[:20]))
+        units = [u for u in find([]) if u["level"] == lv]; R = check_units(units); ready, skip = [], []
+        for u in units:
+            if R.get(u["id"]) or compare_unit(u): skip.append(u["id"]); continue
+            ls = read_unit(u)[0]
+            for i, L in enumerate(ls):
+                n = ls[i + 1] if i < 9 else None
+                ready.append(to_app(build(L, pos[u["id"]] * 10 + i + 1, u["title"], {"id": n["id"], "title": n["title"]} if n else None)))
+        write_dist(ROOT / "dist", lv, ready)
+        print(f"{lv}: собрано уроков {len(ready)}, не готовы юниты: {', '.join(skip) or 'нет'}")
     return 0
 
 
 if __name__ == "__main__":
-    cmds = {"check": cmd_check, "blind": cmd_blind, "compare": cmd_compare, "status": cmd_status, "export": cmd_export, "plan": cmd_plan}
+    cmds = {"check": cmd_check, "blind": cmd_blind, "compare": cmd_compare, "status": cmd_status, "export": cmd_export, "next": cmd_next, "taken": cmd_taken}
     if len(sys.argv) < 2 or sys.argv[1] not in cmds: sys.exit(__doc__)
     sys.exit(cmds[sys.argv[1]](sys.argv[2:]))

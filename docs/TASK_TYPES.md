@@ -2,7 +2,7 @@
 
 Каждый пример рабочий: проверен настоящим импортом и проверкой ответов приложения. Поля другие использовать нельзя.
 
-Общие поля любого задания: `type`, `instruction` (украинский), `why` (украинский, причина ответа), `words` (необязательно: какие слова урока тренирует, точно как в `words[].cs`).
+Общие поля любого задания: `type`, `instruction` (украинский), `why` (украинский, 10-160 знаков, как сказал бы друг).
 
 `right` это верный ответ (строка, а для `multiple_select` список), `wrong` это 2-3 неверных. Порядок вариантов перемешивает сборка, буквы a/b/c не писать и в `why` на них не ссылаться.
 
@@ -13,7 +13,7 @@
 Один верный ответ. Значение слова, форма, вывод.
 
 ```json
-{"type": "single_choice", "instruction": "Що означає слово «sleva»?", "right": "знижка", "wrong": ["сливи", "злива"], "why": "Sleva — це знижка: у магазині бачиш «Sleva 30 %». Злива чеською — liják.", "words": ["sleva"]}
+{"type": "single_choice", "instruction": "Що означає слово «sleva»?", "right": "знижка", "wrong": ["сливи", "злива"], "why": "Sleva — це знижка: у магазині бачиш «Sleva 30 %». Злива чеською — liják."}
 ```
 
 ### 2. `multiple_select` (с A0)
@@ -45,7 +45,7 @@
 4-6 пар. Не только перевод: начало и конец фразы, вопрос и ответ, сочетания слов.
 
 ```json
-{"type": "matching", "instruction": "З’єднай початок фрази з кінцем.", "pairs": [["Dám si", "kávu"], ["Jedu", "autobusem"], ["Čekám na", "zastávce"], ["Platím", "kartou"]], "why": "Кожне дієслово має свою пару: dát si kávu, jet autobusem, čekat na zastávce, platit kartou."}
+{"type": "matching", "instruction": "З’єднай початок фрази з кінцем.", "pairs": [["Dám si", "kávu"], ["Jedu", "autobusem"], ["Čekám na", "zastávce"], ["Platím", "kartou"]], "why": "Так кажуть разом: dát si kávu, jet autobusem, čekat na zastávce, platit kartou."}
 ```
 
 ### 6. `drag_to_category` (с A0)
@@ -53,7 +53,7 @@
 2-3 группы, 5-9 карточек. Ключ в `groups` ученик видит на экране.
 
 ```json
-{"type": "drag_to_category", "instruction": "Розклади слова за родом.", "groups": {"ten (чоловічий)": ["chléb", "byt", "dům"], "ta (жіночий)": ["káva", "práce", "ulice"]}, "why": "Káva, práce, ulice — жіночий рід (ta). Chléb, byt, dům — чоловічий (ten)."}
+{"type": "drag_to_category", "instruction": "Що до чого?", "groups": {"Їжа": ["chléb", "sýr", "jablko"], "Напої": ["káva", "voda", "čaj"]}, "why": "Káva, voda, čaj: це п’ють. Решту їдять."}
 ```
 
 ## Форма и ввод
@@ -63,7 +63,7 @@
 `[верно|неверно|неверно]`: первым всегда верный, сборка перемешает.
 
 ```json
-{"type": "dropdown_blank", "instruction": "Обери правильну форму.", "sentence": "Každý den [jezdím|jezdí|jezdíš] do práce [tramvají|tramvaj].", "why": "Я: jezdím. Чим їдемо — орудний відмінок: tramvají."}
+{"type": "dropdown_blank", "instruction": "Обери правильну форму.", "sentence": "Každý den [jezdím|jezdí|jezdíš] do práce [tramvají|tramvaj].", "why": "Про себе: jezdím. На чому: tramvají."}
 ```
 
 ### 8. `fill_blank` (с A0)
@@ -95,7 +95,7 @@
 Слова в предложение. `context` называет первое слово, потому что порядок в чешском свободный.
 
 ```json
-{"type": "sentence_builder", "instruction": "Склади речення.", "context": "Скажи, що завтра працюєш до п’ятої. Почни зі слова «Zítra».", "sentence": "Zítra pracuju do pěti.", "why": "Після Zítra одразу йде дієслово, а час — у кінці: do pěti."}
+{"type": "sentence_builder", "instruction": "Склади речення.", "context": "Скажи, що завтра працюєш до п’ятої. Почни зі слова «Zítra».", "sentence": "Zítra pracuju do pěti.", "why": "Після Zítra одразу кажемо, що робимо, а час у кінці: do pěti."}
 ```
 
 ### 12. `find_error` (с A1)
@@ -111,7 +111,7 @@
 Переписать предложение целиком. Инструкция говорит, какого рода ошибка.
 
 ```json
-{"type": "correct_error", "instruction": "У реченні одна помилка у відмінку. Напиши речення правильно.", "sentence": "Jdu do škola.", "answers": ["Jdu do školy."], "why": "Після do — родовий відмінок: do školy."}
+{"type": "correct_error", "instruction": "Одне слово має не ту форму. Напиши речення правильно.", "sentence": "Jdu do škola.", "answers": ["Jdu do školy."], "why": "Іду куди: do školy."}
 ```
 
 ### 14. `transformation` (с A1)
@@ -119,7 +119,7 @@
 Изменить фразу по точному указанию: лицо, время, число, вежливость.
 
 ```json
-{"type": "transformation", "instruction": "Зміни «я» на «ми».", "source": "Mám nový byt.", "answers": ["Máme nový byt."], "why": "Змінюється закінчення: já mám, але my máme."}
+{"type": "transformation", "instruction": "Зміни «я» на «ми».", "source": "Mám nový byt.", "answers": ["Máme nový byt."], "why": "Про себе: mám. Про нас: máme."}
 ```
 
 ## Разговор
@@ -129,7 +129,7 @@
 Ответить на реплику.
 
 ```json
-{"type": "dialogue_choose_reply", "instruction": "Обери природну відповідь.", "dialogue": [["Pokladní", "Máte naši kartu?"]], "right": "Ne, nemám.", "wrong": ["Ano, jsem.", "Není zač."], "why": "На питання Máte...? відповідають дієсловом mít: mám або nemám."}
+{"type": "dialogue_choose_reply", "instruction": "Обери природну відповідь.", "dialogue": [["Pokladní", "Máte naši kartu?"]], "right": "Ne, nemám.", "wrong": ["Ano, jsem.", "Není zač."], "why": "Питають Máte...? Відповідаємо mám або nemám."}
 ```
 
 ### 16. `dialogue_order` (с A0)

@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Объяснения на русском, английском и вьетнамском поверх готового украинского урока.
+"""Объяснения на русском, английском и вьетнамском поверх готового украинского юнита.
 
-  python3 tools/i18n.py extract ru <id>          строки для перевода (путь: украинский текст)
-  python3 tools/i18n.py check   ru <юнит|id>     проверка переводов
-  python3 tools/i18n.py blind   ru <юнит|id>     задания без ответов на этом языке
-  python3 tools/i18n.py compare ru <юнит|id>     сверка с review/ru/
-  python3 tools/i18n.py status                   что готово по языкам
-  python3 tools/i18n.py export  ru [A0 ...]      сборка в dist/ru/
+  python3 tools/i18n.py extract ru <юнит>           строки для перевода (путь: украинский текст)
+  python3 tools/i18n.py check   ru <уровень|юнит>   проверка переводов
+  python3 tools/i18n.py blind   ru <юнит>           задания без ответов на этом языке
+  python3 tools/i18n.py compare ru <уровень|юнит>   сверка с review/ru/
+  python3 tools/i18n.py status                      что готово по языкам
+  python3 tools/i18n.py export  ru [A0 ...]         сборка в dist/ru/
 """
 import copy, hashlib, json, re, sys
 from pathlib import Path
@@ -20,14 +20,17 @@ UI = {
     "Почати урок →": ("Начать урок →", "Start the lesson →", "Bắt đầu bài học →"),
     "Далі →": ("Дальше →", "Next →", "Tiếp →"),
     "Нові слова й фрази": ("Новые слова и фразы", "New words and phrases", "Từ và cụm từ mới"),
-    "Прочитай кожне слово з прикладом: далі вони будуть у вправах.": ("Прочитай каждое слово с примером: дальше они будут в упражнениях.", "Read each word with its example: you will need them in the exercises.", "Đọc từng từ cùng ví dụ: bạn sẽ gặp lại chúng trong bài tập."),
+    "Поглянь на приклади: далі вони будуть у вправах.": ("Посмотри на примеры: дальше они будут в упражнениях.", "Look at the examples: you will need them in the exercises.", "Hãy xem ví dụ: bạn sẽ gặp lại chúng trong bài tập."),
+    "Готово! Ще один крок зроблено.": ("Готово! Ещё один шаг сделан.", "Done! One more step forward.", "Xong! Bạn đã tiến thêm một bước."),
+    "Чудово! Ці фрази вже твої.": ("Отлично! Эти фразы уже твои.", "Great! These phrases are yours now.", "Tuyệt vời! Những câu này đã là của bạn."),
+    "Супер! Завтра буде ще легше.": ("Супер! Завтра будет ещё легче.", "Super! Tomorrow will be even easier.", "Siêu quá! Ngày mai sẽ còn dễ hơn."),
+    "Молодець! Рухаємось далі.": ("Молодец! Двигаемся дальше.", "Well done! Let's keep going.", "Giỏi lắm! Chúng ta đi tiếp nào."),
     "До вправ →": ("К упражнениям →", "To the exercises →", "Vào bài tập →"),
     "Урок завершено!": ("Урок завершён!", "Lesson complete!", "Hoàn thành bài học!"),
     "Повторити помилки": ("Повторить ошибки", "Review mistakes", "Ôn lại lỗi sai"),
     "Продовжити": ("Продолжить", "Continue", "Tiếp tục"),
     "Пройти ще раз": ("Пройти ещё раз", "Do it again", "Làm lại"),
 }
-SOLVED = ("Ситуация решена! ", "Situation solved! ", "Bạn đã xử lý tình huống! ")
 COUNT = ("правильных", "correct answers", "số đáp án đúng")
 FOREIGN = {"ru": r"(как|звук\w*|букв\w*)\s+(в\s+)?украинск", "en": r"(like|as) (the |in )?Ukrainian|Ukrainian (letter|sound)", "vi": r"(như|giống)[^.]{0,20}tiếng Ukrain"}
 
@@ -54,23 +57,31 @@ def put(o, path, val):
     else: o[last] = val
 
 
-def digest(L): return hashlib.sha256(json.dumps({k: L[k] for k in L}, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:12]
-def tfile(lang, lid): return c.ROOT / "i18n" / lang / f"{lid}.json"
+def digest(L): return hashlib.sha256(json.dumps(L, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:12]
+def tfile(lang, uid): return c.ROOT / "i18n" / lang / f"{uid}.json"
 
 
-def localize(L, lang):
+def overlay(lang, uid):
+    """Файл перевода юнита: {id, unit, source: {"01": ...}, t: {"01.title": ...}, replace: {"04.tasks.2": {...}}}"""
+    f = tfile(lang, uid)
+    return c.load(f) if f.exists() else (None, "нет перевода")
+
+
+def part(T, n):
+    pick = lambda d: {k[3:]: v for k, v in d.items() if k[:3] == n + "."}
+    return {"source": T.get("source", {}).get(n), "t": pick(T.get("t", {})), "replace": pick(T.get("replace", {}))}
+
+
+def localize(L, lang, T):
     """Возвращает (урок на языке lang, ошибки)."""
-    f = tfile(lang, L["id"])
-    if not f.exists(): return None, ["нет перевода"]
-    T, e = c.load(f)
-    if e: return None, [e]
+    T = part(T, L["id"][-2:])
     errs = []; rep = T.get("replace", {}); tr = T.get("t", {}); out = copy.deepcopy(L)
     if T.get("source") != digest(L): errs.append("украинский урок изменился после перевода: сделай extract заново и обнови перевод")
     need = {p: s for p, s in walk(L) if not any(p == r or p.startswith(r + ".") for r in rep)}
     for p in need.keys() - tr.keys(): errs.append(f"не переведено: {p}")
     for p in tr.keys() - need.keys(): errs.append(f"лишний путь: {p}")
     for r in rep:
-        if not re.fullmatch(r"tasks\.\d+|theory", r): errs.append(f"replace: можно заменить только tasks.N или theory, а не {r}")
+        if not re.fullmatch(r"tasks\.\d+|tip", r): errs.append(f"replace: можно заменить только tasks.N или tip, а не {r}")
     if errs: return None, errs
     try:
         for p, v in tr.items():
@@ -82,7 +93,7 @@ def localize(L, lang):
                 lost = [w for w in LATIN.findall(need[p]) if not c.CYR.search(w) and w.lower() not in have | KEEP]
                 if lost: errs.append(f"{p}: пропало чешское: {', '.join(lost)}")
         for r, v in rep.items():
-            if r == "theory": out["theory"] = v
+            if r == "tip": out["tip"] = v
             else: out["tasks"][int(r[6:])] = v
     except (KeyError, IndexError, ValueError, TypeError) as x: return None, [f"неверный путь или группа: {x}"]
     for p, s in walk(out) if lang != "ru" else []: errs.append(f"{p}: осталась кириллица: {s[:40]}")
@@ -92,29 +103,40 @@ def localize(L, lang):
     return out, errs
 
 
-def check_one(L, lang):
-    if lang not in LANGS: sys.exit(f"Язык: {', '.join(LANGS)}")
-    out, errs = localize(L, lang)
+def check_one(L, lang, T):
+    out, errs = localize(L, lang, T)
     if not out: return None, errs
-    skip = ("на украинском", "на разных языках", "словацкое слово", "русская буква", "450 знаков", "слишком длинный", "на чешском")
-    try: errs += [e for e in c.check(out, Path("x"), {}, full=False)[0] if not any(s in e for s in skip)]
+    skip = ("на украинском", "на разных языках", "словацкое слово", "русская буква", "текст до 220", "слишком длинный", "на чешском", "10-160", "3-45 знаков", "10-110 знаков")
+    try: errs += [e for e in c.check(out) if not any(s in e for s in skip)]
     except (KeyError, TypeError, IndexError, AttributeError) as x: errs.append(f"неверная структура: {type(x).__name__} {x}")
-    for i, t in enumerate(out["theory"], 1):
-        if len(t["text"]) > 600: errs.append(f"theory {i}: длиннее 600 знаков")
+    if out.get("tip") and len(out["tip"]["text"]) > 300: errs.append("tip: текст до 300 знаков")
+    if len(out["title"]) > 60: errs.append("title: до 60 знаков")
     for i, t in enumerate(out["tasks"], 1):
-        if not 10 <= len(t["why"]) <= 340: errs.append(f"ex{i:02d}: why 10-340 знаков")
+        if not 8 <= len(t["why"]) <= 220: errs.append(f"ex{i:02d}: why 8-220 знаков")
     return out, errs
 
 
-def needs_blind(L, lang):
-    T, _ = c.load(tfile(lang, L["id"]))
-    return L["id"][-2:] in ("03", "08") or bool((T or {}).get("replace"))
-
-
-def problems(L, lang):
-    out, errs = check_one(L, lang)
-    if out and not errs and needs_blind(L, lang): errs = c.compare_lesson(out, c.ROOT / "review" / lang / f"{L['id']}.json")
+def check_unit(u, lang):
+    """(уроки на языке, ошибки) без слепой проверки."""
+    T, e = overlay(lang, u["id"])
+    if e: return [], [e]
+    errs = [] if isinstance(T.get("unit"), str) and T["unit"].strip() else ["нет перевода названия юнита: поле unit"]
+    out = []
+    for L in c.read_unit(u)[0]:
+        o, e = check_one(L, lang, T); errs += [f"{L['id'][-3:]} {x}" for x in e]
+        if o: out.append(o)
     return out, errs
+
+
+def needs(lang, uid):
+    """Вслепую решается урок 06 и каждый урок с заменённым заданием."""
+    T, _ = overlay(lang, uid); rep = {k[:2] for k in (T or {}).get("replace", {})}
+    return lambda L: L["id"][-2:] == "06" or L["id"][-2:] in rep
+
+
+def problems(u, lang):
+    out, errs = check_unit(u, lang)
+    return out, errs or c.compare_unit(u, out, lang, needs(lang, u["id"]))
 
 
 def finish(o, k):
@@ -124,63 +146,53 @@ def finish(o, k):
     if isinstance(o, str):
         if o in UI: return UI[o][k]
         o = o.replace("(правильних:", f"({COUNT[k]}:")
-        if o.startswith("Ситуацію вирішено! "): return SOLVED[k] + o[len("Ситуацію вирішено! "):]
     return o
-
-
-def lessons(args):
-    for f in c.find(args):
-        L, e = c.load(f)
-        if e: sys.exit(f"{f}: {e}")
-        yield L
 
 
 def main():
     a = sys.argv[1:]
     if not a or a[0] not in ("extract", "check", "blind", "compare", "status", "export"): sys.exit(__doc__)
     if a[0] == "status":
-        n = len(c.plan()["units"]) * 10; base = {f.stem for f in c.find([])}
-        for lang in LANGS:
-            ok = [L["id"] for L in lessons([]) if not problems(L, lang)[1]]
-            print(f"{lang}: готово {len(ok)}, украинских уроков {len(base)}, в плане {n}")
+        n = len(c.plan())
+        for lang in LANGS: print(f"{lang}: готово юнитов {sum(not problems(u, lang)[1] for u in c.find([]) if tfile(lang, u['id']).exists())}, украинских {len(c.find([]))}, в плане {n}")
         return 0
     if len(a) < 2 or a[1] not in LANGS: sys.exit(f"Укажи язык: {', '.join(LANGS)}")
-    cmd, lang, rest = a[0], a[1], a[2:]; k = LANGS.index(lang); bad = n = 0
-    if cmd != "export" and not rest: sys.exit("Укажи юнит или id")
+    cmd, lang, rest = a[0], a[1], a[2:]; k = LANGS.index(lang); bad = 0
+    if cmd != "export" and not rest: sys.exit("Укажи уровень или юнит")
     if cmd == "extract":
-        for L in lessons(rest): print(json.dumps({"id": L["id"], "source": digest(L), "t": dict(walk(L))}, ensure_ascii=False, indent=1))
+        for u in c.find(rest):
+            ls = c.read_unit(u)[0]
+            print(json.dumps({"id": u["id"], "unit": u["title"], "source": {L["id"][-2:]: digest(L) for L in ls},
+                              "t": {f"{L['id'][-2:]}.{p}": s for L in ls for p, s in walk(L)}}, ensure_ascii=False, indent=0))
         return 0
     if cmd == "blind":
-        for L in lessons(rest):
-            if not tfile(lang, L["id"]).exists() or not needs_blind(L, lang): continue
-            out, errs = check_one(L, lang)
-            if errs: sys.exit(f"{L['id']}: сначала check без ошибок")
-            c.print_blind(out)
+        for u in c.find(rest):
+            out, errs = check_unit(u, lang)
+            if errs: sys.exit(f"{u['id']}: сначала check без ошибок")
+            for L in out:
+                if needs(lang, u["id"])(L): c.print_blind(L)
         return 0
     if cmd in ("check", "compare"):
-        for L in lessons(rest):
-            n += 1; errs = (check_one if cmd == "check" else problems)(L, lang)[1]
-            if errs: bad += 1; print(f"\n✗ {lang} {L['id']}"); [print("   ", e) for e in errs]
-        print(f"\n{lang}: проверено {n}, без ошибок {n - bad}")
+        us = c.find(rest)
+        for u in us:
+            errs = (check_unit if cmd == "check" else problems)(u, lang)[1]
+            if errs: bad += 1; print(f"\n✗ {lang} {u['id']}"); [print("   ", e) for e in errs]
+        print(f"\n{lang}: юнитов проверено {len(us)}, без ошибок {len(us) - bad}")
         return 1 if bad else 0
-    P = c.plan(); order = list(P["lessons"]); units = json.loads((c.ROOT / "i18n/units.json").read_text("utf-8"))
-    dist = c.ROOT / "dist" / lang; dist.mkdir(parents=True, exist_ok=True)
-    titles = {}
-    for f in (c.ROOT / "i18n" / lang).glob("cs-*.json"): titles[f.stem] = (c.load(f)[0] or {}).get("t", {}).get("title")
+    pos = {u["id"]: i for i, u in enumerate(c.plan())}
     for lv in rest or c.LEVELS:
-        ready, skipped = [], []
-        for L in sorted(lessons([]), key=lambda L: order.index(L["id"]) if L["id"] in order else 10 ** 6):
-            if L["level"] != lv: continue
-            out, errs = problems(L, lang)
-            src = c.find([L["id"]])[0]
-            if errs or c.check(L, src, P["lessons"])[0] or c.compare_one(src): skipped.append(L["id"]); continue
-            i = order.index(L["id"]); nx = order[i + 1] if i + 1 < len(order) else None
-            B = finish(c.build(out, i + 1, units[P["lessons"][L["id"]]["unit"]][lang], {"id": nx, "title": titles[nx]} if titles.get(nx) else None), k)
-            B["localization"] = {"uiLanguages": [lang], "targetLanguage": "cs", "fallbackUiLanguage": lang}
-            ready.append(c.to_app(B))
-        for old in dist.glob(f"{lv}_*.json"): old.unlink()
-        for j in range(0, len(ready), 100): (dist / f"{lv}_{j // 100 + 1}.json").write_text(json.dumps(ready[j:j + 100], ensure_ascii=False, indent=1), "utf-8")
-        print(f"{lang} {lv}: собрано {len(ready)}, не готово {len(skipped)}", *skipped[:20])
+        us = [u for u in c.find([]) if u["level"] == lv]; R = c.check_units(us); ready, skip = [], []
+        for u in us:
+            out, errs = problems(u, lang)
+            if errs or R.get(u["id"]) or c.compare_unit(u): skip.append(u["id"]); continue
+            name = overlay(lang, u["id"])[0]["unit"]
+            for i, L in enumerate(out):
+                nx = out[i + 1] if i < 9 else None
+                B = finish(c.build(L, pos[u["id"]] * 10 + i + 1, name, {"id": nx["id"], "title": nx["title"]} if nx else None), k)
+                B["localization"] = {"uiLanguages": [lang], "targetLanguage": "cs", "fallbackUiLanguage": lang}
+                ready.append(c.to_app(B))
+        c.write_dist(c.ROOT / "dist" / lang, lv, ready)
+        print(f"{lang} {lv}: собрано уроков {len(ready)}, не готовы юниты: {', '.join(skip) or 'нет'}")
     return 0
 
 
