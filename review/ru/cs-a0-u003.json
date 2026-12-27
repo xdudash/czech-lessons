@@ -1,0 +1,26 @@
+{
+  "06": {
+    "digest": "8cde45b90795",
+    "answers": {
+      "ex01": "капучино",
+      "ex02": [
+        "l1",
+        "l2",
+        "l3",
+        "l4",
+        "l5"
+      ],
+      "ex03": {
+        "Kávu s mlékem.": "S mlékem, dobře.",
+        "Čaj bez cukru.": "Bez cukru, dobře.",
+        "Kakao do hrnku.": "Do hrnku, dobře.",
+        "Espresso s sebou.": "S sebou, dobře."
+      },
+      "ex04": "Bez cukru, prosím.",
+      "ex05": "Jednu kávu, prosím.",
+      "ex06": "S mlékem, prosím.",
+      "ex07": false
+    },
+    "doubts": {}
+  }
+}
