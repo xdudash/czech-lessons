@@ -70,3 +70,8 @@ nemocny
 formular
 razitko
 urad
+kasel
+lekare
+termin
+zachranku
+zada
