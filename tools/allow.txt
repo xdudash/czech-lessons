@@ -54,3 +54,9 @@ sạc
 balik
 dvere
 mesto
+kuchyne
+lednicka
+najem
+rozbite
+svetlo
+zamek
