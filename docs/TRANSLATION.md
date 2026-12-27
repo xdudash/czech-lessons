@@ -4,6 +4,8 @@
 
 ## Как сделать юнит
 
+Образец перевода урока на три языка: `examples/translation-lesson-01.json`. Пути там такие же, как в `t`. Тексты можно взять в перевод юнита cs-a0-u001.
+
 1. `python3 tools/i18n.py extract ru cs-a0-u001` печатает готовую заготовку файла.
 2. Сохрани её как `i18n/ru/cs-a0-u001.json` и замени украинские тексты в `unit` и `t` на новый язык. `id`, `source` и пути не менять.
 3. `python3 tools/i18n.py check ru cs-a0-u001` и `node tools/spell.mjs cs-a0-u001 ru` до нуля.

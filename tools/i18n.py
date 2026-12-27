@@ -6,7 +6,7 @@
   python3 tools/i18n.py blind   ru <юнит>           задания без ответов на этом языке
   python3 tools/i18n.py compare ru <уровень|юнит>   сверка с review/ru/
   python3 tools/i18n.py status                      что готово по языкам
-  python3 tools/i18n.py export  ru [A0 ...]         сборка в dist/ru/
+  python3 tools/i18n.py export  [A0 ...]            сборка в dist/: один урок = один JSON сразу с 4 языками
 """
 import copy, hashlib, json, re, sys
 from pathlib import Path
@@ -149,6 +149,51 @@ def finish(o, k):
     return o
 
 
+def merge(vals):
+    """Одинаковое на всех языках остаётся как есть, текст превращается в {uk, ru, en, vi}."""
+    first = vals[0]
+    if all(v == first for v in vals): return first
+    if all(isinstance(v, dict) for v in vals) and all(v.keys() == first.keys() for v in vals) and len({v.get("type") for v in vals if isinstance(v.get("type"), str)}) < 2:
+        return {k: merge([v[k] for v in vals]) for k in first}
+    if all(isinstance(v, list) and len(v) == len(first) for v in vals): return [merge(list(x)) for x in zip(*vals)]
+    return dict(zip(("uk", *LANGS), vals))
+
+
+def align(a, b):
+    """Вариант ответа лежит в поле text или sk: в переводах берём то же поле, что в украинском."""
+    if isinstance(a, dict) and isinstance(b, dict):
+        for x, y in (("text", "sk"), ("sk", "text")):
+            if x in a and y not in a and y in b and x not in b: b = {x if k == y else k: v for k, v in b.items()}
+        return {k: align(a[k], v) if k in a else v for k, v in b.items()}
+    if isinstance(a, list) and isinstance(b, list) and len(a) == len(b): return [align(x, y) for x, y in zip(a, b)]
+    return b
+
+
+def four(u):
+    """10 уроков юнита, каждый сразу на четырёх языках, и список причин, если юнит не готов."""
+    why = c.check_units([u]).get(u["id"], []) + c.compare_unit(u); sets = [(c.read_unit(u)[0], u["title"])]
+    for lang in LANGS:
+        out, errs = problems(u, lang); why += [f"{lang}: {e}" for e in errs]
+        if not errs: sets.append((out, overlay(lang, u["id"])[0]["unit"]))
+    if why: return [], why
+    pos = [x["id"] for x in c.plan()].index(u["id"]); res = []
+    for i in range(10):
+        builds = []
+        for j, (ls, name) in enumerate(sets):
+            nx = ls[i + 1] if i < 9 else None
+            B = c.build(ls[i], pos * 10 + i + 1, name, {"id": nx["id"], "title": nx["title"]} if nx else None)
+            builds.append(c.to_app(finish(B, j - 1) if j else B))
+        for B in builds: B.pop("localization")
+        M = merge([builds[0]] + [align(builds[0], B) for B in builds[1:]])
+        for k, w in enumerate(M["words"]):  # поля, которые приложение уже умеет показывать на языке ученика
+            w.update(uk=builds[0]["words"][k]["uk"], exampleUk=builds[0]["words"][k]["exampleUk"], topic=u["title"],
+                     translation=merge([B["words"][k]["uk"] for B in builds]),
+                     example={"sk": w["exampleSk"], "translation": merge([B["words"][k]["exampleUk"] for B in builds])})
+        M["localization"] = {"uiLanguages": ["uk", *LANGS], "targetLanguage": "cs", "fallbackUiLanguage": "uk"}
+        res.append(M)
+    return res, []
+
+
 def main():
     a = sys.argv[1:]
     if not a or a[0] not in ("extract", "check", "blind", "compare", "status", "export"): sys.exit(__doc__)
@@ -156,9 +201,19 @@ def main():
         n = len(c.plan())
         for lang in LANGS: print(f"{lang}: готово юнитов {sum(not problems(u, lang)[1] for u in c.find([]) if tfile(lang, u['id']).exists())}, украинских {len(c.find([]))}, в плане {n}")
         return 0
+    if a[0] == "export":
+        for lv in a[1:] or c.LEVELS:
+            ready, skip = [], []
+            for u in c.find([]):
+                if u["level"] != lv: continue
+                res, why = four(u); ready += res
+                if why: skip.append(f"{u['id']} ({why[0]})")
+            c.write_dist(c.ROOT / "dist", lv, ready)
+            print(f"{lv}: собрано уроков на 4 языках {len(ready)}. Не готовы: {'; '.join(skip) or 'нет'}")
+        return 0
     if len(a) < 2 or a[1] not in LANGS: sys.exit(f"Укажи язык: {', '.join(LANGS)}")
-    cmd, lang, rest = a[0], a[1], a[2:]; k = LANGS.index(lang); bad = 0
-    if cmd != "export" and not rest: sys.exit("Укажи уровень или юнит")
+    cmd, lang, rest = a[0], a[1], a[2:]; bad = 0
+    if not rest: sys.exit("Укажи уровень или юнит")
     if cmd == "extract":
         for u in c.find(rest):
             ls = c.read_unit(u)[0]
@@ -179,20 +234,6 @@ def main():
             if errs: bad += 1; print(f"\n✗ {lang} {u['id']}"); [print("   ", e) for e in errs]
         print(f"\n{lang}: юнитов проверено {len(us)}, без ошибок {len(us) - bad}")
         return 1 if bad else 0
-    pos = {u["id"]: i for i, u in enumerate(c.plan())}
-    for lv in rest or c.LEVELS:
-        us = [u for u in c.find([]) if u["level"] == lv]; R = c.check_units(us); ready, skip = [], []
-        for u in us:
-            out, errs = problems(u, lang)
-            if errs or R.get(u["id"]) or c.compare_unit(u): skip.append(u["id"]); continue
-            name = overlay(lang, u["id"])[0]["unit"]
-            for i, L in enumerate(out):
-                nx = out[i + 1] if i < 9 else None
-                B = finish(c.build(L, pos[u["id"]] * 10 + i + 1, name, {"id": nx["id"], "title": nx["title"]} if nx else None), k)
-                B["localization"] = {"uiLanguages": [lang], "targetLanguage": "cs", "fallbackUiLanguage": lang}
-                ready.append(c.to_app(B))
-        c.write_dist(c.ROOT / "dist" / lang, lv, ready)
-        print(f"{lang} {lv}: собрано уроков {len(ready)}, не готовы юниты: {', '.join(skip) or 'нет'}")
     return 0
 
 

@@ -7,7 +7,6 @@
   python3 tools/course.py blind  <юнит>            задания без ответов для слепого решения
   python3 tools/course.py compare <уровень|юнит>   сверка слепых ответов с ключами
   python3 tools/course.py status                   что готово
-  python3 tools/course.py export [A0 A1 ...]       сборка файлов для импорта в dist/
 """
 import collections, hashlib, json, random, re, sys, unicodedata
 from pathlib import Path
@@ -618,22 +617,7 @@ def write_dist(folder, lv, ready):
         (folder / f"{lv}_{k // 100 + 1:02d}.json").write_text(json.dumps(ready[k:k + 100], ensure_ascii=False), "utf-8")
 
 
-def cmd_export(args):
-    P = plan(); pos = {u["id"]: i for i, u in enumerate(P)}
-    for lv in args or LEVELS:
-        units = [u for u in find([]) if u["level"] == lv]; R = check_units(units); ready, skip = [], []
-        for u in units:
-            if R.get(u["id"]) or compare_unit(u): skip.append(u["id"]); continue
-            ls = read_unit(u)[0]
-            for i, L in enumerate(ls):
-                n = ls[i + 1] if i < 9 else None
-                ready.append(to_app(build(L, pos[u["id"]] * 10 + i + 1, u["title"], {"id": n["id"], "title": n["title"]} if n else None)))
-        write_dist(ROOT / "dist", lv, ready)
-        print(f"{lv}: собрано уроков {len(ready)}, не готовы юниты: {', '.join(skip) or 'нет'}")
-    return 0
-
-
 if __name__ == "__main__":
-    cmds = {"check": cmd_check, "blind": cmd_blind, "compare": cmd_compare, "status": cmd_status, "export": cmd_export, "next": cmd_next, "taken": cmd_taken}
+    cmds = {"check": cmd_check, "blind": cmd_blind, "compare": cmd_compare, "status": cmd_status, "next": cmd_next, "taken": cmd_taken}
     if len(sys.argv) < 2 or sys.argv[1] not in cmds: sys.exit(__doc__)
     sys.exit(cmds[sys.argv[1]](sys.argv[2:]))
