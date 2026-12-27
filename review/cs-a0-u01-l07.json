@@ -1,6 +1,6 @@
 {
   "id": "cs-a0-u01-l07",
-  "digest": "f43a3a44902c",
+  "digest": "1f2f2b0a0383",
   "answers": {
     "ex01": {
       "Ano": "так",
@@ -29,9 +29,12 @@
       "Ano"
     ],
     "ex07": false,
-    "ex08": "Nevím",
+    "ex08": "Ano",
     "ex09": "не знаю",
-    "ex10": "Ne, děkuju.",
+    "ex10": [
+      "í"
+    ],
+    "ex11": "Ne, děkuju.",
     "f1": "Ano, prosím.",
     "f2": "Nevím.",
     "f3": "Možná."

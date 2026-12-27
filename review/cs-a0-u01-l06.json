@@ -1,6 +1,6 @@
 {
   "id": "cs-a0-u01-l06",
-  "digest": "ec9fb110a59a",
+  "digest": "c6c1e2f6880f",
   "answers": {
     "ex01": [
       "Děkuju.",
@@ -24,9 +24,11 @@
       "l3",
       "l4"
     ],
-    "ex08": "děkuju",
+    "ex08": "Tady",
     "ex09": "Tady máte.",
-    "ex10": "нема за що",
+    "ex10": [
+      "ě"
+    ],
     "f1": "Účtenku, prosím.",
     "f2": "Děkuju.",
     "f3": "нема за що"

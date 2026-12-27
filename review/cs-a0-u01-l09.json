@@ -1,6 +1,6 @@
 {
   "id": "cs-a0-u01-l09",
-  "digest": "097b88b47b9f",
+  "digest": "802d8c25a141",
   "answers": {
     "ex01": {
       "Toalety": "Каса або туалети",
@@ -24,12 +24,12 @@
       "ý"
     ],
     "ex06": [
-      "vchod",
-      "východ",
-      "pokladna"
+      "Vchod",
+      "Pokladna",
+      "Toalety"
     ],
     "ex07": "10:00",
-    "ex08": "vchod",
+    "ex08": "Vchod",
     "ex09": "ліворуч",
     "ex10": false,
     "f1": "Otevřeno",

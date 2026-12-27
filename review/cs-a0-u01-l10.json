@@ -1,6 +1,6 @@
 {
   "id": "cs-a0-u01-l10",
-  "digest": "adc347d4fa11",
+  "digest": "ada73186c60b",
   "answers": {
     "ex01": {
       "Volno": "вільно",
@@ -23,7 +23,7 @@
     },
     "ex05": "праворуч",
     "ex06": [
-      "Volno"
+      "í"
     ],
     "ex07": "Pozor, schod!",
     "ex08": "Ano, prosím.",
@@ -34,7 +34,7 @@
       "l3",
       "l4"
     ],
-    "ex11": "prosím",
+    "ex11": "volno",
     "ex12": "до каси праворуч",
     "f1": "місце вільне",
     "f2": "Účtenku, prosím.",
