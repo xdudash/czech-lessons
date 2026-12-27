@@ -1,386 +1,389 @@
 # План: 350 юнитов по 10 коротких уроков = 3500 уроков
 
+Курс идёт по тому, что человек делает в Чехии: сначала выжить в первые дни, потом работа, жильё, деньги, здоровье, государство, люди. Вежливость и приветствия входят в сцены, а не стоят отдельными юнитами.
+
+
 ## A0: 250 уроков
 
 | Юнит | Тема | Слова | Фразы и опоры |
 |---|---|---|---|
-| `cs-a0-u001` | Привіт і бувай | вітання, прощання, як справи | Dobrý den. Ahoj. Na shledanou. Jak se máš? |
-| `cs-a0-u002` | Дякую, будь ласка, вибач | ввічливі слова | Prosím. Děkuju. Promiňte. Není zač. |
-| `cs-a0-u003` | Кава з собою | кава, чай, вода, розмір, цукор | Jednu kávu, prosím. S mlékem. |
-| `cs-a0-u004` | Мене звати | ім’я, звідки ти, приємно познайомитися | Jmenuju se... Jsem z Ukrajiny. |
-| `cs-a0-u005` | Не розумію, повторіть | рятівні фрази | Nerozumím. Ještě jednou. Pomalu, prosím. |
-| `cs-a0-u006` | Скільки це коштує | числа 1-20, ціна, крони | Kolik to stojí? Dvacet korun. |
-| `cs-a0-u007` | На касі | картка, готівка, пакет, чек | Kartou, prosím. Bez tašky. |
-| `cs-a0-u008` | Де туалет | тут, там, ліворуч, праворуч, прямо | Kde je...? Tady vlevo. |
-| `cs-a0-u009` | Вивіски на дверях | відчинено, зачинено, вхід, вихід, каса | Otevřeno. Zavřeno. Vchod. |
-| `cs-a0-u010` | Хліб, молоко, яйця | основні продукти | Máte chleba? Chci mléko. |
-| `cs-a0-u011` | Фрукти й овочі | яблука, банани, помідори, картопля, кіло | Kilo jablek, prosím. |
-| `cs-a0-u012` | Я голодний | їжа, пити, смачно, досить | Mám hlad. Dám si polévku. |
-| `cs-a0-u013` | Моя родина | мама, тато, чоловік, дружина, діти | Mám dvě děti. To je můj syn. |
-| `cs-a0-u014` | Котра година | година, пів, ранок, вечір | Kolik je hodin? V osm. |
-| `cs-a0-u015` | Сьогодні, завтра, вчора | дні тижня, вихідні | Dneska nemůžu. Zítra ano. |
-| `cs-a0-u016` | Трамвай і метро | квиток, зупинка, пересадка | Jede to do centra? |
-| `cs-a0-u017` | Я працюю | робота, зміна, колега, начальник | Pracuju tady. Mám směnu. |
-| `cs-a0-u018` | Мій телефон | номер, подзвони, напиши, зарядка | Moje číslo je... Napište mi. |
-| `cs-a0-u019` | Мені погано | болить, температура, аптека, допоможіть | Bolí mě hlava. Potřebuju pomoc. |
-| `cs-a0-u020` | Моя квартира | кімната, ключ, двері, вікно, ліжко | Kde je klíč? To je můj pokoj. |
-| `cs-a0-u021` | Холодно й жарко | погода, куртка, парасоля | Je zima. Prší. |
-| `cs-a0-u022` | Гарний, поганий, великий | прості оцінки | To je dobré. Je to moc drahé. |
-| `cs-a0-u023` | Хочу, можу, треба | найпотрібніші дії | Chci platit. Můžu? Musím jít. |
-| `cs-a0-u024` | Хто, що, де, коли | питання на кожен день | Kdo to je? Co to je? Kdy? |
-| `cs-a0-u025` | Мій перший день у Чехії | усе разом: дорога, кава, магазин, дім | змішані фрази рівня |
+| `cs-a0-u001` | Привіт і бувай | вітання, прощання, як справи | Dobrý den. Na shledanou. Jak se máš? |
+| `cs-a0-u002` | Перші рятівні слова | ano, ne, nerozumím, mluvíte anglicky | Nerozumím. Mluvíte anglicky? Ještě jednou, prosím. |
+| `cs-a0-u003` | Мене звати | ім’я, країна, мова | Jmenuju se Petr. Jsem z Ukrajiny. Mluvím ukrajinsky. |
+| `cs-a0-u004` | Числа 0-20 і ціна | числа, крона, скільки | Kolik to stojí? Dvacet korun. |
+| `cs-a0-u005` | Магазин: хліб, вода, пакет | хліб, молоко, вода, пакет, картка | Chleba, prosím. Kartou, prosím. Bez tašky. |
+| `cs-a0-u006` | Пекарня й кафе | káva, čaj, rohlík, s sebou | Dám si kávu. Tady, nebo s sebou? |
+| `cs-a0-u007` | Вивіски на дверях | otevřeno, zavřeno, vchod, východ, tlačit | Otevřeno. Zavřeno. Vchod. |
+| `cs-a0-u008` | Де це? | vlevo, vpravo, rovně, tady, tam | Kde je toaleta? Vlevo. Rovně. |
+| `cs-a0-u009` | Котра година, дні тижня | hodina, ráno, večer, pondělí | Kolik je hodin? Je osm. |
+| `cs-a0-u010` | Трамвай і метро | jízdenka, zastávka, přestup | Jednu jízdenku, prosím. Kde je zastávka? |
+| `cs-a0-u011` | Телефон і SMS | číslo, telefon, zavolat, napsat | Mé číslo je… Zavolám vám. |
+| `cs-a0-u012` | Адреса й пошта | ulice, číslo domu, byt, schránka | Bydlím v ulici… Byt číslo pět. |
+| `cs-a0-u013` | Квартира: кімнати | kuchyně, pokoj, koupelna, klíč, dveře | To je kuchyně. Mám klíč. |
+| `cs-a0-u014` | Їжа: м’ясо, фрукти, овочі | maso, sýr, jablko, rajče, kilo | Kilo jablek, prosím. Mám hlad. |
+| `cs-a0-u015` | Я працюю | práce, směna, šéf, kolega | Pracuju ve skladu. Mám ranní směnu. |
+| `cs-a0-u016` | Папери й формуляри | pas, formulář, podpis, razítko | Podepíšu to tady? Potřebuju formulář. |
+| `cs-a0-u017` | Мені погано | bolí, lékárna, lékař, teplota | Bolí mě hlava. Potřebuju lékaře. |
+| `cs-a0-u018` | Родина й діти | rodina, manžel, manželka, dítě, škola | Mám dvě děti. To je moje žena. |
+| `cs-a0-u019` | Погода й одяг | zima, teplo, bunda, deštník | Je zima. Potřebuju bundu. |
+| `cs-a0-u020` | Допоможіть, будь ласка | prosím, promiňte, pomozte, pomalu | Můžete mi pomoct? Mluvte pomalu. |
+| `cs-a0-u021` | Хочу, можу, мушу | chci, můžu, musím, potřebuju | Chci platit. Můžu vejít? Musím jít. |
+| `cs-a0-u022` | Хто, що, де, коли, скільки | kdo, co, kde, kdy, kolik, proč | Kdy to začíná? Kolik to stojí? |
+| `cs-a0-u023` | Щоденні дії | jít, jet, dělat, mít, být | Jdu do práce. Jedu tramvají. |
+| `cs-a0-u024` | Який? Гарний, поганий, втомлений | dobrý, špatný, velký, malý, unavený | Jsem unavený. To je dobré. |
+| `cs-a0-u025` | Мій перший тиждень у Чехії | усе разом: дорога, магазин, робота, дім | Dobrý den, dneska nastupuju. |
 
 ## A1: 750 уроков
 
 | Юнит | Тема | Слова | Фразы и опоры |
 |---|---|---|---|
-| `cs-a1-u001` | Знайомство на новій роботі | посада, команда, перший день | Jsem tady nový. Kde se můžu převléknout? |
-| `cs-a1-u002` | Сусіди | поверх, дзвінок, шум, будинок | Bydlím ve třetím patře. Jsem váš soused. |
-| `cs-a1-u003` | Про себе за хвилину | вік, професія, місто, хобі | Je mi třicet. Pracuju jako řidič. |
-| `cs-a1-u004` | Мій ранок | прокидатися, душ, сніданок, поспішати | Vstávám v šest. Dávám si kávu. |
-| `cs-a1-u005` | Мій вечір | вечеря, серіал, прибирання, спати | Večer se dívám na seriál. |
-| `cs-a1-u006` | У супермаркеті | візок, полиця, акція, знайти | Kde najdu rýži? Je to v akci? |
-| `cs-a1-u007` | М’ясо, риба, сир | прилавок, на вагу, скибки | Dvacet deka šunky, prosím. |
-| `cs-a1-u008` | Солодке й перекус | печиво, шоколад, морозиво | Dám si něco sladkého. |
-| `cs-a1-u009` | Готую вдома | каструля, сковорода, сіль, олія | Kolik soli? Dej to do hrnce. |
-| `cs-a1-u010` | У кафе з другом | меню, столик, замовити | Máte volný stůl? Já platím. |
-| `cs-a1-u011` | Обід у ресторані | суп, головна страва, гарнір | Co mi doporučíte? Zaplatíme. |
-| `cs-a1-u012` | Доставка їжі | замовлення, адреса, кур’єр | Kde je moje objednávka? |
-| `cs-a1-u013` | Одяг | сорочка, штани, взуття, білизна | Líbí se mi ta bunda. |
-| `cs-a1-u014` | Приміряти й купити | розмір, кабінка, більший, менший | Máte větší? To mi sedí. |
-| `cs-a1-u015` | Повернути товар | чек, обмін, зламане | Chci to vrátit. Nefunguje to. |
-| `cs-a1-u016` | Кольори й речі | кольори, форма, матеріал | Ten modrý, prosím. |
-| `cs-a1-u017` | Гроші й банкомат | готівка, PIN, здача, борг | Můžete mi rozměnit? |
-| `cs-a1-u018` | Автобус і поїзд | розклад, платформа, запізнення | V kolik jede vlak do Brna? |
-| `cs-a1-u019` | Квитки | зворотний, знижка, проїзний | Jednu zpáteční do Plzně. |
-| `cs-a1-u020` | Як пройти | перехрестя, міст, ріг, далеко | Jděte rovně a pak doprava. |
-| `cs-a1-u021` | Таксі й спільні поїздки | адреса, чекати, багаж | Kolik to bude stát? Zastavte tady. |
-| `cs-a1-u022` | Машина | бензин, парковка, права | Můžu tady parkovat? |
-| `cs-a1-u023` | Велосипед і самокат | шолом, замок, доріжка | Kde si můžu půjčit kolo? |
-| `cs-a1-u024` | Квартира: кімнати | кухня, ванна, спальня, балкон | Kuchyň je malá, ale hezká. |
-| `cs-a1-u025` | Меблі й речі | стіл, шафа, полиця, лампа | Dej to na stůl. Je to pod postelí. |
-| `cs-a1-u026` | Шукаю житло | оренда, депозит, вільна | Je byt ještě volný? |
-| `cs-a1-u027` | Перегляд квартири | комунальні, договір, з якого числа | Kolik jsou poplatky? |
-| `cs-a1-u028` | Прибирання | пилосос, відро, миючий засіб | Musím vyluxovat. Kde je kbelík? |
-| `cs-a1-u029` | Прання | пральна машина, порошок, сушити | Pračka nefunguje. |
-| `cs-a1-u030` | Щось зламалося | кран, світло, опалення, майстер | Neteče teplá voda. |
-| `cs-a1-u031` | Смак і враження | подобається, смакує, нудно | To se mi líbí. To mi nechutná. |
-| `cs-a1-u032` | Вільний час | спорт, кіно, прогулянка | O víkendu chodím plavat. |
-| `cs-a1-u033` | Запросити когось | разом, зустріч, час | Nechceš jít na kávu? |
-| `cs-a1-u034` | Перенести зустріч | не встигаю, пізніше, інший день | Můžeme to přesunout na pátek? |
-| `cs-a1-u035` | День народження | подарунок, торт, гості | Všechno nejlepší! |
-| `cs-a1-u036` | Свята в Чехії | Різдво, Великдень, вихідний | Veselé Vánoce! Máte otevřeno? |
-| `cs-a1-u037` | Погода на тиждень | дощ, сніг, вітер, градуси | Zítra bude pršet. |
-| `cs-a1-u038` | Пори року й одяг | весна, літо, осінь, зима | V zimě nosím teplou bundu. |
-| `cs-a1-u039` | Тіло | голова, рука, нога, спина, живіт | Bolí mě záda. |
-| `cs-a1-u040` | Застуда | кашель, нежить, горло, чай | Mám rýmu a kašel. |
-| `cs-a1-u041` | В аптеці | таблетки, краплі, рецепт | Máte něco na bolest? |
-| `cs-a1-u042` | Запис до лікаря | прийом, страхова, вільний час | Chci se objednat. |
-| `cs-a1-u043` | На прийомі | дихайте, роздягніться, рецепт | Od kdy to máte? |
-| `cs-a1-u044` | Зубний | зуб, пломба, болить | Bolí mě zub. |
-| `cs-a1-u045` | Терміновий виклик | швидка, поліція, пожежа, адреса | Potřebuju sanitku. Jsem na adrese... |
-| `cs-a1-u046` | Дитина в садочку | вихователька, забрати, хворіє | Přijdu pro syna ve čtyři. |
-| `cs-a1-u047` | Школа | урок, зошит, завдання | Dcera dneska nepřijde. |
-| `cs-a1-u048` | Іграшки й майданчик | гойдалка, м’яч, обережно | Pojď sem! Dávej pozor! |
-| `cs-a1-u049` | Домашні тварини | собака, кіт, повідець | Mám psa. Je hodný. |
-| `cs-a1-u050` | Зміна на роботі | ранкова, нічна, перерва | Mám noční. Kdy je pauza? |
-| `cs-a1-u051` | Інструменти | молоток, викрутка, драбина | Podej mi kladivo. |
-| `cs-a1-u052` | Робота на складі | коробка, палета, візок | Kam to mám dát? |
-| `cs-a1-u053` | Робота на кухні | ніж, мити, різати, готово | Je to hotové? |
-| `cs-a1-u054` | Прибирання в готелі | рушник, ковдра, номер | Pokoj je hotový. |
-| `cs-a1-u055` | Відпроситися | раніше піти, вихідний, хворий | Můžu dneska odejít dřív? |
-| `cs-a1-u056` | Зарплата | година, аванс, рахунок | Kdy bude výplata? |
-| `cs-a1-u057` | Документи | паспорт, посвідка, копія | Tady je můj pas. |
-| `cs-a1-u058` | Заповнити анкету | ім’я, адреса, підпис, дата | Co mám napsat sem? |
-| `cs-a1-u059` | В установі | черга, номерок, віконце | Jsem tady kvůli... |
-| `cs-a1-u060` | Пошта й посилки | бланк, посилка, забрати | Chci poslat balík. |
-| `cs-a1-u061` | Банк | рахунок, картка, переказ | Chci si otevřít účet. |
-| `cs-a1-u062` | Мобільний зв’язок | тариф, дані, поповнити | Chci dobít kredit. |
-| `cs-a1-u063` | Інтернет і Wi-Fi | пароль, мережа, не працює | Jaké je heslo? |
-| `cs-a1-u064` | Повідомлення друзям | пиши, відповім, скоро буду | Už jedu. Napíšu ti. |
-| `cs-a1-u065` | Дзвінок по телефону | передзвонити, не чую, помилка | Neslyším vás. Zavolám později. |
-| `cs-a1-u066` | Учора | вчорашні справи | Včera jsem byl doma. Co jsi dělal? |
-| `cs-a1-u067` | Минулі вихідні | поїздка, гості, відпочинок | Byli jsme v Praze. |
-| `cs-a1-u068` | Де ти жив раніше | країна, місто, переїзд | Dřív jsem bydlel v Kyjevě. |
-| `cs-a1-u069` | Завтра й потім | плани | Zítra budu pracovat. Půjdu nakupovat. |
-| `cs-a1-u070` | Нічого, ніхто, ніколи | заперечення | Nic nevím. Nikdo tu není. |
-| `cs-a1-u071` | Часто, інколи, завжди | частота | Někdy vařím. Vždycky platím kartou. |
-| `cs-a1-u072` | Більше, менше, краще | прості порівняння | Tohle je levnější. |
-| `cs-a1-u073` | Прошу зробити | прохання | Počkejte, prosím. Zavřete dveře. |
-| `cs-a1-u074` | Характер людей | веселий, спокійний, лінивий | Je moc milá. |
-| `cs-a1-u075` | Почуття | радий, втомлений, сердитий | Jsem unavený. Mám radost. |
+| `cs-a1-u001` | Знайомство на новій роботі | посада, команда, перший день | Dneska nastupuju. Kde se můžu převléknout? |
+| `cs-a1-u002` | Графік змін | ranní, odpolední, noční, volno | Kdy mám směnu? Mám volno. |
+| `cs-a1-u003` | Склад і техніка безпеки | rukavice, přilba, vozík, pozor | Dávejte pozor. Kde je sklad? |
+| `cs-a1-u004` | Прибирання | mop, kbelík, čistič, uklízet | Co mám uklidit? Kde je mop? |
+| `cs-a1-u005` | Кухня й обслуговування | objednávka, talíř, účet, stůl | Dva čaje na stůl pět. |
+| `cs-a1-u006` | Будова | cihla, lešení, nářadí, helma | Podejte mi kladivo. |
+| `cs-a1-u007` | Водій і доставка | auto, balík, adresa, doručit | Doručuju balík. |
+| `cs-a1-u008` | Зарплата словами | výplata, hodina, brigáda, hrubá, čistá | Kdy je výplata? Kolik za hodinu? |
+| `cs-a1-u009` | Договір словами | smlouva, zkušební doba, podpis | Kde to podepíšu? |
+| `cs-a1-u010` | Хворію й пишу шефу | nemocný, lékař, zítra nepřijdu | Jsem nemocný. Zítra nepřijdu. |
+| `cs-a1-u011` | Прошу вихідний | dovolená, volno, termín | Můžu dostat volno? |
+| `cs-a1-u012` | Проблема на роботі | chyba, rozbité, nefunguje, nahlásit | Nefunguje to. Musím to nahlásit. |
+| `cs-a1-u013` | Шукаю квартиру | pronájem, byt, 2+kk, cena | Hledám byt. Kolik je nájem? |
+| `cs-a1-u014` | Оголошення про оренду | volný od, poplatky, kauce, zařízený | Byt je volný od prvního. |
+| `cs-a1-u015` | Дивимося квартиру | prohlídka, balkon, hlučný, světlý | Můžu se podívat? |
+| `cs-a1-u016` | Договір оренди словами | nájemce, pronajímatel, měsíc, výpověď | Kdy platím nájem? |
+| `cs-a1-u017` | Депозит і платежі | kauce, záloha, převod, hotovost | Platím převodem. |
+| `cs-a1-u018` | Переїзд і ключі | stěhování, krabice, výtah, klíče | Kdy dostanu klíče? |
+| `cs-a1-u019` | Сусіди | patro, zvonek, hluk, dům | Bydlím ve třetím patře. |
+| `cs-a1-u020` | Що зламалось у квартирі | kohoutek, topení, zámek, oprava | Netopí to. Potřebuju opravu. |
+| `cs-a1-u021` | Лічильники й рахунки | elektřina, voda, plyn, faktura | Kde je elektroměr? |
+| `cs-a1-u022` | Пошта й посилки | pošta, balík, zásilka, vyzvednout | Přišel mi balík. |
+| `cs-a1-u023` | Банк і картка | účet, karta, PIN, banka | Chci si otevřít účet. |
+| `cs-a1-u024` | Банкомат | výběr, zůstatek, vložit, PIN | Kde je bankomat? |
+| `cs-a1-u025` | Супермаркет | regál, košík, pokladna, akce | Kde najdu mléko? |
+| `cs-a1-u026` | М’ясо, риба, сир | kuřecí, vepřové, ryba, sýr | Půl kila sýra, prosím. |
+| `cs-a1-u027` | Знижки й акції | sleva, akce, kupón, zlevněno | Je to ve slevě? |
+| `cs-a1-u028` | Одяг | tričko, kalhoty, boty, velikost | Hledám bundu. |
+| `cs-a1-u029` | Приміряти й купити | zkusit, kabinka, sedí, moc malé | Můžu si to zkusit? |
+| `cs-a1-u030` | Повернути товар | vrátit, reklamace, paragon | Chci to vrátit. |
+| `cs-a1-u031` | Техніка й телефон | nabíječka, obrazovka, rozbitý | Nabíječka nefunguje. |
+| `cs-a1-u032` | Скарга в магазині | stížnost, špatné, vrátit peníze | Mám stížnost. |
+| `cs-a1-u033` | Запис до лікаря | objednat, ordinace, termín | Chci se objednat. |
+| `cs-a1-u034` | Що болить | hlava, záda, břicho, bolest | Bolí mě záda. |
+| `cs-a1-u035` | Аптека | lék, tablety, recept, sirup | Potřebuju něco na kašel. |
+| `cs-a1-u036` | У лікаря | vyšetření, krev, rentgen, diagnóza | Jak dlouho to bolí? |
+| `cs-a1-u037` | Зуби | zub, zubař, plomba, bolest | Bolí mě zub. |
+| `cs-a1-u038` | Дитина хворіє | horečka, kašel, dětský lékař | Dcera má horečku. |
+| `cs-a1-u039` | Страхування словами | pojišťovna, karta pojištěnce | Kde je moje pojišťovna? |
+| `cs-a1-u040` | Швидка допомога | záchranka, nehoda, ihned, adresa | Zavolejte záchranku! |
+| `cs-a1-u041` | Автобус і поїзд | nádraží, spoj, odjezd, příjezd | Kdy jede další vlak? |
+| `cs-a1-u042` | Квитки | jízdenka, zpáteční, kontrola | Jednu zpáteční, prosím. |
+| `cs-a1-u043` | Як пройти | ulice, roh, přes, semafor | Jak se dostanu na nádraží? |
+| `cs-a1-u044` | Таксі й спільні поїздки | taxi, objednat, trasa | Jedu na nádraží. |
+| `cs-a1-u045` | Машина й заправка | auto, benzín, nafta, parkoviště | Plnou nádrž, prosím. |
+| `cs-a1-u046` | Велосипед | kolo, přilba, stezka, půjčit | Kde si půjčím kolo? |
+| `cs-a1-u047` | Контролер і штраф | revizor, pokuta, platná jízdenka | Mám platnou jízdenku. |
+| `cs-a1-u048` | Поїздка в інше місто | hotel, rezervace, noc, snídaně | Mám rezervaci. |
+| `cs-a1-u049` | Погода в дорозі | déšť, sníh, led, zpoždění | Vlak má zpoždění. |
+| `cs-a1-u050` | Úřad: перші кроки | úřad, přepážka, číslo, fronta | Kam mám jít? |
+| `cs-a1-u051` | Формуляри | vyplnit, údaje, příjmení, datum | Kde vyplním formulář? |
+| `cs-a1-u052` | Черга й термін | termín, čekárna, pořadí | Mám objednaný termín. |
+| `cs-a1-u053` | Заява | žádost, podat, příloha, kopie | Chci podat žádost. |
+| `cs-a1-u054` | Школа й садок | školka, třída, učitel, rodiče | Dcera chodí do školky. |
+| `cs-a1-u055` | Поліція словами | policie, nahlásit, ztráta, doklad | Ztratil jsem doklady. |
+| `cs-a1-u056` | Поштова скринька й листи | dopis, obálka, razítko | Přišel mi dopis. |
+| `cs-a1-u057` | Документи й копії | občanka, pas, kopie, originál | Potřebuju kopii. |
+| `cs-a1-u058` | Знайомство з людьми | těší mě, odkud jsi, co děláš | Co děláš v Česku? |
+| `cs-a1-u059` | Про себе за хвилину | věk, povolání, město, koníček | Je mi třicet. Pracuju jako řidič. |
+| `cs-a1-u060` | Родина | bratr, sestra, rodiče, děti | Mám sestru. |
+| `cs-a1-u061` | Друзі й плани | víkend, sraz, nápad, čas | Co děláš o víkendu? |
+| `cs-a1-u062` | У кафе з другом | objednat, platit, zvlášť | Platíme zvlášť. |
+| `cs-a1-u063` | Обід у ресторані | menu, polévka, hlavní jídlo, účet | Zaplatím, prosím. |
+| `cs-a1-u064` | Доставка їжі | objednávka, kurýr, doručení | Objednávka je na cestě. |
+| `cs-a1-u065` | Готую вдома | smažit, vařit, sůl, trouba | Vařím polévku. |
+| `cs-a1-u066` | Свята | Vánoce, Velikonoce, dárek, svátek | Veselé Vánoce! |
+| `cs-a1-u067` | Подарунок | koupit, balit, narozeniny | Všechno nejlepší! |
+| `cs-a1-u068` | Хобі | hrát, číst, kreslit, koníček | Rád čtu. |
+| `cs-a1-u069` | Спорт | běhat, plavat, fotbal, posilovna | Chodím běhat. |
+| `cs-a1-u070` | Чат і месенджери | zpráva, odpovědět, fotka | Napíšu ti zprávu. |
+| `cs-a1-u071` | Подзвонити | zavolat, zvonit, zpět | Zavolám zpátky. |
+| `cs-a1-u072` | Мій ранок | vstávat, snídaně, sprcha | Vstávám v šest. |
+| `cs-a1-u073` | Мій вечір | večeře, televize, spát | Jdu spát v jedenáct. |
+| `cs-a1-u074` | Мій тиждень | pracovní den, víkend, program | V sobotu odpočívám. |
+| `cs-a1-u075` | Плани на завтра | zítra, chtít, plánovat | Zítra mám volno. |
 
 ## A2: 800 уроков
 
 | Юнит | Тема | Слова | Фразы и опоры |
 |---|---|---|---|
-| `cs-a2-u001` | Плітки й новини | що сталося, чув, уяви | Slyšel jsi to? Představ si... |
-| `cs-a2-u002` | Кумедна історія | спочатку, раптом, нарешті | Nejdřív..., pak..., nakonec... |
-| `cs-a2-u003` | Чому так сталося | причина, через, тому | protože, proto, kvůli |
-| `cs-a2-u004` | Якщо буде час | умови й плани | Jestli budeš mít čas... Když prší... |
-| `cs-a2-u005` | Порада другові | спробуй, краще б, не варто | Měl bys... Zkus... |
-| `cs-a2-u006` | Ввічливе прохання | чи не могли б ви | Mohl byste mi pomoct? Chtěl bych... |
-| `cs-a2-u007` | Погодитися й відмовити | звісно, на жаль, не виходить | Bohužel to nejde. |
-| `cs-a2-u008` | Вибачитися по-людськи | запізнення, помилка, загладити | Omlouvám se, zaspal jsem. |
-| `cs-a2-u009` | Поскаржитися спокійно | заважає, шум, прошу | Vadí mi, že... |
-| `cs-a2-u010` | Похвалити | чудово, вийшло, молодець | To se ti povedlo. |
-| `cs-a2-u011` | Вакансії | повна зайнятість, досвід, оклад | Hledáte někoho na směny? |
-| `cs-a2-u012` | Резюме | освіта, досвід, навички | Mám praxi v... |
-| `cs-a2-u013` | Співбесіда | сильні сторони, чому ми | Proč chcete u nás pracovat? |
-| `cs-a2-u014` | Трудовий договір | випробувальний термін, відпустка | Na jak dlouho je smlouva? |
-| `cs-a2-u015` | Перший тиждень на роботі | навчання, правила, перепустка | Kdo mi to ukáže? |
-| `cs-a2-u016` | Безпека на роботі | каска, рукавиці, обережно | To je nebezpečné. |
-| `cs-a2-u017` | Колеги | обід, жарти, допомога | Můžeš mě zastoupit? |
-| `cs-a2-u018` | Помилка на роботі | зіпсував, виправити, попередити | Udělal jsem chybu. |
-| `cs-a2-u019` | Понаднормові | зміна, вихідні, доплата | Kolik je za přesčas? |
-| `cs-a2-u020` | Звільнення й нова робота | заява, останній день | Chci skončit k prvnímu. |
-| `cs-a2-u021` | Довідка й печатка | підтвердження, копія, завірити | Potřebuju potvrzení. |
-| `cs-a2-u022` | Продовжити дозвіл | термін дії, заява, фото | Do kdy to platí? |
-| `cs-a2-u023` | Лист від установи | строк, з’явитися, забрати | Co po mně chtějí? |
-| `cs-a2-u024` | Соціальна допомога | виплата, дохід, подати | Mám na to nárok? |
-| `cs-a2-u025` | Медична страховка | картка, внески, покриває | Hradí to pojišťovna? |
-| `cs-a2-u026` | Податки простими словами | декларація, повернення, рік | Kdy se podává přiznání? |
-| `cs-a2-u027` | Оренда без пасток | завдаток, акт, ремонт | Kdo platí opravy? |
-| `cs-a2-u028` | Переїзд | коробки, вантажівка, адреса | Pomůžeš mi se stěhováním? |
-| `cs-a2-u029` | Комунальні платежі | електрика, газ, вода, перерахунок | Mám nedoplatek. |
-| `cs-a2-u030` | Ремонт удома | фарба, стіна, дриль, плитка | Musíme vymalovat. |
-| `cs-a2-u031` | Меблі з інтернету | зібрати, шуруп, деталь бракує | Chybí mi jeden šroub. |
-| `cs-a2-u032` | Сортування сміття | пластик, папір, скло | Kam patří tohle? |
-| `cs-a2-u033` | Конфлікт із сусідами | тиша, прати, скарга | Po desáté je noční klid. |
-| `cs-a2-u034` | Кухня й рецепти | нарізати, варити, спекти | Nakrájejte cibuli. |
-| `cs-a2-u035` | Чеська кухня | свічкова, кнедлики, гуляш | Už jsi ochutnal svíčkovou? |
-| `cs-a2-u036` | У пивній | кухоль, рахунок, компанія | Ještě jedno, prosím. |
-| `cs-a2-u037` | Алергії й дієти | без глютену, горіхи, не їм | Jsem alergický na ořechy. |
-| `cs-a2-u038` | Ринок і фермери | свіжий, сезон, домашній | Je to čerstvé? |
-| `cs-a2-u039` | Онлайн-покупки | кошик, доставка, відгук | Zboží nepřišlo. |
-| `cs-a2-u040` | Рекламація | гарантія, дефект, обмін | Chci to reklamovat. |
-| `cs-a2-u041` | Знижки й підписки | картка, скасувати, акція | Jak zruším předplatné? |
-| `cs-a2-u042` | Вживані речі | стан, торг, зустріч | Je to ještě k mání? |
-| `cs-a2-u043` | Перукарня | коротко, пофарбувати, проділ | Jen zkrátit konečky. |
-| `cs-a2-u044` | Манікюр і салон | запис, колір, довжина | Máte volno ve čtvrtek? |
-| `cs-a2-u045` | Автосервіс | гальма, олія, шини | Něco tam klepe. |
-| `cs-a2-u046` | Дорожня поліція | штраф, швидкість, документи | Co jsem porušil? |
-| `cs-a2-u047` | Поїзд запізнюється | пересадка, компенсація | Stihnu přestup? |
-| `cs-a2-u048` | Готель | бронювання, сніданок, номер | Mám rezervaci na jméno... |
-| `cs-a2-u049` | Екскурсія | замок, гід, вхід | Kdy začíná prohlídka? |
-| `cs-a2-u050` | Гори й ліс | стежка, рюкзак, гриби | Jak daleko je to na vrchol? |
-| `cs-a2-u051` | Озеро й басейн | рушник, глибоко, рятувальник | Umíš plavat? |
-| `cs-a2-u052` | За кордон | кордон, віза, багаж | Máte něco k proclení? |
-| `cs-a2-u053` | Літак | посадка, вихід, ручна поклажа | Kde je odbavení? |
-| `cs-a2-u054` | Загубив речі | гаманець, знахідки, опис | Ztratil jsem peněženku. |
-| `cs-a2-u055` | Крадіжка | поліція, заява, свідок | Ukradli mi telefon. |
-| `cs-a2-u056` | У лікарні | відділення, операція, відвідини | Jak dlouho tu budu? |
-| `cs-a2-u057` | Аналізи | кров, натще, результати | Musím být nalačno? |
-| `cs-a2-u058` | Вагітність і малюк | терміни, коляска, підгузок | Kdy máte termín? |
-| `cs-a2-u059` | Педіатр | щеплення, висип, вага | Má vyrážku. |
-| `cs-a2-u060` | Очі й окуляри | зір, лінзи, далеко | Nevidím dobře na dálku. |
-| `cs-a2-u061` | Спорт і зал | абонемент, вправа, тренер | Chodím do posilovny. |
-| `cs-a2-u062` | Сон і втома | безсоння, відпочити, стрес | Špatně spím. |
-| `cs-a2-u063` | Батьківські збори | оцінки, поведінка, вчителька | Jak se mu daří? |
-| `cs-a2-u064` | Шкільна їдальня й екскурсії | оплата, згода, речі | Co má mít s sebou? |
-| `cs-a2-u065` | Друзі дитини | ночівля, день народження | Může k nám Petr přijít? |
-| `cs-a2-u066` | Підліток удома | телефон, правила, вчасно | V kolik se vrátíš? |
-| `cs-a2-u067` | Кохання й побачення | подобатися, зустрічатися | Líbíš se mi. |
-| `cs-a2-u068` | Весілля | наречена, свідок, вітання | Hodně štěstí! |
-| `cs-a2-u069` | Посваритися й помиритися | образитися, пробачити | Nezlob se na mě. |
-| `cs-a2-u070` | Батьки й літні люди | допомога, ліки, турбота | Potřebuje pomoct s nákupem. |
-| `cs-a2-u071` | Втрата й підтримка | співчуття, поруч | Je mi to moc líto. |
-| `cs-a2-u072` | Кіно й серіали | герой, кінець, смішний | O čem to je? |
-| `cs-a2-u073` | Музика й концерти | квиток, сцена, наживо | Jakou hudbu posloucháš? |
-| `cs-a2-u074` | Книжки й подкасти | історія, цікавий, частина | Doporuč mi něco. |
-| `cs-a2-u075` | Соцмережі | пост, підписник, коментар | Sleduju ho na Instagramu. |
-| `cs-a2-u076` | Смартфон і програми | оновити, пам’ять, пароль | Zapomněl jsem heslo. |
-| `cs-a2-u077` | Комп’ютер | файл, зберегти, друк | Nejde mi to otevřít. |
-| `cs-a2-u078` | Шахрайські SMS | посилання, код, не клікай | To je podvod. |
-| `cs-a2-u079` | Повідомлення установам | привітання, прохання, підпис | Dobrý den, prosím o... |
-| `cs-a2-u080` | Читаємо як на іспиті A2 | оголошення, листи, таблиці | тренування читання й письма |
+| `cs-a2-u001` | Розмова про роботу з колегами | obědová pauza, šéf, úkol, termín |  |
+| `cs-a2-u002` | Співбесіда: перші питання | životopis, zkušenosti, nabídka |  |
+| `cs-a2-u003` | Резюме й мотиваційний лист | vzdělání, jazyky, zkušenosti |  |
+| `cs-a2-u004` | Графік і понаднормові | přesčas, víkend, příplatek |  |
+| `cs-a2-u005` | Відпустка й лікарняний | dovolená, neschopenka, nahlásit |  |
+| `cs-a2-u006` | Розрахунковий лист | hrubá mzda, odvody, čistá mzda |  |
+| `cs-a2-u007` | Конфлікт у команді | nedorozumění, omluva, řešení |  |
+| `cs-a2-u008` | Навчання на роботі | školení, certifikát, kurz |  |
+| `cs-a2-u009` | Нова посада | povýšení, odpovědnost, tým |  |
+| `cs-a2-u010` | Звільнення і заміна роботи | výpověď, výpovědní doba, náhrada |  |
+| `cs-a2-u011` | Оренда: проблеми з орендодавцем | porucha, oprava, dohoda |  |
+| `cs-a2-u012` | Комунальні платежі | zálohy, vyúčtování, přeplatek |  |
+| `cs-a2-u013` | Домовленість із сусідами | pravidla, hluk, klid |  |
+| `cs-a2-u014` | Перші покупки в нову квартиру | nábytek, spotřebič, doprava |  |
+| `cs-a2-u015` | Ремонт і майстри | instalatér, elektrikář, rozpočet |  |
+| `cs-a2-u016` | Рахунки й підписки | tarif, předplatné, zrušit |  |
+| `cs-a2-u017` | Інтернет і мобільний тариф | data, tarif, smlouva |  |
+| `cs-a2-u018` | Страховка авто й цивільна | pojištění, škoda, hlášení |  |
+| `cs-a2-u019` | Покупка вживаної речі | inzerát, stav, sleva |  |
+| `cs-a2-u020` | Онлайн-покупки | objednávka, doručení, reklamace |  |
+| `cs-a2-u021` | У лікаря: розмова детальніше | příznaky, lék, léčba |  |
+| `cs-a2-u022` | Результати аналізів | výsledek, hodnota, kontrola |  |
+| `cs-a2-u023` | Психолог і стрес | únava, spánek, úzkost |  |
+| `cs-a2-u024` | Спеціаліст і направлення | specialista, výměnný lístek |  |
+| `cs-a2-u025` | Аптека: поради | vedlejší účinky, dávkování |  |
+| `cs-a2-u026` | Здоров’я дитини | očkování, prohlídka, školka |  |
+| `cs-a2-u027` | Харчування й дієта | zdravé jídlo, alergie, nemoc |  |
+| `cs-a2-u028` | Відвідини лікарні | návštěva, oddělení, pokoj |  |
+| `cs-a2-u029` | Úřad: запис і візит | objednání, přepážka, doklady |  |
+| `cs-a2-u030` | Заява: типові помилки | vyplnit, doplnit, opravit |  |
+| `cs-a2-u031` | Посвідчення й терміни | platnost, prodloužení |  |
+| `cs-a2-u032` | Школа: батьківські збори | třídní učitel, hodnocení |  |
+| `cs-a2-u033` | Дитина в школі | úkoly, známky, kroužek |  |
+| `cs-a2-u034` | Садок: адаптація | adaptace, režim, školka |  |
+| `cs-a2-u035` | Дозвілля дитини | kroužek, hřiště, výlet |  |
+| `cs-a2-u036` | Банк: кредит словами | úvěr, splátka, úrok |  |
+| `cs-a2-u037` | Заощадження й бюджет | šetřit, rozpočet, výdaj |  |
+| `cs-a2-u038` | Страхова подія | škoda, pojistka, hlásit |  |
+| `cs-a2-u039` | Податки словами | daň, přiznání, termín |  |
+| `cs-a2-u040` | Громадський транспорт у великому місті | linka, přestup, jízdní řád |  |
+| `cs-a2-u041` | Подорож поїздом на велику відстань | nástupiště, přípoj, zpoždění |  |
+| `cs-a2-u042` | Авто: техогляд і сервіс | servis, oprava, pneumatiky |  |
+| `cs-a2-u043` | Подорож за кордон | letenka, kufr, celnice |  |
+| `cs-a2-u044` | Готель і хостел | rezervace, pokoj, snídaně |  |
+| `cs-a2-u045` | Екскурсія й туризм | památka, průvodce, vstupenka |  |
+| `cs-a2-u046` | Природа й походи | hory, stezka, výlet |  |
+| `cs-a2-u047` | Прогноз погоди | předpověď, srážky, teplota |  |
+| `cs-a2-u048` | Ресторан: замовлення з побажаннями | alergie, bez, porce |  |
+| `cs-a2-u049` | Рецепти й готування | postup, ingredience, trouba |  |
+| `cs-a2-u050` | Чеська кухня | svíčková, knedlíky, guláš |  |
+| `cs-a2-u051` | Свята й традиції | Vánoce, Velikonoce, tradice |  |
+| `cs-a2-u052` | Розмова про фільми й серіали | děj, herec, doporučit |  |
+| `cs-a2-u053` | Музика й концерти | koncert, vstupenka, kapela |  |
+| `cs-a2-u054` | Читання й книги | kniha, autor, příběh |  |
+| `cs-a2-u055` | Новини: заголовки | zpráva, událost, titulek |  |
+| `cs-a2-u056` | Соцмережі | příspěvek, komentář, sledovat |  |
+| `cs-a2-u057` | Спорт: команди й матчі | zápas, tým, výsledek |  |
+| `cs-a2-u058` | Здоровий спосіб життя | pohyb, spánek, strava |  |
+| `cs-a2-u059` | Свята родини | oslava, hosté, dárky |  |
+| `cs-a2-u060` | Знайомство: глибша розмова | zájmy, plány, zkušenosti |  |
+| `cs-a2-u061` | Побачення й стосунки | seznámení, pozvání, vztah |  |
+| `cs-a2-u062` | Дружба і конфлікти | nedorozumění, omluva |  |
+| `cs-a2-u063` | Запрошення в гості | pozvání, host, přinést |  |
+| `cs-a2-u064` | Скарга в ресторані | stížnost, špatné, vrátit |  |
+| `cs-a2-u065` | Скарга сусідам | hluk, prosba, domluva |  |
+| `cs-a2-u066` | Телефонна розмова: офіс | spojit, nepřítomen, zpráva |  |
+| `cs-a2-u067` | Електронний лист: простий | předmět, příloha, pozdrav |  |
+| `cs-a2-u068` | Заява про послугу | formulář, žádost, odpověď |  |
+| `cs-a2-u069` | Договір: що підписую | smlouva, podmínky, odstoupení |  |
+| `cs-a2-u070` | Права покупця словами | reklamace, záruka, vrátit |  |
+| `cs-a2-u071` | Що я робив вчора | včera, minulý týden, stalo se |  |
+| `cs-a2-u072` | Мої плани | budu, plánuju, chtěl bych |  |
+| `cs-a2-u073` | Порівняння: більше, краще | lepší, horší, nejlepší |  |
+| `cs-a2-u074` | Умовні прохання | mohl byste, chtěl bych |  |
+| `cs-a2-u075` | Поради й пропозиції | doporučuju, zkus, měl bys |  |
+| `cs-a2-u076` | Опис людини й речі | vypadat, vysoký, barva |  |
+| `cs-a2-u077` | Місто, де я живу | čtvrť, náměstí, doprava |  |
+| `cs-a2-u078` | Мій тиждень докладно | rozvrh, povinnosti, volný čas |  |
+| `cs-a2-u079` | Мій перший рік у Чехії | zkušenost, změna, plán |  |
+| `cs-a2-u080` | Підсумок A2 | все разом |  |
 
 ## B1: 700 уроков
 
 | Юнит | Тема | Слова | Фразы и опоры |
 |---|---|---|---|
-| `cs-b1-u001` | Як говорять насправді | розмовна вимова й форми | Dobrej den. Seš doma? Von neví. |
-| `cs-b1-u002` | Слова-паразити | звучати живо | prostě, jako, vlastně, hele |
-| `cs-b1-u003` | Переписка з друзями | скорочення, емоції | jj, nn, čs, měj se |
-| `cs-b1-u004` | Жарти й іронія | серйозно чи ні | No výborně. To se ti teda povedlo. |
-| `cs-b1-u005` | Фрази з тілом | голова, рука, ніс у висловах | Mám toho plný zuby. |
-| `cs-b1-u006` | Прислів’я на щодень | п’ять-сім живих прислів’їв | Bez práce nejsou koláče. |
-| `cs-b1-u007` | Здивування й обурення | реакції | To snad ne! To si děláš legraci! |
-| `cs-b1-u008` | Підтримати розмову | уточнити, відреагувати | Fakt? A co ty na to? |
-| `cs-b1-u009` | Перевести тему | м’яко змінити розмову | Mimochodem... Když už o tom mluvíme... |
-| `cs-b1-u010` | Уточнити й перепитати | правильно зрозуміти | Jestli tomu dobře rozumím... |
-| `cs-b1-u011` | Переказати розмову | хто що сказав | Říkal, že přijde. Ptala se, jestli... |
-| `cs-b1-u012` | Попросити передати | доручення | Vyřiď mu, ať zavolá. |
-| `cs-b1-u013` | Якби я мав мільйон | мрії | Kdybych měl čas, jel bych... |
-| `cs-b1-u014` | Мало бути інакше | шкодувати, робити висновок | Měl jsem to říct dřív. |
-| `cs-b1-u015` | Щоб усе вийшло | мета, прохання | Chci, abys přišel. aby |
-| `cs-b1-u016` | Хоча, зате, попри | два боки справи | sice..., ale; i když; přesto |
-| `cs-b1-u017` | Приїхав, заїхав, виїхав | рух і дорога | přijet, zajet, odjet, dojet |
-| `cs-b1-u018` | Дописав, переписав, підписав | робота з текстом | dopsat, přepsat, podepsat |
-| `cs-b1-u019` | Чекати на, боятися чогось | сталі сполуки | čekat na, bát se, těšit se na |
-| `cs-b1-u020` | Двоє, обоє, півтора | кількість у розмові | oba, půl druhého, několik |
-| `cs-b1-u021` | Підвищення зарплати | аргументи, результат | Rád bych probral svůj plat. |
-| `cs-b1-u022` | Нарада | тема, термін, пропозиція | Navrhuju, abychom... |
-| `cs-b1-u023` | Лист клієнту | вкладення, відповідь, термін | V příloze posílám... |
-| `cs-b1-u024` | Складний начальник | межі, непорозуміння | Potřebuju si to s vámi vyjasnit. |
-| `cs-b1-u025` | Командна робота | розподілити, встигнути | Kdo si to vezme na starost? |
-| `cs-b1-u026` | Криза й дедлайн | пріоритети, перенести | Nestíháme termín. |
-| `cs-b1-u027` | Звільнення без сварок | домовленість, строк | Odcházím dohodou. |
-| `cs-b1-u028` | Перекваліфікація | курс, сертифікат, нова професія | Chci změnit obor. |
-| `cs-b1-u029` | Живностенський лист | дозвіл, рахунок-фактура | Podnikám na živnost. |
-| `cs-b1-u030` | Перші клієнти | ціна, пропозиція, відгук | Připravím vám nabídku. |
-| `cs-b1-u031` | Будівництво й ремонт | замір, матеріал, етапи | Kdy dorazí materiál? |
-| `cs-b1-u032` | Склад і логістика | приймання, облік, брак | Nesedí počet kusů. |
-| `cs-b1-u033` | Догляд за людьми | зміна, допомогти встати, режим | Jak se dnes cítíte? |
-| `cs-b1-u034` | Ресторан: робота в залі | бронь, скарга, чайові | Hned to napravím. |
-| `cs-b1-u035` | Продажі й консультація | потреба, порада, заперечення | Co přesně hledáte? |
-| `cs-b1-u036` | Іпотека й кредит | відсоток, внесок, строк | Jaká je splátka? |
-| `cs-b1-u037` | Страховий випадок | збиток, фото, виплата | Chci nahlásit škodu. |
-| `cs-b1-u038` | Дрібний шрифт договору | умова, штраф, розірвати | Na co si dát pozor? |
-| `cs-b1-u039` | Перевірити рахунок | переплата, борг, помилка | Účtovali mi to dvakrát. |
-| `cs-b1-u040` | Купити авто | пробіг, техогляд, торг | Nebyla bouraná? |
-| `cs-b1-u041` | Сімейний бюджет | витрати, відкласти, дорожчає | Musíme víc šetřit. |
-| `cs-b1-u042` | Новини без словника | заголовок, подія, джерело | Podle policie... |
-| `cs-b1-u043` | Як влаштована Чехія | уряд, край, староста | Kdo o tom rozhoduje? |
-| `cs-b1-u044` | Історія за десять дат | 1918, 1968, 1989, 1993 | Co se tehdy stalo? |
-| `cs-b1-u045` | Вибори й громада | голосувати, зустріч, скарга | Chci něco změnit v obci. |
-| `cs-b1-u046` | Права й обов’язки | мати право, повинен | Mám právo na... |
-| `cs-b1-u047` | Поліція й протокол | свідок, опис, підпис | Viděl jsem, jak... |
-| `cs-b1-u048` | Міграція й посвідка | заява, рішення, причина | Žádost je v řízení. |
-| `cs-b1-u049` | Дискримінація й повага | назвати проблему спокійно | To mi není příjemné. |
-| `cs-b1-u050` | Волонтерство | допомога, організація, час | Jak se můžu zapojit? |
-| `cs-b1-u051` | Дослідження в лікарні | знімок, направлення, підготовка | Co to vyšetření obnáší? |
-| `cs-b1-u052` | Операція й відновлення | згода, реабілітація | Kdy budu moct chodit? |
-| `cs-b1-u053` | Психолог і стрес | тривога, підтримка, прийом | Potřebuju si s někým promluvit. |
-| `cs-b1-u054` | Здорові звички | рух, звичка, міра | Snažím se jíst líp. |
-| `cs-b1-u055` | Особистий кордон | сказати ні, пояснити | Tohle já nedělám. |
-| `cs-b1-u056` | Стосунки на відстані | сумувати, довіра | Chybíš mi. |
-| `cs-b1-u057` | Розлучення й домовленості | опіка, графік | Domluvili jsme se na... |
-| `cs-b1-u058` | Діти й гаджети | правила, час, безпека | Kolik času denně? |
-| `cs-b1-u059` | Вибір школи | вступ, рівень, день відкритих дверей | Jak probíhají přijímačky? |
-| `cs-b1-u060` | Студентське життя | гуртожиток, залік, розклад | Mám zápočet v úterý. |
-| `cs-b1-u061` | Реферат і презентація | тема, план, джерело | Budu mluvit o... |
-| `cs-b1-u062` | Іспит: зібратися й скласти | квиток, підготовка, оцінка | Držte mi palce! |
-| `cs-b1-u063` | Подорож дикунами | намет, маршрут, вогнище | Kde se dá stanovat? |
-| `cs-b1-u064` | Прага й Брно | місцеві слова, мешканці | Jedu šalinou. |
-| `cs-b1-u065` | Традиції й фестивалі | карнавал, ярмарок, звичай | Co se tady slaví? |
-| `cs-b1-u066` | Чеський гумор і казки | герой, мораль, сміх | Znáš ten vtip? |
-| `cs-b1-u067` | Природа й довкілля | річка, ліс, забруднення | Co s tím můžeme dělat? |
-| `cs-b1-u068` | Наука навколо нас | дослід, відкриття, доказ | Vědci zjistili, že... |
-| `cs-b1-u069` | Моя думка | за, проти, на мій погляд | Podle mě... Nesouhlasím s tím. |
-| `cs-b1-u070` | Моя історія за дві хвилини | зв’язна розповідь | Všechno začalo, když... |
+| `cs-b1-u001` | Співбесіда: складні питання | silné stránky, slabiny, plat |  |
+| `cs-b1-u002` | Переговори про зарплату | nabídka, benefity, kompromis |  |
+| `cs-b1-u003` | Нарада: бере слово | návrh, shrnutí, souhlas |  |
+| `cs-b1-u004` | Електронні листи на роботі | formální, příloha, připomenutí |  |
+| `cs-b1-u005` | Презентація проєкту | cíl, výsledek, shrnutí |  |
+| `cs-b1-u006` | Подання скарги на роботі | stížnost, nadřízený, řešení |  |
+| `cs-b1-u007` | Робочий контракт: нюанси | výpověď, konkurenční doložka |  |
+| `cs-b1-u008` | Безробіття й підтримка словами | evidence, úřad práce, podpora |  |
+| `cs-b1-u009` | Підприємництво: перші кроки | živnost, daň, účet |  |
+| `cs-b1-u010` | Клієнти й послуги | nabídka, objednávka, faktura |  |
+| `cs-b1-u011` | Оренда: суперечки | vrácení kauce, poškození |  |
+| `cs-b1-u012` | Купівля квартири словами | hypotéka, nabídka, katastr |  |
+| `cs-b1-u013` | Ремонт: домовленість з майстром | zakázka, termín, záruka |  |
+| `cs-b1-u014` | Страхування майна | pojistka, škoda, plnění |  |
+| `cs-b1-u015` | Домовласник і сусіди | společenství, schůze, správce |  |
+| `cs-b1-u016` | Лікар: складні випадки | chronický, léčba, kontrola |  |
+| `cs-b1-u017` | Операція й лікарня словами | souhlas, zákrok, rekonvalescence |  |
+| `cs-b1-u018` | Психічне здоров’я | stres, vyhoření, pomoc |  |
+| `cs-b1-u019` | Дитячий лікар | vývoj, prohlídka, očkování |  |
+| `cs-b1-u020` | Старші родичі й догляд | péče, domov, pečovatel |  |
+| `cs-b1-u021` | Школа: проблеми | šikana, hodnocení, třídní |  |
+| `cs-b1-u022` | Вища освіта в Чехії | univerzita, přihláška, semestr |  |
+| `cs-b1-u023` | Нострифікація словами | uznání, diplom, překlad |  |
+| `cs-b1-u024` | Курси й навчання дорослих | rekvalifikace, kurz, certifikát |  |
+| `cs-b1-u025` | Мовні іспити словами | zkouška, úroveň, příprava |  |
+| `cs-b1-u026` | Складні розмови з чиновником | vysvětlit, doložit, odvolání |  |
+| `cs-b1-u027` | Громадянство й пмж словами | pobyt, doba, žádost |  |
+| `cs-b1-u028` | Міграційні терміни | vízum, prodloužení, ředitelství |  |
+| `cs-b1-u029` | Вибори й громада словами | volby, kandidát, program |  |
+| `cs-b1-u030` | Права споживача | reklamace, záruka, odstoupení |  |
+| `cs-b1-u031` | Фінанси: кредити, лізинг | splátka, úrok, poplatek |  |
+| `cs-b1-u032` | Пенсійні словами | důchod, spoření, pojištění |  |
+| `cs-b1-u033` | Інвестиції: словами | akcie, fond, riziko |  |
+| `cs-b1-u034` | Банківські проблеми | blokace, podvod, reklamace |  |
+| `cs-b1-u035` | Шахрайство й безпека | podvod, heslo, phishing |  |
+| `cs-b1-u036` | Подорожі: складні ситуації | zrušený let, náhrada, pojištění |  |
+| `cs-b1-u037` | Оренда авто | půjčovna, pojištění, spoluúčast |  |
+| `cs-b1-u038` | ДТП і поліція | nehoda, záznam, svědek |  |
+| `cs-b1-u039` | Подорож у гори | trasa, vybavení, bezpečnost |  |
+| `cs-b1-u040` | Рестораці і ввічливі скарги | nespokojený, reklamovat |  |
+| `cs-b1-u041` | Кулінарія: чеські традиції | pečení, zabíjačka, koláče |  |
+| `cs-b1-u042` | Чехія й історія: основи | republika, říše, osmdesátý osmý |  |
+| `cs-b1-u043` | Чеська культура й гумор | vtip, zvyk, ironie |  |
+| `cs-b1-u044` | Фільми й театр | režie, hra, recenze |  |
+| `cs-b1-u045` | Література: чеські автори | román, povídka, autor |  |
+| `cs-b1-u046` | Музика: огляд | žánr, koncert, píseň |  |
+| `cs-b1-u047` | Гумор і меми | vtip, ironie, narážka |  |
+| `cs-b1-u048` | Новини: читання статті | titulek, zdroj, tvrzení |  |
+| `cs-b1-u049` | Думки й аргументи | podle mě, souhlasím, nesouhlasím |  |
+| `cs-b1-u050` | Дебати про суспільство | názor, argument, protiargument |  |
+| `cs-b1-u051` | Екологія й побут | třídění, odpad, úspora |  |
+| `cs-b1-u052` | Технології й приватність | data, souhlas, aplikace |  |
+| `cs-b1-u053` | Робота з документами | smlouva, příloha, kopie |  |
+| `cs-b1-u054` | Сімейні конфлікти | rozvod, výživné, opatrovnictví |  |
+| `cs-b1-u055` | Діти й виховання | výchova, hranice, odměna |  |
+| `cs-b1-u056` | Стосунки: складні розмови | omluva, kompromis, hranice |  |
+| `cs-b1-u057` | Приятелі й зустрічі | pozvání, odmítnutí, domluva |  |
+| `cs-b1-u058` | Свята: розмови про традиції | zvyk, tradice, oslava |  |
+| `cs-b1-u059` | Хобі й спільноти | spolek, klub, setkání |  |
+| `cs-b1-u060` | Спорт: подія | závod, trénink, soupeř |  |
+| `cs-b1-u061` | Історії з життя | vyprávění, minulost, pointa |  |
+| `cs-b1-u062` | Опис досвіду | zkušenost, výsledek, ponaučení |  |
+| `cs-b1-u063` | Пояснення причин | protože, kvůli, proto |  |
+| `cs-b1-u064` | Гіпотези й побажання | kdyby, přál bych si |  |
+| `cs-b1-u065` | Подяка й вибачення: нюанси | děkuju vřele, omlouvám se |  |
+| `cs-b1-u066` | Складні телефонні розмови | reklamace, zástupce, požadavek |  |
+| `cs-b1-u067` | Письмо: скарга | formální, požadavek, lhůta |  |
+| `cs-b1-u068` | Письмо: подяка й запрошення | vážený, děkujeme, srdečně |  |
+| `cs-b1-u069` | Робота з клієнтами: складні випадки | klient, stížnost, kompromis |  |
+| `cs-b1-u070` | Підсумок B1 | все разом |  |
 
 ## B2: 500 уроков
 
 | Юнит | Тема | Слова | Фразы и опоры |
 |---|---|---|---|
-| `cs-b2-u001` | Сказати те саме інакше | синоніми, перефразувати | jinými slovy, to znamená |
-| `cs-b2-u002` | Точне дієслово | відтінки дії | prohlédnout, přehlédnout, nahlédnout |
-| `cs-b2-u003` | Стійкі сполуки | брати до уваги, дати зрозуміти | vzít v úvahu, dát najevo |
-| `cs-b2-u004` | Маленькі слова з характером | частки | přece, snad, prý, vždyť |
-| `cs-b2-u005` | Головне в кінці | наголосити думку порядком слів | Tohle udělal Petr. |
-| `cs-b2-u006` | Розмовно чи офіційно | вибір за адресатом | barák, dům, objekt |
-| `cs-b2-u007` | Ідіоми про гроші | ощадливість, борг, багатство | mít hluboko do kapsy |
-| `cs-b2-u008` | Ідіоми про роботу | старання, лінь, поспіх | mít obě ruce levé |
-| `cs-b2-u009` | Ідіоми про людей | характер, звички | je to číslo |
-| `cs-b2-u010` | Натяки й недомовки | зрозуміти «ні» | To by šlo... Uvidíme. |
-| `cs-b2-u011` | Складне речення легко | зв’язки без плутанини | pokud, jelikož, aniž by |
-| `cs-b2-u012` | Зібрати думку докупи | висновок, підсумок | z toho plyne, celkově vzato |
-| `cs-b2-u013` | Обережно припустити | імовірність | zřejmě, pravděpodobně, nejspíš |
-| `cs-b2-u014` | Заперечити коректно | поступка й контраргумент | chápu, ale; nicméně |
-| `cs-b2-u015` | Причина й наслідок | пояснити ланцюжок | v důsledku, díky, vinou |
-| `cs-b2-u016` | Презентація | вступ, слайд, запитання | Dovolte mi představit... |
-| `cs-b2-u017` | Переговори | умова, поступка, угода | Můžeme se sejít na půl cesty? |
-| `cs-b2-u018` | Скарга клієнта | заспокоїти, запропонувати | Chápu vaše rozčílení. |
-| `cs-b2-u019` | Відгук колезі | похвала, порада | Oceňuju..., příště bych... |
-| `cs-b2-u020` | Керувати людьми | доручити, перевірити | Spoléhám na vás. |
-| `cs-b2-u021` | Проєкт від ідеї до звіту | етап, ризик, результат | Shrnu, kde jsme. |
-| `cs-b2-u022` | Маркетинг і реклама | аудиторія, бренд, довіра | Na koho cílíme? |
-| `cs-b2-u023` | IT і програмування | помилка, реліз, вимога | Máme bug v aplikaci. |
-| `cs-b2-u024` | Фінанси компанії | дохід, витрати, прибуток | Tržby vzrostly o... |
-| `cs-b2-u025` | Кадри й найм | кандидат, адаптація | Koho vlastně hledáme? |
-| `cs-b2-u026` | Будівельний проєкт | дозвіл, кошторис, термін | Rozpočet nevychází. |
-| `cs-b2-u027` | Медична професія | пацієнт, огляд, передача зміни | Pacient si stěžuje na... |
-| `cs-b2-u028` | Сфера послуг і бренд | якість, стандарт, відгук | Co nám hosté vytýkají? |
-| `cs-b2-u029` | Договір і спір | порушення, претензія | Došlo k porušení smlouvy. |
-| `cs-b2-u030` | Оскаржити рішення | підстава, строк, доказ | Odvolávám se proti... |
-| `cs-b2-u031` | Спадок і нерухомість | частка, власник, реєстр | Kdo je zapsaný vlastník? |
-| `cs-b2-u032` | Інфляція й ціни | зростання, купівельна сила | Ceny rostou rychleji než mzdy. |
-| `cs-b2-u033` | Ринок праці | попит, брак, автоматизація | Chybí lidé v oboru... |
-| `cs-b2-u034` | Графік і цифри | частка, тенденція, порівняння | Podíl klesl na třetinu. |
-| `cs-b2-u035` | Факт чи думка | джерело, перевірка | údajně, prokazatelně |
-| `cs-b2-u036` | Фейки й маніпуляції | прийом, емоція, заголовок | Komu to prospívá? |
-| `cs-b2-u037` | Коментарі й дебати | теза, особиста атака | To s tím nesouvisí. |
-| `cs-b2-u038` | Штучний інтелект | дані, ризик, користь | Nahradí nás stroje? |
-| `cs-b2-u039` | Приватність і безпека | дані, згода, витік | Kdo má přístup k mým datům? |
-| `cs-b2-u040` | Клімат і енергія | викиди, джерело, економія | Odkud bereme energii? |
-| `cs-b2-u041` | Місто майбутнього | транспорт, житло, простір | Jak má vypadat centrum? |
-| `cs-b2-u042` | Село й місто | спосіб життя, послуги | Na vesnici se žije jinak. |
-| `cs-b2-u043` | Покоління | цінності, суперечки | Za našich časů... |
-| `cs-b2-u044` | Стереотипи про чехів і нас | узагальнення, досвід | Ne každý Čech pije pivo. |
-| `cs-b2-u045` | Мотивація й звички | ціль, зрив, підтримка | Jak vydržet? |
-| `cs-b2-u046` | Мистецтво й смак | враження, тлумачення | Nejsem si jistý, co tím chtěl říct. |
-| `cs-b2-u047` | Рецензія на фільм | сюжет, гра, оцінка | Film stojí za vidění. |
-| `cs-b2-u048` | Мотиваційний лист | досвід, причина, внесок | Zaujala mě vaše nabídka. |
-| `cs-b2-u049` | Стаття й допис | заголовок, приклад, висновок | Jak zaujmout čtenáře? |
-| `cs-b2-u050` | Вечір серед чехів | усе разом: жарти, думки, історії | змішана жива розмова |
+| `cs-b2-u001` | Робота: роль і відповідальність | kompetence, odpovědnost, hierarchie |  |
+| `cs-b2-u002` | Управління командою | delegovat, motivace, zpětná vazba |  |
+| `cs-b2-u003` | Переговори: складні | argumentovat, ústupek, nabídka |  |
+| `cs-b2-u004` | Презентація на роботі | struktura, graf, závěr |  |
+| `cs-b2-u005` | Ділове листування: B2 | formální, připomenutí, námitka |  |
+| `cs-b2-u006` | Контракти: умови | odpovědnost, sankce, výpověď |  |
+| `cs-b2-u007` | Підприємництво: розвиток | zakázka, zisk, náklady |  |
+| `cs-b2-u008` | Маркетинг і продажі | klient, nabídka, konverze |  |
+| `cs-b2-u009` | Бухгалтерія словами | faktura, daň, účetnictví |  |
+| `cs-b2-u010` | Юридична лексика: основи | smlouva, nárok, lhůta |  |
+| `cs-b2-u011` | Суспільство: нерівність | příjem, rozdíl, šance |  |
+| `cs-b2-u012` | Імміграція й інтеграція | integrace, jazyk, komunita |  |
+| `cs-b2-u013` | Політика словами | vláda, volby, zákon |  |
+| `cs-b2-u014` | Економіка: новини | inflace, růst, cena |  |
+| `cs-b2-u015` | Медіа й маніпуляції | zdroj, zkreslení, fakt |  |
+| `cs-b2-u016` | Освіта: система | škola, maturita, univerzita |  |
+| `cs-b2-u017` | Наука й технології | výzkum, vynález, data |  |
+| `cs-b2-u018` | Екологія: проблеми | klima, emise, odpad |  |
+| `cs-b2-u019` | Здоров’я: система | pojišťovna, ambulance, příspěvek |  |
+| `cs-b2-u020` | Мистецтво: огляд | výstava, galerie, autor |  |
+| `cs-b2-u021` | Література: аналіз уривка | téma, postava, styl |  |
+| `cs-b2-u022` | Історія: ключові події | revoluce, okupace, sametová |  |
+| `cs-b2-u023` | Філософія й ідеї | hodnota, smysl, svoboda |  |
+| `cs-b2-u024` | Розмовна й літературна чеська | hovorová, spisovná, obecná |  |
+| `cs-b2-u025` | Скорочення й сленг | slang, zkratka, přezdívka |  |
+| `cs-b2-u026` | Ідіоми й фразеологізми | rčení, přísloví |  |
+| `cs-b2-u027` | Дебати: сильні аргументи | důvod, příklad, závěr |  |
+| `cs-b2-u028` | Складні скарги | námitka, nespokojenost, řešení |  |
+| `cs-b2-u029` | Мовні тонкощі: ввічливість | zdvořilost, tón, formálnost |  |
+| `cs-b2-u030` | Гумор: ключі | ironie, sarkasmus, narážka |  |
+| `cs-b2-u031` | Подорожі: культура | zvyky, ubytování, kuchyně |  |
+| `cs-b2-u032` | Родина: серйозні розмови | dědictví, péče, závěť |  |
+| `cs-b2-u033` | Особисті історії | vyprávění, zvrat, pointa |  |
+| `cs-b2-u034` | Критика й похвала | zhodnotit, vytknout, ocenit |  |
+| `cs-b2-u035` | Тиск і асертивність | hranice, odmítnout, asertivní |  |
+| `cs-b2-u036` | Тривога й емоції | úzkost, vztek, radost |  |
+| `cs-b2-u037` | Відпочинок і баланс | regenerace, přestávka |  |
+| `cs-b2-u038` | Волонтерство й громада | dobrovolník, spolek, projekt |  |
+| `cs-b2-u039` | Реклама й споживання | reklama, značka, spotřeba |  |
+| `cs-b2-u040` | Етика в бізнесі | integrita, střet zájmů |  |
+| `cs-b2-u041` | Інтерв’ю: роль інтерв’юера | otázka, odpověď, reakce |  |
+| `cs-b2-u042` | Академічне письмо: основи | teze, citace, argument |  |
+| `cs-b2-u043` | Лист-обґрунтування | zdůvodnění, přílohy, žádost |  |
+| `cs-b2-u044` | Підсумки про досвід | zkušenost, hodnocení, plán |  |
+| `cs-b2-u045` | Підсумок B2: розмова | všechno dohromady |  |
+| `cs-b2-u046` | Підсумок B2: письмо | všechno dohromady |  |
+| `cs-b2-u047` | Підсумок B2: слухання | všechno dohromady |  |
+| `cs-b2-u048` | Підсумок B2: читання | všechno dohromady |  |
+| `cs-b2-u049` | Підсумок B2: проєкт | všechno dohromady |  |
+| `cs-b2-u050` | Підсумок B2: екзамен | všechno dohromady |  |
 
 ## C1: 350 уроков
 
 | Юнит | Тема | Слова | Фразы и опоры |
 |---|---|---|---|
-| `cs-c1-u001` | Той самий зміст, інший адресат | друг, установа, преса | переписати думку під читача |
-| `cs-c1-u002` | Тонкий відтінок | майже однакові слова | skromný, prostý, střídmý |
-| `cs-c1-u003` | Префікс, що змінює все | межа, надмір, спроба | přehnat, dohnat, nahnat |
-| `cs-c1-u004` | Іронія в тексті | доказ у формулюванні | Jak milé od nich. |
-| `cs-c1-u005` | Евфемізми | пом’якшити або приховати | propouštění jako optimalizace |
-| `cs-c1-u006` | Образні порівняння | усталені й свіжі | chytrý jak rádio |
-| `cs-c1-u007` | Крилаті вислови | походження й уживання | mít máslo na hlavě |
-| `cs-c1-u008` | Сленг професій | лікарі, айтівці, будівельники | зрозуміти в контексті |
-| `cs-c1-u009` | Молодіжна мова | що вживати, а що лише розуміти | cringe, v pohodě, dát něco |
-| `cs-c1-u010` | Моравія | регіональні слова | зрозуміти, не наслідувати |
-| `cs-c1-u011` | Сілезія й Острава | вимова на письмі, слова | krátký zobák |
-| `cs-c1-u012` | Сперечатися красиво | теза, підстава, висновок | připusťme, že |
-| `cs-c1-u013` | Логічні помилки | хибний зв’язок, підміна | z jednoho případu nelze soudit |
-| `cs-c1-u014` | Колонка автора | позиція між рядками | що стверджують, а що натякають |
-| `cs-c1-u015` | Науковий текст | метод, вибірка, обмеження | výsledky naznačují, že |
-| `cs-c1-u016` | Анотація й огляд | стиснути без втрат | příspěvek se zabývá |
-| `cs-c1-u017` | Переказати простіше | від фахівця до сусіда | laicky řečeno |
-| `cs-c1-u018` | Мова закону | умова, виняток, строк | není-li stanoveno jinak |
-| `cs-c1-u019` | Рішення установи | підстава, наслідок | žádosti se nevyhovuje |
-| `cs-c1-u020` | Стратегія компанії | ціль, ринок, перевага | dlouhodobě usilujeme o |
-| `cs-c1-u021` | Криза й комунікація | визнати, пояснити, діяти | bereme to vážně |
-| `cs-c1-u022` | Важкі переговори | тиск, пауза, межа | za těchto podmínek ne |
-| `cs-c1-u023` | Протокол і резюме | рішення, відповідальний | bylo dohodnuto, že |
-| `cs-c1-u024` | Економічний огляд | цикл, прогноз, невизначеність | oživení se očekává |
-| `cs-c1-u025` | Медицина й етика | вибір, згода, межа | kdo má rozhodnout? |
-| `cs-c1-u026` | Освіта й нерівність | доступ, шанс, система | záleží na zázemí |
-| `cs-c1-u027` | Міграція: складна розмова | факти, досвід, повага | bez zjednodušování |
-| `cs-c1-u028` | Пам’ять і історія | свідчення, трактування | jak se na to díváme dnes |
-| `cs-c1-u029` | Архітектура й простір | форма, функція, пам’ятка | stavba zapadá do okolí |
-| `cs-c1-u030` | Театр і кіно | постановка, образ, задум | inscenace pracuje s |
-| `cs-c1-u031` | Проза XX століття | оповідач, підтекст | vypravěč ví víc než postavy |
-| `cs-c1-u032` | Есе | особистий погляд, образ, ритм | власний короткий текст |
-| `cs-c1-u033` | Гумор, який важко перекласти | гра слів, абсурд | пояснити жарт |
-| `cs-c1-u034` | Публічний виступ | початок, пауза, фінал | dovolím si začít otázkou |
-| `cs-c1-u035` | Розмова на рівних | складні теми за столом | усе з рівня |
+| `cs-c1-u001` | Стиль: формальний і неформальний | register, adresát |  |
+| `cs-c1-u002` | Відтінки значень | synonymum, konotace |  |
+| `cs-c1-u003` | Колокації й сталі звороти | spojení, ustálené |  |
+| `cs-c1-u004` | Ідіоми: глибоко | rčení, původ |  |
+| `cs-c1-u005` | Жива розмовна чеська | obecná čeština, tvary |  |
+| `cs-c1-u006` | Діалекти й регіони | Morava, Slezsko, nářečí |  |
+| `cs-c1-u007` | Гумор і ігра слів | slovní hříčka, dvojsmysl |  |
+| `cs-c1-u008` | Публіцистичний стиль | komentář, esej, fejeton |  |
+| `cs-c1-u009` | Науковий стиль | studie, hypotéza, metoda |  |
+| `cs-c1-u010` | Офіційний стиль | úřední, zákon, vyhláška |  |
+| `cs-c1-u011` | Дипломатія в розмові | takt, nepřímé vyjádření |  |
+| `cs-c1-u012` | Дискусія: контраргументи | námitka, rozptýlit |  |
+| `cs-c1-u013` | Риторика й переконання | přesvědčit, apel, příklad |  |
+| `cs-c1-u014` | Письмо: есей | úvod, rozbor, závěr |  |
+| `cs-c1-u015` | Письмо: лист до редакції | čtenář, stanovisko |  |
+| `cs-c1-u016` | Письмо: лист до установи | žádost, odůvodnění |  |
+| `cs-c1-u017` | Переклад і двомовність | překlad, ekvivalent |  |
+| `cs-c1-u018` | Лексика медіа | agentura, zpravodajství |  |
+| `cs-c1-u019` | Бізнес-чеська мова | strategie, rozpočet |  |
+| `cs-c1-u020` | Юридична лексика: поглиблено | nárok, závazek |  |
+| `cs-c1-u021` | Суспільство: складні теми | menšina, diskriminace |  |
+| `cs-c1-u022` | Історія: джерела | pramen, svědectví |  |
+| `cs-c1-u023` | Мистецтво: критика | recenze, interpretace |  |
+| `cs-c1-u024` | Література: стилі | próza, poezie |  |
+| `cs-c1-u025` | Мова поколінь | slang, generace |  |
+| `cs-c1-u026` | Читання складних текстів | odstavec, tvrzení |  |
+| `cs-c1-u027` | Слухання: темп і акценти | rychlá řeč, zkratky |  |
+| `cs-c1-u028` | Нюанси відмови | zdvořile odmítnout |  |
+| `cs-c1-u029` | Нюанси вибачення | omluva, odpovědnost |  |
+| `cs-c1-u030` | Складні емоції | smíšené pocity |  |
+| `cs-c1-u031` | Підсумок C1: стилі | všechno dohromady |  |
+| `cs-c1-u032` | Підсумок C1: письмо | všechno dohromady |  |
+| `cs-c1-u033` | Підсумок C1: мовлення | všechno dohromady |  |
+| `cs-c1-u034` | Підсумок C1: проєкт | všechno dohromady |  |
+| `cs-c1-u035` | Підсумок C1: екзамен | všechno dohromady |  |
 
 ## C2: 150 уроков
 
 | Юнит | Тема | Слова | Фразы и опоры |
 |---|---|---|---|
-| `cs-c2-u001` | Одне слово, що змінює оцінку | відтінок, доказ у контексті | точний вибір слова |
-| `cs-c2-u002` | Пароніми й пастки | схоже звучання, різний зміст | vyhodnotit, zhodnotit |
-| `cs-c2-u003` | Ритм і повтор | звучання абзацу | редагувати на слух |
-| `cs-c2-u004` | Скоротити вдвічі | зміст без утрат | прибрати зайве |
-| `cs-c2-u005` | Книжна чеська | рідкісні форми | jenž, nechť, leč |
-| `cs-c2-u006` | Чеська XIX століття | тексти у вільному доступі | розпізнати застарілі форми |
-| `cs-c2-u007` | Каламбур і алюзія | гра з відомим | пояснити, на що натякають |
-| `cs-c2-u008` | Прихована оцінка в новинах | вибір дієслова, порядок фактів | порівняти дві версії |
-| `cs-c2-u009` | Риторика | запитання, контраст, градація | розібрати промову |
-| `cs-c2-u010` | Перекладач між людьми | реалії без відповідника | пояснити культуру |
-| `cs-c2-u011` | Хибні друзі високого рівня | чеська, українська, російська | úžasný, pokuta, rozvod |
-| `cs-c2-u012` | Медіація конфлікту | нейтральні слова, спільна мета | vidím to tak, že oba... |
-| `cs-c2-u013` | Вітальне слово й тост | привід, тепло, міра | rád bych pronesl pár slov |
-| `cs-c2-u014` | Складна новина | чесно, коротко, з повагою | je mi líto, že vám to musím říct |
-| `cs-c2-u015` | Як удома | будь-яка тема без підготовки | підсумок курсу |
+| `cs-c2-u001` | Точність слова | přesnost, odstín |  |
+| `cs-c2-u002` | Стиль автора | rukopis, tón |  |
+| `cs-c2-u003` | Іронія і підтекст | ironie, podtext |  |
+| `cs-c2-u004` | Складна риторика | figura, zvrat |  |
+| `cs-c2-u005` | Академічна чеська мова | studie, diskurz |  |
+| `cs-c2-u006` | Юридичні тексти | ustanovení, znění |  |
+| `cs-c2-u007` | Публічний виступ | projev, oslovení |  |
+| `cs-c2-u008` | Літературний переклад | překlad, rytmus |  |
+| `cs-c2-u009` | Діалекти й акценти: тонко | výslovnost, region |  |
+| `cs-c2-u010` | Фразеологія: рідкісні звороти | rčení, archaismus |  |
+| `cs-c2-u011` | Редагування тексту | korektura, styl |  |
+| `cs-c2-u012` | Дискусія на високому рівні | argumentace, polemika |  |
+| `cs-c2-u013` | Письмо: статті | článek, kompozice |  |
+| `cs-c2-u014` | Письмо: наукова робота | abstrakt, citace |  |
+| `cs-c2-u015` | Фінальний проєкт C2 | všechno dohromady |  |
