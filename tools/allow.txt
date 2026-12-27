@@ -96,3 +96,9 @@ proc
 konci
 delam
 spim
+dobre
+lehke
+nove
+spatne
+spinave
+velke
