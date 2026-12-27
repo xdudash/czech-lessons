@@ -102,3 +102,9 @@ nove
 spatne
 spinave
 velke
+hodne
+libi
+samozrejme
+tyden
+vikend
+vzdycky
