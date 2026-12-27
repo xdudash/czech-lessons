@@ -75,3 +75,9 @@ lekare
 termin
 zachranku
 zada
+manzel
+dite
+kamarad
+mama
+skola
+tata
