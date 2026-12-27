@@ -1,0 +1,26 @@
+{
+  "06": {
+    "digest": "46920f505fd7",
+    "answers": {
+      "ex01": "Ano, prosím.",
+      "ex02": {
+        "Pozor, schod!": "cảnh báo về bậc lên xuống",
+        "S dovolením, vystupuju.": "xin đi qua để ra cửa",
+        "To nic.": "đáp lại lời xin lỗi",
+        "Dobrý večer!": "chào vào buổi tối"
+      },
+      "ex03": [
+        "nic"
+      ],
+      "ex04": [
+        "l1",
+        "l2",
+        "l3"
+      ],
+      "ex05": true,
+      "ex06": "Můžu projít, prosím?",
+      "ex07": "Promiňte."
+    },
+    "doubts": {}
+  }
+}
