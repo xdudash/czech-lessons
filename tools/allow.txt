@@ -92,3 +92,5 @@ cas
 musim
 nemuzu
 pockat
+proc
+konci
