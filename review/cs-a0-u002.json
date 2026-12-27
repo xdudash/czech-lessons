@@ -1,0 +1,83 @@
+{
+  "10": {
+    "digest": "df33f7edcb50",
+    "answers": {
+      "ex01": "погоджується допомогти одразу",
+      "ex02": {
+        "S dovolením, vystupuju.": "Просить",
+        "Omlouvám se.": "Перепрошує",
+        "Děkuju za pomoc.": "Дякує",
+        "Moc děkuju!": "Дякує",
+        "Promiňte!": "Перепрошує",
+        "Podržíte mi dveře?": "Просить"
+      },
+      "ex03": "Podržíte mi dveře, prosím?",
+      "ex04": [
+        "l1",
+        "l2",
+        "l3",
+        "l4"
+      ],
+      "ex05": "hned",
+      "ex06": {
+        "Dobrý den!": "привітатися перед розмовою",
+        "To nic.": "заспокоїти після вибачення",
+        "Moc děkuju!": "дуже подякувати за допомогу",
+        "Není zač.": "відповісти «нема за що»"
+      },
+      "ex07": false
+    },
+    "doubts": {}
+  },
+  "03": {
+    "digest": "a95d42773c0c",
+    "answers": {
+      "ex01": "Díky!",
+      "ex02": {
+        "Můžu poprosit?": "починає прохання",
+        "Moc děkuju!": "дуже дякує",
+        "Hezký den!": "бажає гарного дня",
+        "Chvilku, prosím.": "просить трохи зачекати"
+      },
+      "ex03": [
+        "l1",
+        "l2",
+        "l3",
+        "l4"
+      ],
+      "ex04": false,
+      "ex05": [
+        "děkuju",
+        "den",
+        "to"
+      ],
+      "ex06": "щоб подякувати за ключі",
+      "ex07": "Chvilku, prosím."
+    },
+    "doubts": {}
+  },
+  "06": {
+    "digest": "622c9ad91d5f",
+    "answers": {
+      "ex01": "Ano, prosím.",
+      "ex02": {
+        "Pozor, schod!": "попередження про сходинку",
+        "S dovolením, vystupuju.": "прохання пропустити до виходу",
+        "To nic.": "відповідь на вибачення",
+        "Dobrý večer!": "вечірнє вітання"
+      },
+      "ex03": [
+        "nic"
+      ],
+      "ex04": [
+        "l1",
+        "l2",
+        "l3"
+      ],
+      "ex05": true,
+      "ex06": "Můžu projít, prosím?",
+      "ex07": "Promiňte."
+    },
+    "doubts": {}
+  }
+}
