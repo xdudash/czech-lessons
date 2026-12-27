@@ -81,3 +81,8 @@ kamarad
 mama
 skola
 tata
+cepice
+destnik
+pocasi
+prsi
+snezi
