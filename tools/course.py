@@ -491,17 +491,23 @@ def cmd_blind(args):
     for f in find(args):
         L, e = load(f)
         if e: sys.exit(f"{f}: {e}")
-        B = build(L); T = {f"ex{x['order']:02d}": public_task(x) for x in B["exercises"]}
-        for i, s in enumerate(B["finalSituation"]["steps"], 1):
-            T[f"f{i}"] = {"type": "final", "prompt": s["prompt"], "situation": L["final"]["description"], "options": [o.get("cs", o.get("text")) for o in s["options"]]}
-        print(json.dumps({"id": L["id"], "digest": digest(L), "tasks": T}, ensure_ascii=False, indent=1))
+        print_blind(L)
     return 0
+
+
+def print_blind(L):
+    B = build(L); T = {f"ex{x['order']:02d}": public_task(x) for x in B["exercises"]}
+    for i, s in enumerate(B["finalSituation"]["steps"], 1):
+        T[f"f{i}"] = {"type": "final", "prompt": s["prompt"], "situation": L["final"]["description"], "options": [o.get("cs", o.get("text")) for o in s["options"]]}
+    print(json.dumps({"id": L["id"], "digest": digest(L), "tasks": T}, ensure_ascii=False, indent=1))
 
 
 def compare_one(f):
     L, e = load(f)
-    if e: return [e]
-    r = ROOT / "review" / f"{L['id']}.json"
+    return [e] if e else compare_lesson(L, ROOT / "review" / f"{L['id']}.json")
+
+
+def compare_lesson(L, r):
     if not r.exists(): return ["нет слепого решения в review/"]
     R, e = load(r)
     if e: return [e]

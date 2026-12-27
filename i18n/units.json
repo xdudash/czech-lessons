@@ -1,0 +1,152 @@
+{
+ "cs-a0-u01": {
+  "uk": "Перші слова й звуки",
+  "ru": "Первые слова и звуки",
+  "en": "First words and sounds",
+  "vi": "Từ và âm đầu tiên"
+ },
+ "cs-a0-u02": {
+  "uk": "Знайомство",
+  "ru": "Знакомство",
+  "en": "Getting to know people",
+  "vi": "Làm quen"
+ },
+ "cs-a0-u03": {
+  "uk": "Числа, гроші, час",
+  "ru": "Числа, деньги, время",
+  "en": "Numbers, money, time",
+  "vi": "Số, tiền, thời gian"
+ },
+ "cs-a1-u01": {
+  "uk": "Люди й рід слів",
+  "ru": "Люди и род слов",
+  "en": "People and word gender",
+  "vi": "Con người và giống của từ"
+ },
+ "cs-a1-u02": {
+  "uk": "Мій день",
+  "ru": "Мой день",
+  "en": "My day",
+  "vi": "Một ngày của tôi"
+ },
+ "cs-a1-u03": {
+  "uk": "Їжа й покупки",
+  "ru": "Еда и покупки",
+  "en": "Food and shopping",
+  "vi": "Ăn uống và mua sắm"
+ },
+ "cs-a1-u04": {
+  "uk": "Місто й транспорт",
+  "ru": "Город и транспорт",
+  "en": "City and transport",
+  "vi": "Thành phố và giao thông"
+ },
+ "cs-a1-u05": {
+  "uk": "Житло",
+  "ru": "Жильё",
+  "en": "Housing",
+  "vi": "Nhà ở"
+ },
+ "cs-a1-u06": {
+  "uk": "Минуле й здоров’я",
+  "ru": "Прошлое и здоровье",
+  "en": "The past and health",
+  "vi": "Quá khứ và sức khỏe"
+ },
+ "cs-a2-u01": {
+  "uk": "Робота",
+  "ru": "Работа",
+  "en": "Work",
+  "vi": "Công việc"
+ },
+ "cs-a2-u02": {
+  "uk": "Установи й документи",
+  "ru": "Учреждения и документы",
+  "en": "Offices and documents",
+  "vi": "Cơ quan và giấy tờ"
+ },
+ "cs-a2-u03": {
+  "uk": "Діти, школа, побут",
+  "ru": "Дети, школа, быт",
+  "en": "Children, school, daily life",
+  "vi": "Con cái, trường học, đời sống"
+ },
+ "cs-a2-u04": {
+  "uk": "Відмінки без страху",
+  "ru": "Падежи без страха",
+  "en": "Cases without fear",
+  "vi": "Các cách không đáng sợ"
+ },
+ "cs-a2-u05": {
+  "uk": "Люди й розмови",
+  "ru": "Люди и разговоры",
+  "en": "People and conversations",
+  "vi": "Con người và trò chuyện"
+ },
+ "cs-a2-u06": {
+  "uk": "Читаємо й пишемо, як на іспиті A2",
+  "ru": "Читаем и пишем, как на экзамене A2",
+  "en": "Reading and writing in A2 exam style",
+  "vi": "Đọc và viết theo kiểu thi A2"
+ },
+ "cs-b1-u01": {
+  "uk": "Жива чеська",
+  "ru": "Живой чешский",
+  "en": "Everyday spoken Czech",
+  "vi": "Tiếng Séc đời thường"
+ },
+ "cs-b1-u02": {
+  "uk": "Граматика вільної розмови",
+  "ru": "Грамматика свободной речи",
+  "en": "Grammar for fluent speech",
+  "vi": "Ngữ pháp để nói trôi chảy"
+ },
+ "cs-b1-u03": {
+  "uk": "Робота й кар’єра",
+  "ru": "Работа и карьера",
+  "en": "Work and career",
+  "vi": "Công việc và sự nghiệp"
+ },
+ "cs-b1-u04": {
+  "uk": "Держава й суспільство",
+  "ru": "Государство и общество",
+  "en": "State and society",
+  "vi": "Nhà nước và xã hội"
+ },
+ "cs-b1-u05": {
+  "uk": "Гроші й договори",
+  "ru": "Деньги и договоры",
+  "en": "Money and contracts",
+  "vi": "Tiền bạc và hợp đồng"
+ },
+ "cs-b1-u06": {
+  "uk": "Розповідаю і доводжу",
+  "ru": "Рассказываю и доказываю",
+  "en": "Telling and proving",
+  "vi": "Kể chuyện và lập luận"
+ },
+ "cs-b2-u01": {
+  "uk": "Точність і відтінки",
+  "ru": "Точность и оттенки",
+  "en": "Precision and nuance",
+  "vi": "Chính xác và sắc thái"
+ },
+ "cs-b2-u02": {
+  "uk": "Професійна мова",
+  "ru": "Профессиональный язык",
+  "en": "Professional language",
+  "vi": "Ngôn ngữ chuyên nghiệp"
+ },
+ "cs-b2-u03": {
+  "uk": "Медіа й дискусія",
+  "ru": "Медиа и дискуссия",
+  "en": "Media and debate",
+  "vi": "Truyền thông và tranh luận"
+ },
+ "cs-b2-u04": {
+  "uk": "Культура й тонкощі",
+  "ru": "Культура и тонкости",
+  "en": "Culture and subtleties",
+  "vi": "Văn hóa và những điều tinh tế"
+ }
+}
