@@ -60,3 +60,6 @@ najem
 rozbite
 svetlo
 zamek
+banan
+obed
+rizi
