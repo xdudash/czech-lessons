@@ -1,0 +1,40 @@
+{
+  "id": "cs-a0-u01-l09",
+  "digest": "097b88b47b9f",
+  "answers": {
+    "ex01": {
+      "Toalety": "Каса або туалети",
+      "Zavřeno": "Чи відчинено",
+      "Otevřeno": "Чи відчинено",
+      "Vchod": "Вхід або вихід",
+      "Východ": "Вхід або вихід",
+      "Pokladna": "Каса або туалети"
+    },
+    "ex02": {
+      "Vchod": "вхід",
+      "Východ": "вихід",
+      "Zavřeno": "зачинено",
+      "Otevřeno": "відчинено",
+      "Pokladna": "каса",
+      "Toalety": "туалети"
+    },
+    "ex03": true,
+    "ex04": "Zavřeno",
+    "ex05": [
+      "ý"
+    ],
+    "ex06": [
+      "vchod",
+      "východ",
+      "pokladna"
+    ],
+    "ex07": "10:00",
+    "ex08": "vchod",
+    "ex09": "ліворуч",
+    "ex10": false,
+    "f1": "Otevřeno",
+    "f2": "Pokladna",
+    "f3": "Východ"
+  },
+  "doubts": {}
+}

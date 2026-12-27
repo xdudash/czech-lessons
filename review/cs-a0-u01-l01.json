@@ -1,0 +1,40 @@
+{
+  "id": "cs-a0-u01-l01",
+  "digest": "75caf8adb7ff",
+  "answers": {
+    "ex01": "ц",
+    "ex02": {
+      "Hotel": "готель",
+      "Cena": "ціна",
+      "Jízda": "поїздка",
+      "Chléb": "хліб"
+    },
+    "ex03": [
+      "hotel — готель",
+      "chléb — хліб"
+    ],
+    "ex04": {
+      "jízda": "Немає ch",
+      "chléb": "Є ch",
+      "cena": "Немає ch",
+      "hotel": "Немає ch",
+      "chata": "Є ch"
+    },
+    "ex05": [
+      "c"
+    ],
+    "ex06": true,
+    "ex07": [
+      "hotel",
+      "sýr",
+      "chléb"
+    ],
+    "ex08": "ch",
+    "ex09": "ціна",
+    "ex10": "ý",
+    "f1": "Hotel",
+    "f2": "Chléb",
+    "f3": "Cena"
+  },
+  "doubts": {}
+}

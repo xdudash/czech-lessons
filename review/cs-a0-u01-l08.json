@@ -1,0 +1,36 @@
+{
+  "id": "cs-a0-u01-l08",
+  "digest": "30342e493cd1",
+  "answers": {
+    "ex01": false,
+    "ex02": [
+      "Můžete to zopakovat?",
+      "Ještě jednou, prosím."
+    ],
+    "ex03": {
+      "Nerozumím.": "Не розумію.",
+      "Pomalu, prosím.": "Повільно, будь ласка.",
+      "Ještě jednou, prosím.": "Ще раз, будь ласка.",
+      "Rozumím.": "Розумію."
+    },
+    "ex04": "Pomalu, prosím.",
+    "ex05": {
+      "Nerozumím.": "Кажу, чи розумію",
+      "Pomalu, prosím.": "Прошу повторити чи сповільнитися",
+      "Můžete to zopakovat?": "Прошу повторити чи сповільнитися",
+      "Ještě jednou, prosím.": "Прошу повторити чи сповільнитися",
+      "Rozumím.": "Кажу, чи розумію"
+    },
+    "ex06": "Můžete to zopakovat?",
+    "ex07": [
+      "rozumím"
+    ],
+    "ex08": "повторити",
+    "ex09": "pomalu",
+    "ex10": "Ano, rozumím.",
+    "f1": "Nerozumím.",
+    "f2": "Můžete to zopakovat?",
+    "f3": "Ano, rozumím."
+  },
+  "doubts": {}
+}

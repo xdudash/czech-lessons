@@ -1,0 +1,38 @@
+{
+  "id": "cs-a0-u01-l05",
+  "digest": "d7b7e1e7eefb",
+  "answers": {
+    "ex01": "на перший",
+    "ex02": [
+      "kavárna",
+      "lékárna",
+      "zastávka"
+    ],
+    "ex03": {
+      "Kavárna": "кав’ярня",
+      "Nemocnice": "лікарня",
+      "Lékárna": "аптека",
+      "Zastávka": "зупинка",
+      "Kino": "кінотеатр"
+    },
+    "ex04": [
+      "á"
+    ],
+    "ex05": {
+      "nemocnice": "Немає риски",
+      "zastávka": "Є риска",
+      "kavárna": "Є риска",
+      "kino": "Немає риски",
+      "lékárna": "Є риска"
+    },
+    "ex06": true,
+    "ex07": "Zastávka je tady.",
+    "ex08": "кінотеатр",
+    "ex09": "kino",
+    "ex10": "Lékárna",
+    "f1": "на першому складі",
+    "f2": "Nemocnice",
+    "f3": "другу"
+  },
+  "doubts": {}
+}

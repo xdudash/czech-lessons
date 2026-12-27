@@ -1,0 +1,45 @@
+{
+  "id": "cs-a0-u01-l10",
+  "digest": "adc347d4fa11",
+  "answers": {
+    "ex01": {
+      "Volno": "вільно",
+      "Obsazeno": "зайнято",
+      "Informace": "довідка",
+      "Pozor": "увага",
+      "Pomoc": "допомога"
+    },
+    "ex02": false,
+    "ex03": [
+      "Vchod",
+      "Východ"
+    ],
+    "ex04": {
+      "Sýr (ý)": "Риска",
+      "Východ (ý)": "Риска",
+      "Číslo (č)": "Гачок",
+      "Děkuju (ě)": "Гачок",
+      "Dům (ů)": "Кільце"
+    },
+    "ex05": "праворуч",
+    "ex06": [
+      "Volno"
+    ],
+    "ex07": "Pozor, schod!",
+    "ex08": "Ano, prosím.",
+    "ex09": "Ještě jednou, prosím.",
+    "ex10": [
+      "l1",
+      "l2",
+      "l3",
+      "l4"
+    ],
+    "ex11": "prosím",
+    "ex12": "до каси праворуч",
+    "f1": "місце вільне",
+    "f2": "Účtenku, prosím.",
+    "f3": "Děkuju.",
+    "f4": "Východ"
+  },
+  "doubts": {}
+}

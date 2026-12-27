@@ -1,0 +1,22 @@
+{
+"id":"cs-a0-u01-l06","level":"A0","title":"Prosím і děkuju",
+"description":"Попросиш чек, подякуєш і впізнаєш відповідь на подяку.",
+"goal":"Ввічливо попросити чек у крамниці й подякувати за нього.",
+"outcomes":["прошу чек словами «Účtenku, prosím»","дякую словом děkuju","розумію відповіді «Tady máte» та «Není zač»"],
+"done":"На касі ти вже можеш попросити чек і подякувати.",
+"theory":[{"title":"Попросити й подякувати","text":"Коли щось просиш, додай prosím. На чеку шукай напис účtenka. Якщо просиш його у продавця, кажи «Účtenku, prosím». Коли тобі дають чек, подякуй: «Děkuju».","examples":[{"cs":"Účtenku, prosím.","uk":"Чек, будь ласка."},{"cs":"Tady máte.","uk":"Ось, тримайте."},{"cs":"Děkuju.","uk":"Дякую."},{"cs":"Není zač.","uk":"Нема за що."}],"rule":"Prosím додаємо до прохання, děkuju кажемо за отримане."}],
+"words":[{"cs":"prosím","uk":"будь ласка","say":"просі:м","exCs":"Účtenku, prosím.","exUk":"Чек, будь ласка."},{"cs":"děkuju","uk":"дякую","say":"дьекую","exCs":"Děkuju za účtenku.","exUk":"Дякую за чек."},{"cs":"není zač","uk":"нема за що","say":"нені: зач","exCs":"Není zač!","exUk":"Нема за що!"},{"cs":"tady máte","uk":"ось тримайте","say":"тади ма:те","exCs":"Tady máte účtenku.","exUk":"Ось ваш чек."},{"cs":"účtenka","uk":"чек","say":"у:чтенка","exCs":"Tady je účtenka.","exUk":"Ось чек."}],
+"tasks":[
+{"type":"multiple_select","instruction":"Обери репліки, які ти кажеш, коли просиш чек, а потім дякуєш.","right":["Účtenku, prosím.","Děkuju."],"wrong":["Tady máte.","Není zač."],"why":"Ти просиш: «Účtenku, prosím». Отримавши чек, кажеш: «Děkuju»."},
+{"type":"matching","instruction":"З’єднай фрази з перекладом.","pairs":[["Účtenku, prosím.","Чек, будь ласка."],["Děkuju.","Дякую."],["Není zač.","Нема за що."],["Tady máte.","Ось, тримайте."]],"why":"Prosím допомагає попросити, děkuju — подякувати, а není zač — відповісти на подяку."},
+{"type":"true_false","instruction":"Правда чи неправда?","statement":"«Není zač» можна сказати у відповідь на «Děkuju».","answer":true,"why":"Není zač відповідає нашому «нема за що»."},
+{"type":"dropdown_blank","instruction":"Заверши прохання про чек словами «будь ласка».","sentence":"Účtenku, [prosím|děkuju|tady].","why":"У цьому проханні prosím означає «будь ласка»."},
+{"type":"natural_phrase","instruction":"Що скажеш, коли отримуєш чек і хочеш подякувати?","situation":"Продавчиня вже дає тобі чек.","right":"Děkuju.","wrong":["Účtenku, prosím.","Není zač."],"why":"Děkuju означає «дякую». Ти вже отримуєш чек, тож повторювати прохання не треба."},
+{"type":"real_document","instruction":"Прочитай верхній рядок навчального чека.","title":"Účtenka","fields":[["Chléb","35 Kč"],["Sýr","45 Kč"]],"question":"Яке слово в заголовку означає «чек»?","right":"Účtenka","wrong":["Chléb","Sýr"],"why":"Účtenka — назва документа. Chléb і sýr — назви покупок."},
+{"type":"dialogue_order","instruction":"Віднови розмову від прохання до відповіді на подяку.","lines":["Покупець: Účtenku, prosím.","Касирка: Tady máte účtenku.","Покупець: Děkuju.","Касирка: Není zač."],"why":"Спершу покупець просить чек, касирка його подає. Потім покупець дякує й чує «Není zač»."},
+{"type":"fill_blank","instruction":"Напиши чеською «дякую» у формі, що закінчується на u.","sentence":"___!","hint":"Перші дві літери — dě.","answers":["děkuju"],"why":"У формі děkuju пишемо ě після d, а в кінці — u."},
+{"type":"dialogue_choose_reply","instruction":"Ти подаєш чек. Відповідай «Ось, тримайте».","dialogue":[["Покупець","Účtenku, prosím."]],"right":"Tady máte.","wrong":["Není zač.","Děkuju za účtenku."],"why":"Tady máte кажуть, коли передають щось людині."},
+{"type":"single_choice","instruction":"Що означає «Není zač» після подяки?","right":"нема за що","wrong":["ось ваш чек","дякую за покупку"],"why":"Není zač — коротка відповідь на подяку, «нема за що»."}
+],
+"final":{"title":"Покупка на касі","description":"Тобі потрібен чек за покупку в крамниці.","steps":[{"prompt":"Попроси чек.","right":"Účtenku, prosím.","wrong":["Tady máte účtenku.","Děkuju za účtenku."]},{"prompt":"Касирка простягає чек. Подякуй.","right":"Děkuju.","wrong":["Není zač.","Tady máte."]},{"prompt":"Касирка відповідає «Není zač». Що це означає?","right":"нема за що","wrong":["ось ваш чек","дякую за покупку"]}]}
+}

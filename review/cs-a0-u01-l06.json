@@ -1,0 +1,35 @@
+{
+  "id": "cs-a0-u01-l06",
+  "digest": "ec9fb110a59a",
+  "answers": {
+    "ex01": [
+      "Děkuju.",
+      "Účtenku, prosím."
+    ],
+    "ex02": {
+      "Účtenku, prosím.": "Чек, будь ласка.",
+      "Děkuju.": "Дякую.",
+      "Není zač.": "Нема за що.",
+      "Tady máte.": "Ось, тримайте."
+    },
+    "ex03": true,
+    "ex04": [
+      "prosím"
+    ],
+    "ex05": "Děkuju.",
+    "ex06": "Účtenka",
+    "ex07": [
+      "l1",
+      "l2",
+      "l3",
+      "l4"
+    ],
+    "ex08": "děkuju",
+    "ex09": "Tady máte.",
+    "ex10": "нема за що",
+    "f1": "Účtenku, prosím.",
+    "f2": "Děkuju.",
+    "f3": "нема за що"
+  },
+  "doubts": {}
+}
