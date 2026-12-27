@@ -63,3 +63,7 @@ zamek
 banan
 obed
 rizi
+kancelari
+pozde
+prace
+nemocny
