@@ -318,6 +318,7 @@ def check(L, file, P, full=True):
             if len(a) > 3: E(at, "больше 3 ответов: задание слишком открытое, сузь его")
             if len({norm(x) for x in a}) != len(a): E(at, "ответы отличаются только регистром или . ! ? (приложение это не различает)")
             if any(CYR.search(x) for x in a): E(at, "ответ должен быть на чешском")
+            if lv == "A0" and not all(x.isascii() for x in a): E(at, "A0: набирать только слова без ř, ě, í, ů: чешской клавиатуры у новичка ещё нет. Знаки тренируй выбором")
             if any("," in x for x in a) and not re.search(r"ком[аиоу]", t["instruction"]): E(at, "запятая в набираемом ответе: приложение требует её точно, перефразируй")
             if ty == "fill_blank" and any(len(x.split()) > 3 for x in a): E(at, "в пропуск не больше 3 слов")
             if ty != "fill_blank" and any(len(x.split()) > 9 for x in a): E(at, "набирать не больше 9 слов")
