@@ -94,3 +94,5 @@ nemuzu
 pockat
 proc
 konci
+delam
+spim
