@@ -1,0 +1,75 @@
+{
+  "10": {
+    "digest": "775161d66550",
+    "answers": {
+      "ex01": "Петра",
+      "ex02": {
+        "Називай мене Яною": "Říkej mi Jano.",
+        "Це я": "To jsem já.",
+        "Звідки ти?": "Odkud jsi?",
+        "Я з В’єтнаму": "Jsem z Vietnamu."
+      },
+      "ex03": {
+        "Jsem nový.": "Про себе",
+        "Odkud jsi?": "Запитання",
+        "Jmenuju se Petr.": "Про себе",
+        "Jak se jmenujete?": "Запитання",
+        "Jsem z Vietnamu.": "Про себе"
+      },
+      "ex04": "Eva",
+      "ex05": "jsem",
+      "ex06": "Mě taky.",
+      "ex07": false
+    },
+    "doubts": {}
+  },
+  "03": {
+    "digest": "cb5b6932bba6",
+    "answers": {
+      "ex01": {
+        "Привітай незнайомого працівника вдень": "Dobrý den.",
+        "Відгукнись на своє ім’я": "To jsem já.",
+        "Назви себе Яною": "Jmenuju se Jana.",
+        "Спитай ім’я на ти": "Jak se jmenuješ?"
+      },
+      "ex02": [
+        "Jak se jmenujete?",
+        "Jak se jmenuješ?"
+      ],
+      "ex03": "Марек",
+      "ex04": [
+        "jsem"
+      ],
+      "ex05": true,
+      "ex06": "Říkej mi Jano.",
+      "ex07": "Dobrý den. Jmenuju se Petr."
+    },
+    "doubts": {}
+  },
+  "06": {
+    "digest": "7616af993ec6",
+    "answers": {
+      "ex01": "Jmenuju se Petr.",
+      "ex02": [
+        "l1",
+        "l2",
+        "l3",
+        "l4",
+        "l5"
+      ],
+      "ex03": true,
+      "ex04": {
+        "Dobrý den!": "Dobrý den!",
+        "Jak se jmenujete?": "Jmenuju se Eva.",
+        "Odkud jste?": "Jsem z Polska.",
+        "Těší mě.": "Mě taky."
+      },
+      "ex05": [
+        "Jsem z Ukrajiny"
+      ],
+      "ex06": "Mě taky.",
+      "ex07": "Jak se jmenujete?"
+    },
+    "doubts": {}
+  }
+}

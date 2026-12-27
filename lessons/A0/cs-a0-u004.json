@@ -1,0 +1,141 @@
+{
+ "id":"cs-a0-u004",
+ "lessons":[
+  {
+   "title":"Твоє ім’я на бейджі","goal":"Назвати себе й відповісти, коли кличуть на рецепції.",
+   "tip":{"title":"Два способи назвати себе","text":"На рецепції запитають «Jak se jmenujete?». Можна відповісти «Jmenuju se Jana» або коротко «Jsem Jana». Якщо кличуть твоє ім’я з черги, скажи «To jsem já».","examples":[{"cs":"Jak se jmenujete?","uk":"Як вас звати?"},{"cs":"Jmenuju se Jana.","uk":"Мене звати Яна."},{"cs":"To jsem já.","uk":"Це я."}],"rule":"У відповідь на запитання назви ім’я. Коли тебе кличуть, достатньо «To jsem já»."},
+   "repeat":["Dobrý den","Na shledanou"],
+   "words":[{"cs":"Jak se jmenujete","uk":"як вас звати","say":"як се йменуєте","exCs":"Dobrý den. Jak se jmenujete?","exUk":"Добрий день. Як вас звати?"},{"cs":"Jmenuju se","uk":"мене звати","say":"йменую се","exCs":"Jmenuju se Jana.","exUk":"Мене звати Яна."},{"cs":"jsem","uk":"я є","say":"сем","exCs":"Jsem Petr.","exUk":"Я Петр."},{"cs":"To jsem já","uk":"це я","say":"то сем я:","exCs":"Ano, to jsem já.","exUk":"Так, це я."}],
+   "tasks":[
+    {"type":"single_choice","instruction":"На рецепції питають «Jak se jmenujete?». Що хочуть дізнатися?","right":"як тебе звати","wrong":["як твої справи","з ким ти прийшов"],"why":"Запитання «Jak se jmenujete?» стосується імені."},
+    {"type":"matching","instruction":"З’єднай фрази з перекладом.","pairs":[["Jak se jmenujete?","Як вас звати?"],["Jmenuju se Jana.","Мене звати Яна."],["Jsem Petr.","Я Петр."],["To jsem já.","Це я."]],"why":"Jsem і Jmenuju se можна поставити перед своїм іменем."},
+    {"type":"dropdown_blank","instruction":"На бейджі має бути «Мене звати Яна». Доповни фразу.","sentence":"[Jmenuju|Dobrý|Jsem] se Jana.","why":"Jmenuju se йде разом, коли називаєш своє ім’я."},
+    {"type":"dialogue_choose_reply","instruction":"Тебе звати Петр. Працівниця кличе тебе з черги. Підтвердь, що це ти.","dialogue":[["Рецепція","Pan Petr?"]],"right":"Ano, to jsem já.","wrong":["Dobrý den, jsem Jana.","Na shledanou."],"why":"To jsem já допомагає відгукнутися на своє ім’я."},
+    {"type":"fill_blank","instruction":"Напиши перше слово фрази «Я Петр». Починається на j.","sentence":"___ Petr.","answers":["jsem"],"hint":"Чотири літери.","why":"Jsem перед іменем означає «Я…»."},
+    {"type":"true_false","instruction":"Правда чи неправда?","text":"Dobrý den. Jmenuju se Jana.","statement":"Людина привіталася і назвала своє ім’я.","answer":true,"why":"Dobrý den — вітання, а Jmenuju se Jana — «Мене звати Яна»."}
+   ]
+  },
+  {
+   "title":"Друзі звуть мене Яна","goal":"Запитати ім’я нового знайомого й сказати, як до тебе звертатися.",
+   "repeat":["Ahoj","Jmenuju se"],
+   "words":[{"cs":"Jak se jmenuješ","uk":"як тебе звати","say":"як се йменуєш","exCs":"Ahoj! Jak se jmenuješ?","exUk":"Привіт! Як тебе звати?"},{"cs":"Jak ti mám říkat","uk":"як до тебе звертатися","say":"як ті ма:м ржі:кат","exCs":"Jak ti mám říkat?","exUk":"Як до тебе звертатися?"},{"cs":"Říkej mi","uk":"називай мене","say":"ржі:кей мі","exCs":"Říkej mi Jano.","exUk":"Називай мене Яною."},{"cs":"kamarád","uk":"друг","say":"камара:т","exCs":"To je můj kamarád.","exUk":"Це мій друг."}],
+   "tasks":[
+    {"type":"natural_phrase","instruction":"Як спитаєш ім’я?","situation":"Новий знайомий вже каже тобі «Ahoj». Ти теж звертаєшся на ти.","right":"Jak se jmenuješ?","wrong":["Jak se jmenujete?","Ahoj! Jak se máš?"],"why":"Jak se jmenuješ? — питання про ім’я на ти."},
+    {"type":"matching","instruction":"З’єднай фразу з перекладом.","pairs":[["Jak se jmenuješ?","Як тебе звати?"],["Jak ti mám říkat?","Як до тебе звертатися?"],["Říkej mi Jano.","Називай мене Яною."],["To je můj kamarád.","Це мій друг."]],"why":"Říkej mi допоможе підказати, як хочеш, щоб тебе називали."},
+    {"type":"dialogue_choose_reply","instruction":"Скажи новій знайомій, щоб називала тебе Яною.","dialogue":[["Ева","Jak ti mám říkat?"]],"right":"Říkej mi Jano.","wrong":["Jmenuju se Eva.","Ahoj, Jano!"],"why":"Říkej mi Jano — ти просиш звертатися до тебе «Яно»."},
+    {"type":"fill_blank","instruction":"Впиши друге слово, щоб вийшло «Називай мене Яною». Починається на m.","sentence":"Říkej ___ Jano.","answers":["mi"],"why":"У вислові «Říkej mi» саме mi означає «мене»."},
+    {"type":"real_message","instruction":"Прочитай, кого Петр хоче познайомити з тобою.","sender":"Petr","body":"Ahoj! Marek je můj kamarád.","question":"Хто Марек для Петра?","right":"друг","wrong":["керівник","брат"],"why":"Kamarád — друг. Petr пише, що Марек його друг."},
+    {"type":"single_choice","instruction":"Ти вже знаєш повне ім’я, але хочеш дізнатися, як людині зручно. Що спитаєш на ти?","right":"Jak ti mám říkat?","wrong":["Ahoj, jak se máš?","To je můj kamarád?"],"why":"Jak ti mám říkat? — питання про бажане звертання."}
+   ]
+  },
+  {
+   "title":"Ім’я, будь ласка","goal":"Згадати, як представитися в черзі та в компанії.",
+   "repeat":["Dobrý den","Ahoj","Jak se jmenujete","Jmenuju se","To jsem já","Jak se jmenuješ","Říkej mi","kamarád"],
+   "words":[],
+   "tasks":[
+    {"type":"matching","instruction":"З’єднай підказку із фразою.","pairs":[["Привітай незнайомого працівника вдень","Dobrý den."],["Відгукнись на своє ім’я","To jsem já."],["Назви себе Яною","Jmenuju se Jana."],["Спитай ім’я на ти","Jak se jmenuješ?"]],"why":"Зверни увагу, де треба привітатися, а де — назвати чи спитати ім’я."},
+    {"type":"multiple_select","instruction":"Рецепція і компанія друзів. Обери обидва запитання саме про ім’я.","right":["Jak se jmenujete?","Jak se jmenuješ?"],"wrong":["Jak se máte?","Jak se máš?"],"why":"Jmenujete і jmenuješ тут запитують, як звати людину."},
+    {"type":"real_message","instruction":"У чаті курсу новий учасник уже підписався.","sender":"Marek","body":"Ahoj! Jmenuju se Marek.","question":"Як звати учасника?","right":"Марек","wrong":["Петр","Яна"],"why":"Після Jmenuju se в повідомленні написано Marek."},
+    {"type":"dropdown_blank","instruction":"Марека кличуть до стійки. Доповни його відповідь «Так, це я».","sentence":"Ano, to [jsem|se|já] já.","why":"To jsem já — коротка відповідь, коли кличуть тебе."},
+    {"type":"true_false","instruction":"Правда чи неправда?","text":"Marek je můj kamarád.","statement":"Людина називає Марека своїм другом.","answer":true,"why":"Můj kamarád означає «мій друг»."},
+    {"type":"sentence_builder","instruction":"Склади «Називай мене Яною».","context":"Почни з «Říkej mi» і постав ім’я в кінці.","sentence":"Říkej mi Jano.","why":"Після Říkej mi додаємо ім’я, яким просимо називати."},
+    {"type":"dialogue_choose_reply","instruction":"На рецепції ти відповідаєш за себе. Тебе звати Петр.","dialogue":[["Працівниця","Dobrý den. Jak se jmenujete?"]],"right":"Dobrý den. Jmenuju se Petr.","wrong":["Dobrý den. Jmenuju se Marek.","Dobrý den. Jak se máte?"],"why":"Запитали, як тебе звати. Твоя відповідь — Jmenuju se Petr."}
+   ]
+  },
+  {
+   "title":"Приємно познайомитися","goal":"Відреагувати на знайомство й відповісти «мені теж».",
+   "tip":{"title":"Ім’я й коротка відповідь","text":"Після знайомства можна сказати «Těší mě». На цю фразу часто відповідають «Mě taky». Якщо хочеш сказати довше, чоловік каже «Rád vás poznávám», жінка — «Ráda vás poznávám».","examples":[{"cs":"Jmenuju se Jana. Těší mě.","uk":"Мене звати Яна. Приємно познайомитися."},{"cs":"Mě taky.","uk":"Мені теж."}],"rule":"Těší mě підходить усім. Mě taky — коротка відповідь."},
+   "repeat":["Dobrý den","Jmenuju se"],
+   "words":[{"cs":"Těší mě","uk":"приємно познайомитися","say":"тьеші: мньє","exCs":"Jmenuju se Jana. Těší mě.","exUk":"Мене звати Яна. Приємно познайомитися."},{"cs":"Mě taky","uk":"мені теж","say":"мньє таки","exCs":"Mě taky, Jano.","exUk":"Мені теж, Яно."},{"cs":"Rád vás poznávám","uk":"радий познайомитися","say":"ра:т ва:с позна:ва:м","exCs":"Dobrý den. Rád vás poznávám.","exUk":"Добрий день. Радий познайомитися."},{"cs":"Ráda vás poznávám","uk":"рада познайомитися","say":"ра:да ва:с позна:ва:м","exCs":"Jsem Eva. Ráda vás poznávám.","exUk":"Я Ева. Рада познайомитися."}],
+   "tasks":[
+    {"type":"dialogue_choose_reply","instruction":"Відповідай коротко «Мені теж».","dialogue":[["Яна","Jmenuju se Jana. Těší mě."]],"right":"Mě taky.","wrong":["Jmenuju se Jana.","Mám se dobře."],"why":"Mě taky — «Мені теж», коротка відповідь на Těší mě."},
+    {"type":"matching","instruction":"З’єднай кожну репліку з перекладом.","pairs":[["Těší mě.","Приємно познайомитися."],["Mě taky.","Мені теж."],["Rád vás poznávám.","Радий познайомитися."],["Ráda vás poznávám.","Рада познайомитися."]],"why":"Радий — Rád, рада — Ráda. Těší mě підходить кожному."},
+    {"type":"natural_phrase","instruction":"Яку репліку вибере Ева?","situation":"Ева вітається з новою колегою на ви й хоче сказати саме «Рада познайомитися».","right":"Ráda vás poznávám.","wrong":["Rád vás poznávám.","Jmenuju se Eva."],"why":"Ева каже Ráda, коли говорить про себе."},
+    {"type":"true_false","instruction":"Правда чи неправда?","text":"Dobrý den. Rád vás poznávám.","statement":"Працівник каже, що радий познайомитися.","answer":true,"why":"Rád vás poznávám — радість від знайомства."},
+    {"type":"fill_blank","instruction":"Доповни «Мені теж». Впиши слово «теж», яке починається на t.","sentence":"Mě ___.","answers":["taky"],"why":"Taky додає «теж». Разом — Mě taky."},
+    {"type":"dropdown_blank","instruction":"Яна представляється й додає «Приємно познайомитися».","sentence":"Jmenuju se Jana. [Těší|Jsem|Jak] mě.","why":"У фразі Těší mě потрібне слово Těší."}
+   ]
+  },
+  {
+   "title":"Звідки ви приїхали?","goal":"Запитати про країну на ви й назвати свою.",
+   "repeat":["Dobrý den","Jmenuju se"],
+   "words":[{"cs":"Odkud jste","uk":"звідки ви","say":"откут сте","exCs":"Dobrý den. Odkud jste?","exUk":"Добрий день. Звідки ви?"},{"cs":"Jsem z Ukrajiny","uk":"я з України","say":"сем з україни","exCs":"Jsem z Ukrajiny.","exUk":"Я з України."},{"cs":"z Česka","uk":"з Чехії","say":"с ческа","exCs":"Jsem z Česka.","exUk":"Я з Чехії."},{"cs":"z Polska","uk":"з Польщі","say":"с полска","exCs":"Jsem z Polska.","exUk":"Я з Польщі."}],
+   "tasks":[
+    {"type":"single_choice","instruction":"На знайомстві питають «Odkud jste?». Що назвати у відповідь?","right":"країну або місце, звідки ти","wrong":["ім’я, яким тебе називають","час, коли ти прийшов"],"why":"Odkud jste? — «Звідки ви?»."},
+    {"type":"matching","instruction":"З’єднай чеські фрази з їхнім змістом.","pairs":[["Odkud jste?","Звідки ви?"],["Jsem z Ukrajiny.","Я з України."],["Jsem z Česka.","Я з Чехії."],["Jsem z Polska.","Я з Польщі."]],"why":"Після Jsem z іде назва країни."},
+    {"type":"dialogue_choose_reply","instruction":"Відповідай працівниці курсу. Ти з України.","dialogue":[["Працівниця","Dobrý den. Odkud jste?"]],"right":"Jsem z Ukrajiny.","wrong":["Jsem z Polska.","Jsem z Česka."],"why":"Потрібна саме Україна, тому Jsem z Ukrajiny."},
+    {"type":"word_bank","instruction":"Марек із Чехії, ти з України, а Яна з Польщі. Доповни репліки.","sentences":["Marek je {z Česka}.","Jsem {z Ukrajiny}.","Jana je {z Polska}."],"extra":["Jana"],"why":"Z Česka, z Ukrajiny і z Polska називають країну, звідки людина."},
+    {"type":"real_message","instruction":"Прочитай повідомлення нового учасника.","sender":"Petr","body":"Dobrý den. Jmenuju se Petr. Jsem z Česka.","question":"Звідки Петр?","right":"з Чехії","wrong":["з Польщі","з України"],"why":"Z Česka означає «з Чехії»."},
+    {"type":"true_false","instruction":"Правда чи неправда?","text":"Jsem z Polska.","statement":"Людина каже, що вона з України.","answer":false,"why":"Z Polska — з Польщі. З України — z Ukrajiny."}
+   ]
+  },
+  {
+   "title":"На знайомстві за одним столом","goal":"Назвати себе й країну в короткій ввічливій розмові.",
+   "repeat":["Dobrý den","Jak se jmenujete","Jmenuju se","Odkud jste","Jsem z Ukrajiny","z Polska","Těší mě","Mě taky"],
+   "words":[],
+   "tasks":[
+    {"type":"single_choice","instruction":"Що має сказати Петр? Його просять назвати ім’я.","right":"Jmenuju se Petr.","wrong":["Jsem z Polska.","Mě taky."],"why":"Jmenuju se Petr — відповідь про ім’я."},
+    {"type":"dialogue_order","instruction":"Склади знайомство. Спочатку ведуча питає ім’я й представляється сама тільки в останній репліці.","lines":["Ведуча: Dobrý den. Jak se jmenujete?","Яна: Jmenuju se Jana.","Ведуча: Odkud jste, Jano?","Яна: Jsem z Ukrajiny. A vy?","Ведуча: Jsem Eva. Jsem z Polska."],"why":"Спершу звучить ім’я Яни, потім питання до неї про країну, і розмова переходить до Еви."},
+    {"type":"true_false","instruction":"Правда чи неправда?","text":"Jmenuju se Jana. Jsem z Ukrajiny.","statement":"Людину звати Яна й вона з України.","answer":true,"why":"Jana — її ім’я. Jsem z Ukrajiny — «Я з України»."},
+    {"type":"matching","instruction":"З’єднай кожну репліку з доречною відповіддю.","pairs":[["Dobrý den!","Dobrý den!"],["Jak se jmenujete?","Jmenuju se Eva."],["Odkud jste?","Jsem z Polska."],["Těší mě.","Mě taky."]],"why":"Відповідай про те, що питають. На Těší mě можна сказати Mě taky."},
+    {"type":"dropdown_blank","instruction":"Тебе питають саме про країну. Ти з України.","sentence":"[Jsem z Ukrajiny|Jmenuju se Jana|Mě taky].","why":"Jsem z Ukrajiny називає країну."},
+    {"type":"dialogue_choose_reply","instruction":"Яна каже, що рада знайомству. Відповідай «Мені теж».","dialogue":[["Яна","Jmenuju se Jana. Těší mě."]],"right":"Mě taky.","wrong":["Jmenuju se Jana.","A vy jste z Polska?"],"why":"Mě taky — коротка відповідь, коли теж приємно познайомитися."},
+    {"type":"natural_phrase","instruction":"Що скажеш, щоб дізнатися саме ім’я?","situation":"Ти вже привітався з незнайомою учасницею і звертаєшся до неї на ви.","right":"Jak se jmenujete?","wrong":["Odkud jste?","Jak se jmenuješ?"],"why":"З незнайомою людиною в цій сцені питаємо на ви: Jak se jmenujete?"}
+   ]
+  },
+  {
+   "title":"Сусід із групи","goal":"Запитати на ти, звідки людина, і зрозуміти її відповідь.",
+   "repeat":["Ahoj","Odkud jste","z Česka"],
+   "words":[{"cs":"Odkud jsi","uk":"звідки ти","say":"откут йсі","exCs":"Ahoj, odkud jsi?","exUk":"Привіт, звідки ти?"},{"cs":"z Vietnamu","uk":"з В’єтнаму","say":"з вієтнаму","exCs":"Jsem z Vietnamu.","exUk":"Я з В’єтнаму."},{"cs":"z Indie","uk":"з Індії","say":"з індіє","exCs":"Jsem z Indie.","exUk":"Я з Індії."},{"cs":"ze Slovenska","uk":"зі Словаччини","say":"зе словенска","exCs":"Jsem ze Slovenska.","exUk":"Я зі Словаччини."}],
+   "tasks":[
+    {"type":"real_message","instruction":"Прочитай повідомлення з чату курсу.","sender":"Eva","body":"Ahoj! Jsem ze Slovenska. A ty?","question":"Звідки Ева?","right":"зі Словаччини","wrong":["з Індії","з Чехії"],"why":"Ze Slovenska — зі Словаччини."},
+    {"type":"drag_to_category","instruction":"Розклади картки. Де запитують, а де називають країну?","groups":{"Запитують, звідки":["Odkud jsi?","Odkud jste?"],"Називають країну":["z Vietnamu","z Indie","ze Slovenska","z Česka"]},"why":"Odkud починає питання. Решта карток підказує, звідки людина."},
+    {"type":"natural_phrase","instruction":"Запитай, звідки людина. Ви вже на ти.","situation":"Новий учасник сидить поруч на занятті й вітається «Ahoj».","right":"Ahoj, odkud jsi?","wrong":["Ahoj, jak se jmenuješ?","Dobrý den, odkud jste?"],"why":"Odkud jsi? — питання «Звідки ти?»."},
+    {"type":"matching","instruction":"З’єднай країну з повною реплікою.","pairs":[["В’єтнам","Jsem z Vietnamu."],["Індія","Jsem z Indie."],["Словаччина","Jsem ze Slovenska."],["Чехія","Jsem z Česka."]],"why":"Спільне Jsem означає «Я…». Далі слухай, яку країну назвали."},
+    {"type":"dropdown_blank","instruction":"Скажи «Я з Індії».","sentence":"Jsem z [Indie|Česka|Vietnamu].","why":"Indie в цій фразі означає «Індії»."},
+    {"type":"true_false","instruction":"Правда чи неправда?","text":"Jsem z Vietnamu.","statement":"Мовець каже, що він із В’єтнаму.","answer":true,"why":"Z Vietnamu — з В’єтнаму."}
+   ]
+  },
+  {
+   "title":"Перший день у гуртку","goal":"Сказати, що ти тут уперше, новачок або прийшов із кимось.",
+   "repeat":["Ahoj","Těší mě"],
+   "words":[{"cs":"Jsem tu poprvé","uk":"я тут уперше","say":"сем ту попрве:","exCs":"Ahoj, jsem tu poprvé.","exUk":"Привіт, я тут уперше."},{"cs":"jsem nový","uk":"я новенький","say":"сем нови:","exCs":"Jmenuju se Petr. Jsem nový.","exUk":"Мене звати Петр. Я новенький."},{"cs":"jsem nová","uk":"я новенька","say":"сем нова:","exCs":"Jmenuju se Jana. Jsem nová.","exUk":"Мене звати Яна. Я новенька."},{"cs":"Jsme tu spolu","uk":"ми тут разом","say":"сме ту сполу","exCs":"Jsme tu spolu. Těší mě.","exUk":"Ми тут разом. Приємно познайомитися."}],
+   "tasks":[
+    {"type":"true_false","instruction":"Правда чи неправда?","text":"Ahoj, jsem tu poprvé.","statement":"Людина каже, що вже бувала тут.","answer":false,"why":"Poprvé означає «вперше»."},
+    {"type":"multiple_select","instruction":"Петр прийшов сам і хоче сказати, що новий або тут уперше. Обери обидві фрази.","right":["Jsem nový.","Jsem tu poprvé."],"wrong":["Jsme tu spolu.","Jsem nová."],"why":"Петр може сказати Jsem nový або Jsem tu poprvé."},
+    {"type":"matching","instruction":"З’єднай короткі репліки з перекладом.","pairs":[["Jsem tu poprvé.","Я тут уперше."],["Jsem nový.","Я новенький."],["Jsem nová.","Я новенька."],["Jsme tu spolu.","Ми тут разом."]],"why":"Jsem — ти говориш про себе. Jsme — говориш за кількох."},
+    {"type":"real_message","instruction":"Прочитай повідомлення від нової учасниці.","sender":"Eva","body":"Ahoj! Jsem nová. Těší mě.","question":"Що каже Ева про себе?","right":"вона новенька","wrong":["вона прийшла з другом","вона веде заняття"],"why":"Jsem nová означає «Я новенька»."},
+    {"type":"sentence_builder","instruction":"Склади «Ми тут разом».","context":"Почни з «Jsme» і закінчи словом «spolu».","sentence":"Jsme tu spolu.","why":"Jsme tu spolu можна сказати, коли ви прийшли удвох."},
+    {"type":"dropdown_blank","instruction":"Яна каже «Я новенька».","sentence":"Já jsem [nová|nový|spolu].","why":"Яна говорить про себе, тому каже nová."}
+   ]
+  },
+  {
+   "title":"Анкета і чат курсу","goal":"Знайти ім’я та країну в анкеті й повідомленнях.",
+   "repeat":["Dobrý den","Jmenuju se","Jsem z Ukrajiny","z Indie","Odkud jste","Jsem tu poprvé","Jsme tu spolu","Těší mě"],
+   "words":[],
+   "tasks":[
+    {"type":"real_document","instruction":"На рецепції звіряють картку учасниці.","title":"Картка групи","fields":[["Ім’я","Eva"],["Звідки","z Indie"]],"question":"Яку країну вказала Ева?","right":"Індію","wrong":["Україну","Чехію"],"why":"Z Indie означає «з Індії»."},
+    {"type":"real_message","instruction":"Прочитай короткий допис у групі.","sender":"Jana","body":"Dobrý den. Jmenuju se Jana. Jsem z Ukrajiny.","question":"Що відомо про нову учасницю?","right":"її звати Яна, вона з України","wrong":["її звати Ева, вона з України","її звати Яна, вона з Польщі"],"why":"У дописі після Jmenuju se стоїть Jana, після Jsem z — Ukrajiny."},
+    {"type":"matching","instruction":"З’єднай репліку з тим, що вона дає зрозуміти.","pairs":[["Dobrý den.","Людина вітається."],["Odkud jste?","Людина питає, звідки ти."],["Jsem tu poprvé.","Людина тут уперше."],["Jsme tu spolu.","Люди прийшли разом."]],"why":"У дописах спершу впізнай, чи це вітання, питання або повідомлення про себе."},
+    {"type":"dropdown_blank","instruction":"Потрібно відповісти на запитання «Звідки ви?». Ти з Індії.","sentence":"[Jsem z Indie|Jsem tu poprvé|Těší mě].","why":"Jsem z Indie прямо називає країну."},
+    {"type":"true_false","instruction":"Правда чи неправда?","text":"Jmenuju se Jana. Těší mě.","statement":"Яна назвала країну.","answer":false,"why":"Яна назвала тільки ім’я й сказала, що рада знайомству."},
+    {"type":"single_choice","instruction":"Що група дізнається з «Jsem tu poprvé»?","right":"я тут уперше","wrong":["я прийшов із другом","я з іншої країни"],"why":"Poprvé означає «вперше»."},
+    {"type":"dialogue_choose_reply","instruction":"Відповідай адміністраторці. Ти прийшов разом з Евою.","dialogue":[["Адміністраторка","Vy jste tu spolu?"]],"right":"Ano, jsme tu spolu.","wrong":["Jsem z Ukrajiny.","Jmenuju se Petr."],"why":"Вона питає, чи ви разом. Ano, jsme tu spolu підтверджує це."}
+   ]
+  },
+  {
+   "title":"Котик переплутав бейджі","goal":"Повторити фрази знайомства й знайти власника бейджа.",
+   "repeat":["Jak se jmenujete","Jmenuju se","To jsem já","Říkej mi","Odkud jsi","z Vietnamu","Těší mě","Mě taky","jsem nový"],
+   "words":[],
+   "tasks":[
+    {"type":"single_choice","instruction":"Кіт зіштовхнув бейджі зі столу. Читаєш «Jmenuju se Petr». Чий це бейдж?","right":"Петра","wrong":["Марека","Яни"],"why":"Petr — ім’я, яке стоїть після Jmenuju se."},
+    {"type":"matching","instruction":"У грі поєднай наміри з репліками.","pairs":[["Називай мене Яною","Říkej mi Jano."],["Це я","To jsem já."],["Звідки ти?","Odkud jsi?"],["Я з В’єтнаму","Jsem z Vietnamu."]],"why":"Кожна репліка виконує одну дію: назвати, відгукнутися, спитати або відповісти."},
+    {"type":"drag_to_category","instruction":"Розклади репліки. Де говорять про себе, а де ставлять запитання?","groups":{"Про себе":["Jmenuju se Petr.","Jsem nový.","Jsem z Vietnamu."],"Запитання":["Jak se jmenujete?","Odkud jsi?"]},"why":"У запитаннях шукай Jak та Odkud. На інших картках люди говорять про себе."},
+    {"type":"real_message","instruction":"Власниця загубленого бейджа написала в чат гуртка.","sender":"Чат гуртка","body":"Ahoj! Jmenuju se Eva.","question":"Яке ім’я має бути на бейджі?","right":"Eva","wrong":["Jana","Anna"],"why":"У повідомленні власниця назвала себе Eva."},
+    {"type":"fill_blank","instruction":"Петр побачив свій бейдж і сказав «Це я». Впиши слово між To і já.","sentence":"To ___ já.","answers":["jsem"],"hint":"Починається на j.","why":"У фразі To jsem já посередині стоїть jsem."},
+    {"type":"dialogue_choose_reply","instruction":"Новій знайомій приємно познайомитися. Відповідай «Мені теж».","dialogue":[["Ева","Těší mě."]],"right":"Mě taky.","wrong":["To jsem já.","Jsem nový."],"why":"На Těší mě можна відповісти Mě taky."},
+    {"type":"true_false","instruction":"Правда чи неправда?","text":"Odkud jsi?","statement":"Тебе запитують, як до тебе звертатися.","answer":false,"why":"Odkud jsi? — «Звідки ти?»."}
+   ]
+  }
+ ]
+}
