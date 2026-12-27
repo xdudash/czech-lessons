@@ -67,3 +67,6 @@ kancelari
 pozde
 prace
 nemocny
+formular
+razitko
+urad
