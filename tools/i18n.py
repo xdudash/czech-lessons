@@ -139,7 +139,7 @@ def main():
     a = sys.argv[1:]
     if not a or a[0] not in ("extract", "check", "blind", "compare", "status", "export"): sys.exit(__doc__)
     if a[0] == "status":
-        n = len(c.plan()["lessons"]); base = {f.stem for f in c.find([])}
+        n = len(c.plan()["units"]) * 10; base = {f.stem for f in c.find([])}
         for lang in LANGS:
             ok = [L["id"] for L in lessons([]) if not problems(L, lang)[1]]
             print(f"{lang}: готово {len(ok)}, украинских уроков {len(base)}, в плане {n}")

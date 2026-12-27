@@ -53,6 +53,30 @@
   "en": "The past and health",
   "vi": "Quá khứ và sức khỏe"
  },
+ "cs-a1-u07": {
+  "uk": "Слова, без яких не обійтися",
+  "ru": "Незаменимые слова",
+  "en": "Everyday essentials",
+  "vi": "Những từ thiết yếu"
+ },
+ "cs-a1-u08": {
+  "uk": "Прохання й поради",
+  "ru": "Просьбы и советы",
+  "en": "Requests and advice",
+  "vi": "Yêu cầu và lời khuyên"
+ },
+ "cs-a1-u09": {
+  "uk": "Плани й домовленості",
+  "ru": "Планы и договорённости",
+  "en": "Plans and arrangements",
+  "vi": "Kế hoạch và hẹn gặp"
+ },
+ "cs-a1-u10": {
+  "uk": "Порядок у граматиці A1",
+  "ru": "Порядок в грамматике A1",
+  "en": "A1 grammar in order",
+  "vi": "Hệ thống ngữ pháp A1"
+ },
  "cs-a2-u01": {
   "uk": "Робота",
   "ru": "Работа",
@@ -84,6 +108,42 @@
   "vi": "Con người và trò chuyện"
  },
  "cs-a2-u06": {
+  "uk": "Покупки й послуги в деталях",
+  "ru": "Покупки и услуги подробно",
+  "en": "Shopping and services in detail",
+  "vi": "Mua sắm và dịch vụ chi tiết"
+ },
+ "cs-a2-u07": {
+  "uk": "Тіло, лікування, спорт",
+  "ru": "Тело, лечение, спорт",
+  "en": "Body, treatment, sport",
+  "vi": "Cơ thể, điều trị, thể thao"
+ },
+ "cs-a2-u08": {
+  "uk": "Подорож Чехією",
+  "ru": "Путешествие по Чехии",
+  "en": "Travelling around Czechia",
+  "vi": "Du lịch khắp nước Séc"
+ },
+ "cs-a2-u09": {
+  "uk": "Дієслово: вид і час",
+  "ru": "Глагол: вид и время",
+  "en": "Verbs: aspect and tense",
+  "vi": "Động từ: thể và thì"
+ },
+ "cs-a2-u10": {
+  "uk": "Дім, техніка, інтернет",
+  "ru": "Дом, техника, интернет",
+  "en": "Home, devices, internet",
+  "vi": "Nhà cửa, thiết bị, internet"
+ },
+ "cs-a2-u11": {
+  "uk": "Почуття й стосунки",
+  "ru": "Чувства и отношения",
+  "en": "Feelings and relationships",
+  "vi": "Cảm xúc và quan hệ"
+ },
+ "cs-a2-u12": {
   "uk": "Читаємо й пишемо, як на іспиті A2",
   "ru": "Читаем и пишем, как на экзамене A2",
   "en": "Reading and writing in A2 exam style",
@@ -125,6 +185,42 @@
   "en": "Telling and proving",
   "vi": "Kể chuyện và lập luận"
  },
+ "cs-b1-u07": {
+  "uk": "Дієслова з прийменниками",
+  "ru": "Глаголы с предлогами",
+  "en": "Verbs with prepositions",
+  "vi": "Động từ đi với giới từ"
+ },
+ "cs-b1-u08": {
+  "uk": "Відмінки у множині",
+  "ru": "Падежи во множественном числе",
+  "en": "Plural cases",
+  "vi": "Các cách ở số nhiều"
+ },
+ "cs-b1-u09": {
+  "uk": "Навчання й іспити",
+  "ru": "Учёба и экзамены",
+  "en": "Studying and exams",
+  "vi": "Học tập và thi cử"
+ },
+ "cs-b1-u10": {
+  "uk": "Діти, підлітки, родина",
+  "ru": "Дети, подростки, семья",
+  "en": "Children, teens, family",
+  "vi": "Trẻ em, tuổi teen, gia đình"
+ },
+ "cs-b1-u11": {
+  "uk": "Здоров’я без паніки",
+  "ru": "Здоровье без паники",
+  "en": "Health without panic",
+  "vi": "Sức khỏe không hoảng sợ"
+ },
+ "cs-b1-u12": {
+  "uk": "Розумію швидке письмове мовлення",
+  "ru": "Понимаю живую переписку",
+  "en": "Understanding real written Czech",
+  "vi": "Hiểu tiếng Séc viết đời thường"
+ },
  "cs-b2-u01": {
   "uk": "Точність і відтінки",
   "ru": "Точность и оттенки",
@@ -148,5 +244,149 @@
   "ru": "Культура и тонкости",
   "en": "Culture and subtleties",
   "vi": "Văn hóa và những điều tinh tế"
+ },
+ "cs-b2-u05": {
+  "uk": "Складне речення",
+  "ru": "Сложное предложение",
+  "en": "Complex sentences",
+  "vi": "Câu phức"
+ },
+ "cs-b2-u06": {
+  "uk": "Право й установи",
+  "ru": "Право и учреждения",
+  "en": "Law and institutions",
+  "vi": "Pháp luật và cơ quan"
+ },
+ "cs-b2-u07": {
+  "uk": "Економіка й гроші",
+  "ru": "Экономика и деньги",
+  "en": "Economy and money",
+  "vi": "Kinh tế và tiền bạc"
+ },
+ "cs-b2-u08": {
+  "uk": "Технології й наука",
+  "ru": "Технологии и наука",
+  "en": "Technology and science",
+  "vi": "Công nghệ và khoa học"
+ },
+ "cs-b2-u09": {
+  "uk": "Людина й суспільство",
+  "ru": "Человек и общество",
+  "en": "People and society",
+  "vi": "Con người và xã hội"
+ },
+ "cs-b2-u10": {
+  "uk": "Природа, місто, довкілля",
+  "ru": "Природа, город, экология",
+  "en": "Nature, city, environment",
+  "vi": "Thiên nhiên, đô thị, môi trường"
+ },
+ "cs-b2-u11": {
+  "uk": "Письмо, яке працює",
+  "ru": "Письмо, которое работает",
+  "en": "Writing that works",
+  "vi": "Viết hiệu quả"
+ },
+ "cs-b2-u12": {
+  "uk": "Говорити як удома",
+  "ru": "Говорить как дома",
+  "en": "Sounding at home",
+  "vi": "Nói như người bản xứ"
+ },
+ "cs-c1-u01": {
+  "uk": "Стиль і адресат",
+  "ru": "Стиль и адресат",
+  "en": "Style and audience",
+  "vi": "Phong cách và người đọc"
+ },
+ "cs-c1-u02": {
+  "uk": "Тонкощі виду й префіксів",
+  "ru": "Тонкости вида и префиксов",
+  "en": "Fine points of aspect and prefixes",
+  "vi": "Sắc thái của thể và tiền tố"
+ },
+ "cs-c1-u03": {
+  "uk": "Синтаксис академічного тексту",
+  "ru": "Синтаксис академического текста",
+  "en": "Academic syntax",
+  "vi": "Cú pháp học thuật"
+ },
+ "cs-c1-u04": {
+  "uk": "Аргумент і критика",
+  "ru": "Аргумент и критика",
+  "en": "Argument and critique",
+  "vi": "Lập luận và phản biện"
+ },
+ "cs-c1-u05": {
+  "uk": "Наука й дослідження",
+  "ru": "Наука и исследования",
+  "en": "Science and research",
+  "vi": "Khoa học và nghiên cứu"
+ },
+ "cs-c1-u06": {
+  "uk": "Право й адміністратива",
+  "ru": "Право и администрация",
+  "en": "Legal and administrative Czech",
+  "vi": "Tiếng Séc pháp lý, hành chính"
+ },
+ "cs-c1-u07": {
+  "uk": "Бізнес і керування",
+  "ru": "Бизнес и управление",
+  "en": "Business and management",
+  "vi": "Kinh doanh và quản lý"
+ },
+ "cs-c1-u08": {
+  "uk": "Література XX століття",
+  "ru": "Литература XX века",
+  "en": "20th-century literature",
+  "vi": "Văn học thế kỷ XX"
+ },
+ "cs-c1-u09": {
+  "uk": "Фразеологія в контексті",
+  "ru": "Фразеология в контексте",
+  "en": "Idioms in context",
+  "vi": "Thành ngữ trong ngữ cảnh"
+ },
+ "cs-c1-u10": {
+  "uk": "Регіони й соціальні різновиди",
+  "ru": "Регионы и варианты речи",
+  "en": "Regional and social varieties",
+  "vi": "Phương ngữ và biến thể xã hội"
+ },
+ "cs-c2-u01": {
+  "uk": "Точність до слова",
+  "ru": "Точность до слова",
+  "en": "Word-level precision",
+  "vi": "Chính xác từng từ"
+ },
+ "cs-c2-u02": {
+  "uk": "Іронія, натяк, маніпуляція",
+  "ru": "Ирония, намёк, манипуляция",
+  "en": "Irony, hints, manipulation",
+  "vi": "Mỉa mai, ám chỉ, thao túng"
+ },
+ "cs-c2-u03": {
+  "uk": "Майстерність тексту",
+  "ru": "Мастерство текста",
+  "en": "Mastering text",
+  "vi": "Làm chủ văn bản"
+ },
+ "cs-c2-u04": {
+  "uk": "Історична й книжна чеська",
+  "ru": "Историческая и книжная чешская речь",
+  "en": "Historical and literary Czech",
+  "vi": "Tiếng Séc lịch sử và văn chương"
+ },
+ "cs-c2-u05": {
+  "uk": "Посередник між мовами",
+  "ru": "Посредник между языками",
+  "en": "Mediating between languages",
+  "vi": "Làm cầu nối ngôn ngữ"
+ },
+ "cs-c2-u06": {
+  "uk": "Вільно в будь-якій ситуації",
+  "ru": "Свободно в любой ситуации",
+  "en": "At ease in any situation",
+  "vi": "Tự tin trong mọi tình huống"
  }
 }

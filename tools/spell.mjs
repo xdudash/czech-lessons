@@ -3,7 +3,7 @@
 import fs from "node:fs"; import path from "node:path"; import nspell from "nspell";
 const root = path.resolve(import.meta.dirname, ".."), dict = (n) => { const d = path.join(root, "node_modules/dictionary-" + n + "/"); return nspell(fs.readFileSync(d + "index.aff"), fs.readFileSync(d + "index.dic")); };
 const lang = process.argv[3], cs = dict("cs"), uk = dict(lang === "ru" ? "ru" : "uk"), other = lang === "en" || lang === "vi" ? dict(lang === "en" ? "en-gb" : lang) : null, allow = new Set(fs.readFileSync(path.join(root, "tools/allow.txt"), "utf8").split(/\s+/).filter(Boolean).map((w) => w.toLowerCase()));
-const only = process.argv[2]?.toLowerCase().replace(/^(a0|a1|a2|b1|b2)/, "cs-$1"), memo = new Map(), bad = new Map(); let n = 0;
+const only = process.argv[2]?.toLowerCase().replace(/^(a0|a1|a2|b1|b2|c1|c2)/, "cs-$1"), memo = new Map(), bad = new Map(); let n = 0;
 const old = (w) => w.normalize("NFD").replace(/([oO])([\u0300\u0301\u0303\u0309\u0323])([aeAE])(?!\p{L})/gu, "$1$3$2").replace(/([uU])([\u0300\u0301\u0303\u0309\u0323])(y)(?!\p{L})/gu, "$1$3$2").normalize("NFC");
 const known = (w, d) => { const k = w + d; if (!memo.has(k)) { const s = d === "uk" ? uk : cs; memo.set(k, s.correct(w) || s.correct(w.toLowerCase()) || (d === "cs" && !!other && (other.correct(w) || other.correct(w.toLowerCase()) || (lang === "vi" && other.correct(old(w.toLowerCase())))))); } return memo.get(k); };
 const skip = new Set(["id", "level", "type", "say", "allowSlovak", "mistakes", "wrong"]);  // в неверных вариантах ошибки бывают нарочно

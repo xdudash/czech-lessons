@@ -5,13 +5,14 @@
   python3 tools/course.py blind  <юнит|id>        задания без ответов (для слепого решения)
   python3 tools/course.py compare <юнит|id>       сверка слепых ответов из review/ с ключами
   python3 tools/course.py status                  что готово по плану
+  python3 tools/course.py plan                    проверка плана, сборка plan/PLAN.md
   python3 tools/course.py export [A0 A1 ...]      сборка файлов для импорта в dist/
 """
 import collections, hashlib, json, random, re, sys, unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-LEVELS = ["A0", "A1", "A2", "B1", "B2"]
+LEVELS = ["A0", "A1", "A2", "B1", "B2", "C1", "C2"]
 MIN_LEVEL = {  # с какого уровня разрешён тип
     "single_choice": "A0", "multiple_select": "A0", "true_false": "A0", "matching": "A0",
     "drag_to_category": "A0", "dropdown_blank": "A0", "fill_blank": "A0", "sentence_builder": "A0",
@@ -25,7 +26,7 @@ CHOICE = {"single_choice", "multiple_select", "dialogue_choose_reply", "natural_
           "hidden_meaning", "real_document", "real_message", "real_schedule"}
 UK_OPTIONS = {"meaning_in_context", "hidden_meaning"}
 TYPED = {"fill_blank", "cloze_text", "correct_error", "transformation"}
-MAX_TYPED = {"A0": 2, "A1": 3, "A2": 4, "B1": 5, "B2": 5}
+MAX_TYPED = {"A0": 2, "A1": 3, "A2": 4, "B1": 5, "B2": 5, "C1": 5, "C2": 5}
 SKILL = {"single_choice": ["vocabulary"], "multiple_select": ["vocabulary"], "true_false": ["reading"],
          "true_false_list": ["reading"], "matching": ["vocabulary"], "drag_to_category": ["vocabulary"],
          "dropdown_blank": ["grammar"], "fill_blank": ["grammar", "writing"], "cloze_text": ["grammar", "writing"],
@@ -73,7 +74,44 @@ def brackets(s): return re.findall(r"\[([^\[\]]+)\]", s)
 
 
 def plan():
-    return json.loads((ROOT / "plan/plan.json").read_text("utf-8"))
+    """plan.json и уроки новых юнитов из plan/units/<юнит>.json: список из 10 [название, язык, ситуация]."""
+    P = json.loads((ROOT / "plan/plan.json").read_text("utf-8")); out = {}
+    for u in P["units"]:
+        own = {k: v for k, v in P["lessons"].items() if v["unit"] == u["id"]}; f = ROOT / "plan/units" / f"{u['id']}.json"
+        if not own and f.exists():
+            for i, (t, l, s) in enumerate(json.loads(f.read_text("utf-8")), 1):
+                own[f"{u['id']}-l{i:02d}"] = {"unit": u["id"], "level": u["level"], "title": t, "language": l, "situation": s}
+        out.update(own)
+    P["lessons"] = out
+    return P
+
+
+def cmd_plan(args):
+    """Проверка плана и сборка plan/PLAN.md."""
+    try: P = plan()
+    except ValueError as e: print("Битый файл в plan/units:", e); return 1
+    bad, seen, langs, empty = [], {}, {}, []
+    md = ["# План чешского курса", "", "Собран командой `python3 tools/course.py plan`. Руками не править.", ""]
+    for u in P["units"]:
+        ls = {k: v for k, v in P["lessons"].items() if v["unit"] == u["id"]}
+        md += [f"## {u['id']}: {u['title']}", ""] + ([f"Содержание: {u['focus']}", ""] if u.get("focus") else [])
+        if not ls: empty.append(u["id"]); md += ["Уроки ещё не расписаны.", ""]; continue
+        if len(ls) != 10: bad.append(f"{u['id']}: уроков {len(ls)}, нужно 10")
+        md += ["| ID | Урок | Язык | Ситуация |", "|---|---|---|---|"]
+        for i, (k, v) in enumerate(ls.items(), 1):
+            t, l = v["title"], v["language"]
+            if not all(isinstance(v[x], str) and v[x].strip() for x in ("title", "language", "situation")): bad.append(f"{k}: пустое поле"); continue
+            if len(t) > 50: bad.append(f"{k}: название длиннее 50 знаков")
+            if norm(t) in seen: bad.append(f"{k}: название уже есть в {seen[norm(t)]}")
+            if norm(l) in langs and not t.startswith("Повторення"): bad.append(f"{k}: тот же языковой материал, что в {langs[norm(l)]}")
+            if i == 10 and not t.startswith("Повторення"): bad.append(f"{k}: десятый урок начинается со слова «Повторення»")
+            seen[norm(t)] = k; langs[norm(l)] = k
+            md.append(f"| `{k}` | {t} | {l} | {v['situation']} |")
+        md.append("")
+    (ROOT / "plan/PLAN.md").write_text("\n".join(md) + "\n", "utf-8")
+    [print("✗", b) for b in bad]
+    print(f"Юнитов {len(P['units'])}, расписано {len(P['units']) - len(empty)}, ошибок {len(bad)}. Первый нерасписанный: {empty[0] if empty else 'нет'}")
+    return 1 if bad else 0
 
 
 def find(targets):
@@ -372,7 +410,7 @@ def check(L, file, P, full=True):
                 check_choice(q, at, E, W)
         if ty == "meaning_in_context" and t["target"] not in t["context"]: E(at, "target должен дословно стоять в context")
         body = t.get("text") if ty in ("reading_comprehension", "true_false_list") else None
-        if body and len(body) > {"A0": 160, "A1": 350, "A2": 600, "B1": 900, "B2": 1200}[lv]: E(at, "текст слишком длинный для уровня")
+        if body and len(body) > {"A0": 160, "A1": 350, "A2": 600, "B1": 900, "B2": 1200, "C1": 1500, "C2": 1800}[lv]: E(at, "текст слишком длинный для уровня")
     if typed > MAX_TYPED[lv]: E("tasks", f"набирать руками {typed} раз, для {lv} максимум {MAX_TYPED[lv]}")
     if typed < 1: E("tasks", "нужно хотя бы одно задание с вводом")
     c = collections.Counter(seq)
@@ -540,6 +578,7 @@ def cmd_status(args):
     for u in P["units"]:
         ids = [i for i, l in P["lessons"].items() if l["unit"] == u["id"]]
         w = [i for i in ids if i in have]; r = [i for i in w if not compare_one(have[i])]
+        ids = ids or [""] * 10
         tot["all"] += len(ids); tot["w"] += len(w); tot["r"] += len(r)
         print(f'{u["id"]}  написано {len(w):2}/{len(ids)}  решено вслепую {len(r):2}/{len(ids)}  {u["title"]}')
     print(f'\nВсего: написано {tot["w"]}/{tot["all"]}, решено вслепую {tot["r"]}/{tot["all"]}')
@@ -571,6 +610,6 @@ def cmd_export(args):
 
 
 if __name__ == "__main__":
-    cmds = {"check": cmd_check, "blind": cmd_blind, "compare": cmd_compare, "status": cmd_status, "export": cmd_export}
+    cmds = {"check": cmd_check, "blind": cmd_blind, "compare": cmd_compare, "status": cmd_status, "export": cmd_export, "plan": cmd_plan}
     if len(sys.argv) < 2 or sys.argv[1] not in cmds: sys.exit(__doc__)
     sys.exit(cmds[sys.argv[1]](sys.argv[2:]))
