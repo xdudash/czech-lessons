@@ -1,0 +1,36 @@
+{
+ "id":"cs-a0-u02-l01","level":"A0",
+ "title":"Dobrý den чи Ahoj?",
+ "description":"Два головні чеські привітання: коли яке доречне і як попрощатися.",
+ "goal":"Привітатися й попрощатися з незнайомою людиною і з другом.",
+ "outcomes":["вітаюся офіційно: Dobrý den","вітаюся по-дружньому: Ahoj, Čau","прощаюся: Na shledanou, Ahoj","обираю привітання за ситуацією"],
+ "done":"Ти вмієш привітатися й попрощатися з ким завгодно.",
+ "theory":[
+  {"title":"Dobrý den — для незнайомих","text":"«Dobrý den» кажуть у магазині, в установі, лікарю, старшому сусідові. Увечері кажуть «Dobrý večer». Прощаються словами «Na shledanou». Не знаєш, що обрати, — кажи «Dobrý den»: це завжди ввічливо.","examples":[{"cs":"Dobrý den, prosím vás...","uk":"Добрий день, скажіть, будь ласка..."},{"cs":"Děkuju, na shledanou.","uk":"Дякую, до побачення."}],"rule":"Незнайома людина: Dobrý den і Na shledanou.","mistakes":[["Ahoj! (лікарю)","Dobrý den!"]]},
+  {"title":"Ahoj і Čau — для своїх","text":"Друзям, рідним і дітям кажуть «Ahoj» або «Čau». Обидва слова означають і «привіт», і «бувай». Незнайомій дорослій людині так казати неввічливо.","examples":[{"cs":"Ahoj, Petře!","uk":"Привіт, Петре!"},{"cs":"Tak čau, zítra!","uk":"Ну бувай, до завтра!"}],"rule":"Ahoj = привіт і бувай, але тільки для своїх."}
+ ],
+ "words":[
+  {"cs":"Dobrý den","uk":"добрий день","say":"добри: ден","exCs":"Dobrý den, jednu kávu, prosím.","exUk":"Добрий день, одну каву, будь ласка."},
+  {"cs":"Dobrý večer","uk":"добрий вечір","say":"добри: вечер","exCs":"Dobrý večer, máte volno?","exUk":"Добрий вечір, у вас є вільні місця?"},
+  {"cs":"Na shledanou","uk":"до побачення","say":"на схледаноу","exCs":"Děkuju, na shledanou.","exUk":"Дякую, до побачення."},
+  {"cs":"Ahoj","uk":"привіт","say":"агой","exCs":"Ahoj, jak se máš?","exUk":"Привіт, як справи?"},
+  {"cs":"Čau","uk":"бувай","say":"чау","exCs":"Tak čau, zítra!","exUk":"Ну бувай, до завтра!"}
+ ],
+ "tasks":[
+  {"type":"matching","instruction":"З’єднай фразу з перекладом.","pairs":[["Dobrý den","добрий день"],["Dobrý večer","добрий вечір"],["Na shledanou","до побачення"],["Ahoj","привіт"]],"why":"Den — день, večer — вечір. Na shledanou кажуть, коли йдуть.","words":["Dobrý den","Dobrý večer","Na shledanou","Ahoj"]},
+  {"type":"single_choice","instruction":"Що ще може означати «Ahoj», крім «привіт»?","right":"бувай","wrong":["дякую","будь ласка"],"why":"Ahoj кажуть і при зустрічі, і при прощанні, як і Čau.","words":["Ahoj","Čau"]},
+  {"type":"drag_to_category","instruction":"Як привітаєшся з цими людьми вдень?","groups":{"Dobrý den":["лікарка","касир","сусід 70 років"],"Ahoj":["твоя сестра","друг","дитина друзів"]},"why":"Незнайомим і старшим кажуть Dobrý den, своїм — Ahoj.","words":["Dobrý den","Ahoj"]},
+  {"type":"dialogue_choose_reply","instruction":"Обери природну відповідь.","dialogue":[["Prodavačka","Dobrý den!"]],"right":"Dobrý den!","wrong":["Čau!","Na shledanou!"],"why":"Продавчиня вітається офіційно, відповідай так само: Dobrý den.","words":["Dobrý den","Čau"]},
+  {"type":"true_false","instruction":"Правда чи неправда?","statement":"«Na shledanou» кажуть, коли заходять до магазину.","answer":false,"why":"Na shledanou — це до побачення, його кажуть, коли йдуть.","words":["Na shledanou"]},
+  {"type":"natural_phrase","instruction":"Яка фраза звучить найприродніше?","situation":"Восьма вечора. Ти заходиш до ресторану.","right":"Dobrý večer.","wrong":["Dobré ráno.","Na shledanou."],"why":"Увечері незнайомим кажуть Dobrý večer. Ráno — це ранок.","words":["Dobrý večer"]},
+  {"type":"dropdown_blank","instruction":"Обери правильне слово.","sentence":"Dobrý [den|káva|ahoj], jednu kávu, prosím.","why":"Стале привітання: Dobrý den. Слово den означає день.","words":["Dobrý den"]},
+  {"type":"dialogue_order","instruction":"Віднови порядок реплік.","lines":["Zákazník: Dobrý den, jednu kávu, prosím.","Prodavačka: Tady je vaše káva.","Zákazník: Děkuju, na shledanou."],"why":"Спочатку привітання і замовлення, потім кава, наприкінці подяка і прощання.","words":["Dobrý den","Na shledanou"]},
+  {"type":"multiple_select","instruction":"Обери все, що можна сказати другові на прощання.","right":["Ahoj!","Čau!"],"wrong":["Dobrý den!","Dobrý večer!"],"why":"Ahoj і Čau підходять і для прощання. Dobrý den і Dobrý večer — лише привітання.","words":["Ahoj","Čau","Dobrý večer"]},
+  {"type":"fill_blank","instruction":"Напиши чеською слово «день».","sentence":"Dobrý ___!","answers":["den"],"hint":"Три літери.","why":"День чеською — den, з літерою e.","words":["Dobrý den"]}
+ ],
+ "final":{"title":"Перший день у новому будинку","description":"Ти щойно переїхав у нову квартиру й зустрічаєш людей на сходах.","steps":[
+  {"prompt":"Удень літня сусідка відчиняє двері. Що скажеш?","right":"Dobrý den.","wrong":["Ahoj.","Čau."]},
+  {"prompt":"Приходить твій друг Marek. Що скажеш?","right":"Ahoj, Marku!","wrong":["Na shledanou, Marku!","Dobrý večer, pane."]},
+  {"prompt":"Ти йдеш з аптеки. Що скажеш фармацевтці?","right":"Na shledanou.","wrong":["Dobrý večer.","Čau."]}
+ ]}
+}

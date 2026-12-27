@@ -1,0 +1,1881 @@
+{
+ "units": [
+  {
+   "id": "cs-a0-u01",
+   "level": "A0",
+   "title": "Перші слова й звуки"
+  },
+  {
+   "id": "cs-a0-u02",
+   "level": "A0",
+   "title": "Знайомство"
+  },
+  {
+   "id": "cs-a0-u03",
+   "level": "A0",
+   "title": "Числа, гроші, час"
+  },
+  {
+   "id": "cs-a1-u01",
+   "level": "A1",
+   "title": "Люди й рід слів"
+  },
+  {
+   "id": "cs-a1-u02",
+   "level": "A1",
+   "title": "Мій день"
+  },
+  {
+   "id": "cs-a1-u03",
+   "level": "A1",
+   "title": "Їжа й покупки"
+  },
+  {
+   "id": "cs-a1-u04",
+   "level": "A1",
+   "title": "Місто й транспорт"
+  },
+  {
+   "id": "cs-a1-u05",
+   "level": "A1",
+   "title": "Житло"
+  },
+  {
+   "id": "cs-a1-u06",
+   "level": "A1",
+   "title": "Минуле й здоров’я"
+  },
+  {
+   "id": "cs-a2-u01",
+   "level": "A2",
+   "title": "Робота"
+  },
+  {
+   "id": "cs-a2-u02",
+   "level": "A2",
+   "title": "Установи й документи"
+  },
+  {
+   "id": "cs-a2-u03",
+   "level": "A2",
+   "title": "Діти, школа, побут"
+  },
+  {
+   "id": "cs-a2-u04",
+   "level": "A2",
+   "title": "Відмінки без страху"
+  },
+  {
+   "id": "cs-a2-u05",
+   "level": "A2",
+   "title": "Люди й розмови"
+  },
+  {
+   "id": "cs-a2-u06",
+   "level": "A2",
+   "title": "Читаємо й пишемо, як на іспиті A2"
+  },
+  {
+   "id": "cs-b1-u01",
+   "level": "B1",
+   "title": "Жива чеська"
+  },
+  {
+   "id": "cs-b1-u02",
+   "level": "B1",
+   "title": "Граматика вільної розмови"
+  },
+  {
+   "id": "cs-b1-u03",
+   "level": "B1",
+   "title": "Робота й кар’єра"
+  },
+  {
+   "id": "cs-b1-u04",
+   "level": "B1",
+   "title": "Держава й суспільство"
+  },
+  {
+   "id": "cs-b1-u05",
+   "level": "B1",
+   "title": "Гроші й договори"
+  },
+  {
+   "id": "cs-b1-u06",
+   "level": "B1",
+   "title": "Розповідаю і доводжу"
+  },
+  {
+   "id": "cs-b2-u01",
+   "level": "B2",
+   "title": "Точність і відтінки"
+  },
+  {
+   "id": "cs-b2-u02",
+   "level": "B2",
+   "title": "Професійна мова"
+  },
+  {
+   "id": "cs-b2-u03",
+   "level": "B2",
+   "title": "Медіа й дискусія"
+  },
+  {
+   "id": "cs-b2-u04",
+   "level": "B2",
+   "title": "Культура й тонкощі"
+  }
+ ],
+ "lessons": {
+  "cs-a0-u01-l01": {
+   "unit": "cs-a0-u01",
+   "level": "A0",
+   "title": "Чеська абетка: що читається як у нас",
+   "language": "h, ch, c, j, y; перші слова",
+   "situation": "прочитати вивіску"
+  },
+  "cs-a0-u01-l02": {
+   "unit": "cs-a0-u01",
+   "level": "A0",
+   "title": "Гачки: č, š, ž, ř",
+   "language": "čtyři, řeka, prosím",
+   "situation": "прочитати ім’я на дзвінку"
+  },
+  "cs-a0-u01-l03": {
+   "unit": "cs-a0-u01",
+   "level": "A0",
+   "title": "Довгі голосні: á, í, é, ů",
+   "language": "byt і být, dům",
+   "situation": "не сплутати схожі слова"
+  },
+  "cs-a0-u01-l04": {
+   "unit": "cs-a0-u01",
+   "level": "A0",
+   "title": "М’які звуки: ě, ď, ť, ň",
+   "language": "děkuju, město, dě/tě/ně",
+   "situation": "прочитати назву міста"
+  },
+  "cs-a0-u01-l05": {
+   "unit": "cs-a0-u01",
+   "level": "A0",
+   "title": "Наголос завжди на першому складі",
+   "language": "kavárna, nemocnice",
+   "situation": "сказати слово так, щоб зрозуміли"
+  },
+  "cs-a0-u01-l06": {
+   "unit": "cs-a0-u01",
+   "level": "A0",
+   "title": "Prosím і děkuju",
+   "language": "prosím, děkuju, není zač",
+   "situation": "подякувати в магазині"
+  },
+  "cs-a0-u01-l07": {
+   "unit": "cs-a0-u01",
+   "level": "A0",
+   "title": "Ano, ne, nevím",
+   "language": "ano, ne, nevím, možná",
+   "situation": "відповісти на просте питання"
+  },
+  "cs-a0-u01-l08": {
+   "unit": "cs-a0-u01",
+   "level": "A0",
+   "title": "Nerozumím: рятівні фрази",
+   "language": "Nerozumím. Můžete to zopakovat?",
+   "situation": "попросити повторити"
+  },
+  "cs-a0-u01-l09": {
+   "unit": "cs-a0-u01",
+   "level": "A0",
+   "title": "Вивіски навколо тебе",
+   "language": "otevřeno, zavřeno, vchod, východ",
+   "situation": "зайти в правильні двері"
+  },
+  "cs-a0-u01-l10": {
+   "unit": "cs-a0-u01",
+   "level": "A0",
+   "title": "Повторення: мій перший день",
+   "language": "усе з юніта",
+   "situation": "пройти день із 10 фразами"
+  },
+  "cs-a0-u02-l01": {
+   "unit": "cs-a0-u02",
+   "level": "A0",
+   "title": "Dobrý den чи Ahoj?",
+   "language": "привітання і прощання",
+   "situation": "сусіди на сходах"
+  },
+  "cs-a0-u02-l02": {
+   "unit": "cs-a0-u02",
+   "level": "A0",
+   "title": "Як тебе звати?",
+   "language": "Jmenuju se..., Jak se jmenujete?",
+   "situation": "знайомство на роботі"
+  },
+  "cs-a0-u02-l03": {
+   "unit": "cs-a0-u02",
+   "level": "A0",
+   "title": "Звідки ти?",
+   "language": "Jsem z Ukrajiny, být: jsem, jsi, je",
+   "situation": "розмова з колегою"
+  },
+  "cs-a0-u02-l04": {
+   "unit": "cs-a0-u02",
+   "level": "A0",
+   "title": "Ти чи ви: tykání і vykání",
+   "language": "jsi / jste, máš / máte",
+   "situation": "звернутися до начальника"
+  },
+  "cs-a0-u02-l05": {
+   "unit": "cs-a0-u02",
+   "level": "A0",
+   "title": "Де ти живеш?",
+   "language": "bydlím v Praze, v Brně",
+   "situation": "назвати місто"
+  },
+  "cs-a0-u02-l06": {
+   "unit": "cs-a0-u02",
+   "level": "A0",
+   "title": "Ким працюєш?",
+   "language": "pracuju jako..., назви професій",
+   "situation": "розповісти про роботу"
+  },
+  "cs-a0-u02-l07": {
+   "unit": "cs-a0-u02",
+   "level": "A0",
+   "title": "Моя родина",
+   "language": "manžel, manželka, dcera, syn; mám",
+   "situation": "показати фото родини"
+  },
+  "cs-a0-u02-l08": {
+   "unit": "cs-a0-u02",
+   "level": "A0",
+   "title": "Які мови ти знаєш?",
+   "language": "mluvím česky, trochu, ukrajinsky",
+   "situation": "пояснити свій рівень"
+  },
+  "cs-a0-u02-l09": {
+   "unit": "cs-a0-u02",
+   "level": "A0",
+   "title": "Прізвище по літерах",
+   "language": "Můžete to hláskovat?, jméno, příjmení",
+   "situation": "дати дані на рецепції"
+  },
+  "cs-a0-u02-l10": {
+   "unit": "cs-a0-u02",
+   "level": "A0",
+   "title": "Повторення: розкажи про себе",
+   "language": "усе з юніта",
+   "situation": "перша розмова з сусідом"
+  },
+  "cs-a0-u03-l01": {
+   "unit": "cs-a0-u03",
+   "level": "A0",
+   "title": "Числа 0-10",
+   "language": "nula až deset",
+   "situation": "номер квартири"
+  },
+  "cs-a0-u03-l02": {
+   "unit": "cs-a0-u03",
+   "level": "A0",
+   "title": "Числа 11-100",
+   "language": "jedenáct, dvacet, sto",
+   "situation": "назвати вік"
+  },
+  "cs-a0-u03-l03": {
+   "unit": "cs-a0-u03",
+   "level": "A0",
+   "title": "Скільки це коштує?",
+   "language": "Kolik to stojí?, koruna, koruny, korun",
+   "situation": "запитати ціну"
+  },
+  "cs-a0-u03-l04": {
+   "unit": "cs-a0-u03",
+   "level": "A0",
+   "title": "Карткою чи готівкою?",
+   "language": "kartou, hotově, účtenka, taška",
+   "situation": "розрахуватися на касі"
+  },
+  "cs-a0-u03-l05": {
+   "unit": "cs-a0-u03",
+   "level": "A0",
+   "title": "Номер телефону",
+   "language": "číslo, zavolejte mi",
+   "situation": "продиктувати номер"
+  },
+  "cs-a0-u03-l06": {
+   "unit": "cs-a0-u03",
+   "level": "A0",
+   "title": "Котра година?",
+   "language": "Kolik je hodin?, v osm",
+   "situation": "домовитися про час"
+  },
+  "cs-a0-u03-l07": {
+   "unit": "cs-a0-u03",
+   "level": "A0",
+   "title": "Дні тижня",
+   "language": "v pondělí, dneska, zítra",
+   "situation": "зрозуміти години роботи"
+  },
+  "cs-a0-u03-l08": {
+   "unit": "cs-a0-u03",
+   "level": "A0",
+   "title": "Місяці й дата",
+   "language": "první ledna; datum narození",
+   "situation": "заповнити дату"
+  },
+  "cs-a0-u03-l09": {
+   "unit": "cs-a0-u03",
+   "level": "A0",
+   "title": "Де туалет?",
+   "language": "Kde je...?, tady, tam, vlevo, vpravo",
+   "situation": "запитати дорогу"
+  },
+  "cs-a0-u03-l10": {
+   "unit": "cs-a0-u03",
+   "level": "A0",
+   "title": "Повторення: купую і питаю",
+   "language": "усе з юніта",
+   "situation": "самостійно сходити до магазину"
+  },
+  "cs-a1-u01-l01": {
+   "unit": "cs-a1-u01",
+   "level": "A1",
+   "title": "Ten, ta, to: рід іменників",
+   "language": "ten, ta, to",
+   "situation": "показати річ"
+  },
+  "cs-a1-u01-l02": {
+   "unit": "cs-a1-u01",
+   "level": "A1",
+   "title": "Мій, твоя, наше",
+   "language": "můj, moje, náš, váš",
+   "situation": "чиї це речі"
+  },
+  "cs-a1-u01-l03": {
+   "unit": "cs-a1-u01",
+   "level": "A1",
+   "title": "Який він? Прикметники",
+   "language": "dobrý, dobrá, dobré; nový, starý",
+   "situation": "описати квартиру"
+  },
+  "cs-a1-u01-l04": {
+   "unit": "cs-a1-u01",
+   "level": "A1",
+   "title": "Mám nového kolegu",
+   "language": "знахідний чоловічого роду живих",
+   "situation": "розповісти, кого знаєш"
+  },
+  "cs-a1-u01-l05": {
+   "unit": "cs-a1-u01",
+   "level": "A1",
+   "title": "Mám kávu: знахідний жіночого роду",
+   "language": "káva → kávu, práce → práci",
+   "situation": "замовити й купити"
+  },
+  "cs-a1-u01-l06": {
+   "unit": "cs-a1-u01",
+   "level": "A1",
+   "title": "Кілька людей і речей",
+   "language": "rohlíky, knihy",
+   "situation": "список покупок"
+  },
+  "cs-a1-u01-l07": {
+   "unit": "cs-a1-u01",
+   "level": "A1",
+   "title": "Як виглядає людина",
+   "language": "vysoký, má dlouhé vlasy",
+   "situation": "описати, кого шукаєш"
+  },
+  "cs-a1-u01-l08": {
+   "unit": "cs-a1-u01",
+   "level": "A1",
+   "title": "Характер",
+   "language": "hodný, líný, spolehlivý",
+   "situation": "розповісти про колегу"
+  },
+  "cs-a1-u01-l09": {
+   "unit": "cs-a1-u01",
+   "level": "A1",
+   "title": "Хто це? Що це?",
+   "language": "kdo, co, čí, jaký",
+   "situation": "розпитати про нове місце"
+  },
+  "cs-a1-u01-l10": {
+   "unit": "cs-a1-u01",
+   "level": "A1",
+   "title": "Повторення: люди навколо",
+   "language": "усе з юніта",
+   "situation": "представити свою команду"
+  },
+  "cs-a1-u02-l01": {
+   "unit": "cs-a1-u02",
+   "level": "A1",
+   "title": "Dělám, děláš: дієслова на -at",
+   "language": "dělat, čekat, znát",
+   "situation": "розповісти, що робиш"
+  },
+  "cs-a1-u02-l02": {
+   "unit": "cs-a1-u02",
+   "level": "A1",
+   "title": "Mluvím, prosím: дієслова на -it",
+   "language": "mluvit, bydlet, vidět",
+   "situation": "говорити про звички"
+  },
+  "cs-a1-u02-l03": {
+   "unit": "cs-a1-u02",
+   "level": "A1",
+   "title": "Pracuju, potřebuju: дієслова на -ovat",
+   "language": "pracovat, potřebovat, kupovat",
+   "situation": "сказати, що потрібно"
+  },
+  "cs-a1-u02-l04": {
+   "unit": "cs-a1-u02",
+   "level": "A1",
+   "title": "Можу, мушу, хочу",
+   "language": "můžu, musím, chci",
+   "situation": "попросити про зміну графіка"
+  },
+  "cs-a1-u02-l05": {
+   "unit": "cs-a1-u02",
+   "level": "A1",
+   "title": "Вставати, вмиватися: se і si",
+   "language": "vstávám, dívám se, dám si",
+   "situation": "ранковий розклад"
+  },
+  "cs-a1-u02-l06": {
+   "unit": "cs-a1-u02",
+   "level": "A1",
+   "title": "Друге місце для se",
+   "language": "Jmenuju se / Já se jmenuju; порядок слів",
+   "situation": "говорити природно"
+  },
+  "cs-a1-u02-l07": {
+   "unit": "cs-a1-u02",
+   "level": "A1",
+   "title": "Як часто?",
+   "language": "vždycky, často, někdy, nikdy ne-",
+   "situation": "розповісти про звички"
+  },
+  "cs-a1-u02-l08": {
+   "unit": "cs-a1-u02",
+   "level": "A1",
+   "title": "Подвійне заперечення",
+   "language": "Nikdy nic nevím, nikdo tu není",
+   "situation": "сказати «ніхто нічого»"
+  },
+  "cs-a1-u02-l09": {
+   "unit": "cs-a1-u02",
+   "level": "A1",
+   "title": "Вільний час",
+   "language": "rád, ráda, baví mě",
+   "situation": "знайти спільне з колегою"
+  },
+  "cs-a1-u02-l10": {
+   "unit": "cs-a1-u02",
+   "level": "A1",
+   "title": "Повторення: звичайний день",
+   "language": "усе з юніта",
+   "situation": "розклад на тиждень"
+  },
+  "cs-a1-u03-l01": {
+   "unit": "cs-a1-u03",
+   "level": "A1",
+   "title": "У супермаркеті",
+   "language": "kde najdu...?, regál, sleva",
+   "situation": "знайти товар"
+  },
+  "cs-a1-u03-l02": {
+   "unit": "cs-a1-u03",
+   "level": "A1",
+   "title": "Скільки вам?",
+   "language": "kilo, půl kila, deset deka",
+   "situation": "купити шинку на вагу"
+  },
+  "cs-a1-u03-l03": {
+   "unit": "cs-a1-u03",
+   "level": "A1",
+   "title": "Без чого і для кого",
+   "language": "bez cukru, pro dceru; родовий",
+   "situation": "замовити без цибулі"
+  },
+  "cs-a1-u03-l04": {
+   "unit": "cs-a1-u03",
+   "level": "A1",
+   "title": "У кав’ярні",
+   "language": "dám si, ještě něco, s sebou",
+   "situation": "замовити з собою"
+  },
+  "cs-a1-u03-l05": {
+   "unit": "cs-a1-u03",
+   "level": "A1",
+   "title": "У ресторані",
+   "language": "polévka, hlavní jídlo, denní menu",
+   "situation": "обрати обід"
+  },
+  "cs-a1-u03-l06": {
+   "unit": "cs-a1-u03",
+   "level": "A1",
+   "title": "Рахунок, будь ласка",
+   "language": "zaplatím, dohromady, zvlášť",
+   "situation": "розрахуватися з друзями"
+  },
+  "cs-a1-u03-l07": {
+   "unit": "cs-a1-u03",
+   "level": "A1",
+   "title": "Мені смакує",
+   "language": "chutná mi, nechutná, líbí se mi",
+   "situation": "сказати про смак"
+  },
+  "cs-a1-u03-l08": {
+   "unit": "cs-a1-u03",
+   "level": "A1",
+   "title": "Одяг і розмір",
+   "language": "vyzkoušet, velikost, kabinka",
+   "situation": "приміряти куртку"
+  },
+  "cs-a1-u03-l09": {
+   "unit": "cs-a1-u03",
+   "level": "A1",
+   "title": "Повернути товар",
+   "language": "vrátit, reklamace, účtenka",
+   "situation": "повернути взуття"
+  },
+  "cs-a1-u03-l10": {
+   "unit": "cs-a1-u03",
+   "level": "A1",
+   "title": "Повторення: вечеря для гостей",
+   "language": "усе з юніта",
+   "situation": "закупи й приготування"
+  },
+  "cs-a1-u04-l01": {
+   "unit": "cs-a1-u04",
+   "level": "A1",
+   "title": "Jít чи jet?",
+   "language": "jdu pěšky, jedu autobusem",
+   "situation": "сказати, як дістаєшся"
+  },
+  "cs-a1-u04-l02": {
+   "unit": "cs-a1-u04",
+   "level": "A1",
+   "title": "Куди: do, na, k",
+   "language": "do práce, na poštu, k lékaři",
+   "situation": "пояснити, куди йдеш"
+  },
+  "cs-a1-u04-l03": {
+   "unit": "cs-a1-u04",
+   "level": "A1",
+   "title": "Де: v, na, u",
+   "language": "v práci, na poště, u lékaře",
+   "situation": "пояснити, де ти"
+  },
+  "cs-a1-u04-l04": {
+   "unit": "cs-a1-u04",
+   "level": "A1",
+   "title": "Квиток і пересадка",
+   "language": "jízdenka, přestoupit, zastávka",
+   "situation": "доїхати на другий кінець міста"
+  },
+  "cs-a1-u04-l05": {
+   "unit": "cs-a1-u04",
+   "level": "A1",
+   "title": "Оголошення на вокзалі",
+   "language": "nástupiště, zpoždění, odjezd",
+   "situation": "не пропустити поїзд"
+  },
+  "cs-a1-u04-l06": {
+   "unit": "cs-a1-u04",
+   "level": "A1",
+   "title": "Як пройти?",
+   "language": "rovně, doleva, za rohem",
+   "situation": "пояснити дорогу"
+  },
+  "cs-a1-u04-l07": {
+   "unit": "cs-a1-u04",
+   "level": "A1",
+   "title": "Чим: орудний відмінок",
+   "language": "vlakem, tramvají, s kamarádem",
+   "situation": "розповісти про поїздку"
+  },
+  "cs-a1-u04-l08": {
+   "unit": "cs-a1-u04",
+   "level": "A1",
+   "title": "Контроль квитків",
+   "language": "průkaz, pokuta, platná jízdenka",
+   "situation": "розмова з контролером"
+  },
+  "cs-a1-u04-l09": {
+   "unit": "cs-a1-u04",
+   "level": "A1",
+   "title": "Пошта й посилки",
+   "language": "balík, doporučený dopis, vyzvednout",
+   "situation": "забрати посилку"
+  },
+  "cs-a1-u04-l10": {
+   "unit": "cs-a1-u04",
+   "level": "A1",
+   "title": "Повторення: дорога на співбесіду",
+   "language": "усе з юніта",
+   "situation": "дістатися вчасно"
+  },
+  "cs-a1-u05-l01": {
+   "unit": "cs-a1-u05",
+   "level": "A1",
+   "title": "Кімнати й меблі",
+   "language": "kuchyň, ložnice, postel",
+   "situation": "описати квартиру"
+  },
+  "cs-a1-u05-l02": {
+   "unit": "cs-a1-u05",
+   "level": "A1",
+   "title": "Де що стоїть",
+   "language": "na stole, pod oknem, vedle",
+   "situation": "пояснити, де шукати"
+  },
+  "cs-a1-u05-l03": {
+   "unit": "cs-a1-u05",
+   "level": "A1",
+   "title": "Оголошення про оренду",
+   "language": "2+kk, nájem, kauce, poplatky",
+   "situation": "зрозуміти оголошення"
+  },
+  "cs-a1-u05-l04": {
+   "unit": "cs-a1-u05",
+   "level": "A1",
+   "title": "Дзвінок власнику",
+   "language": "Je byt ještě volný?",
+   "situation": "домовитися про перегляд"
+  },
+  "cs-a1-u05-l05": {
+   "unit": "cs-a1-u05",
+   "level": "A1",
+   "title": "На перегляді",
+   "language": "Můžu mít psa?, trvalý pobyt",
+   "situation": "поставити важливі питання"
+  },
+  "cs-a1-u05-l06": {
+   "unit": "cs-a1-u05",
+   "level": "A1",
+   "title": "Щось зламалося",
+   "language": "nefunguje, teče voda, opravit",
+   "situation": "викликати майстра"
+  },
+  "cs-a1-u05-l07": {
+   "unit": "cs-a1-u05",
+   "level": "A1",
+   "title": "Сусіди й будинок",
+   "language": "domovní řád, noční klid, odpad",
+   "situation": "жити без конфліктів"
+  },
+  "cs-a1-u05-l08": {
+   "unit": "cs-a1-u05",
+   "level": "A1",
+   "title": "Сортуємо сміття",
+   "language": "plast, papír, sklo, bio",
+   "situation": "викинути правильно"
+  },
+  "cs-a1-u05-l09": {
+   "unit": "cs-a1-u05",
+   "level": "A1",
+   "title": "Договір оренди: головні слова",
+   "language": "nájemní smlouva, výpověď, podpis",
+   "situation": "знайти головне в договорі"
+  },
+  "cs-a1-u05-l10": {
+   "unit": "cs-a1-u05",
+   "level": "A1",
+   "title": "Повторення: переїзд",
+   "language": "усе з юніта",
+   "situation": "знайти й заселитися"
+  },
+  "cs-a1-u06-l01": {
+   "unit": "cs-a1-u06",
+   "level": "A1",
+   "title": "Що ти робив учора?",
+   "language": "dělal jsem, byla jsem",
+   "situation": "розповісти про вчора"
+  },
+  "cs-a1-u06-l02": {
+   "unit": "cs-a1-u06",
+   "level": "A1",
+   "title": "Я був, ти була, ми були",
+   "language": "jsem, jsi, jsme, jste у минулому; він без je",
+   "situation": "розпитати про вихідні"
+  },
+  "cs-a1-u06-l03": {
+   "unit": "cs-a1-u06",
+   "level": "A1",
+   "title": "Минулий час із se",
+   "language": "díval jsem se, umyl se",
+   "situation": "розповісти про ранок"
+  },
+  "cs-a1-u06-l04": {
+   "unit": "cs-a1-u06",
+   "level": "A1",
+   "title": "Я не прийшов: заперечення в минулому",
+   "language": "nebyl jsem, neviděl",
+   "situation": "пояснити відсутність"
+  },
+  "cs-a1-u06-l05": {
+   "unit": "cs-a1-u06",
+   "level": "A1",
+   "title": "Що болить?",
+   "language": "bolí mě hlava, v krku",
+   "situation": "сказати лікарю"
+  },
+  "cs-a1-u06-l06": {
+   "unit": "cs-a1-u06",
+   "level": "A1",
+   "title": "Запис до лікаря",
+   "language": "objednat se, ordinace, pojišťovna",
+   "situation": "записатися телефоном"
+  },
+  "cs-a1-u06-l07": {
+   "unit": "cs-a1-u06",
+   "level": "A1",
+   "title": "В аптеці",
+   "language": "recept, prášky, třikrát denně",
+   "situation": "зрозуміти, як приймати"
+  },
+  "cs-a1-u06-l08": {
+   "unit": "cs-a1-u06",
+   "level": "A1",
+   "title": "Екстрений виклик",
+   "language": "112, 155, Potřebuju pomoc",
+   "situation": "викликати швидку"
+  },
+  "cs-a1-u06-l09": {
+   "unit": "cs-a1-u06",
+   "level": "A1",
+   "title": "Я захворів: робота",
+   "language": "neschopenka, zavolat šéfovi",
+   "situation": "попередити начальника"
+  },
+  "cs-a1-u06-l10": {
+   "unit": "cs-a1-u06",
+   "level": "A1",
+   "title": "Повторення: хвороба й одужання",
+   "language": "усе з юніта",
+   "situation": "від дзвінка до аптеки"
+  },
+  "cs-a2-u01-l01": {
+   "unit": "cs-a2-u01",
+   "level": "A2",
+   "title": "Майбутнє: budu dělat",
+   "language": "budu, budeš + інфінітив",
+   "situation": "плани на тиждень"
+  },
+  "cs-a2-u01-l02": {
+   "unit": "cs-a2-u01",
+   "level": "A2",
+   "title": "Доконані й недоконані",
+   "language": "psát i napsat, udělám",
+   "situation": "пообіцяти результат"
+  },
+  "cs-a2-u01-l03": {
+   "unit": "cs-a2-u01",
+   "level": "A2",
+   "title": "Вакансія: читаємо між рядків",
+   "language": "úvazek, směny, nástup ihned",
+   "situation": "обрати вакансію"
+  },
+  "cs-a2-u01-l04": {
+   "unit": "cs-a2-u01",
+   "level": "A2",
+   "title": "Життєпис",
+   "language": "vzdělání, praxe, řidičský průkaz",
+   "situation": "скласти коротке CV"
+  },
+  "cs-a2-u01-l05": {
+   "unit": "cs-a2-u01",
+   "level": "A2",
+   "title": "Лист роботодавцю",
+   "language": "Dobrý den, reaguji na...; formální pozdrav",
+   "situation": "відповісти на вакансію"
+  },
+  "cs-a2-u01-l06": {
+   "unit": "cs-a2-u01",
+   "level": "A2",
+   "title": "Співбесіда",
+   "language": "Jaké máte zkušenosti?",
+   "situation": "відповісти на 5 питань"
+  },
+  "cs-a2-u01-l07": {
+   "unit": "cs-a2-u01",
+   "level": "A2",
+   "title": "Договір: DPP, DPČ, HPP",
+   "language": "smlouva, zkušební doba, výpověď",
+   "situation": "зрозуміти умови"
+  },
+  "cs-a2-u01-l08": {
+   "unit": "cs-a2-u01",
+   "level": "A2",
+   "title": "Зарплата й виплатна картка",
+   "language": "hrubá, čistá mzda, srážky",
+   "situation": "перевірити виплату"
+  },
+  "cs-a2-u01-l09": {
+   "unit": "cs-a2-u01",
+   "level": "A2",
+   "title": "Зміни, перерви, відпустка",
+   "language": "dovolená, přesčas, vyměnit směnu",
+   "situation": "помінятися зміною"
+  },
+  "cs-a2-u01-l10": {
+   "unit": "cs-a2-u01",
+   "level": "A2",
+   "title": "Повторення: перший місяць на роботі",
+   "language": "усе з юніта",
+   "situation": "від вакансії до зарплати"
+  },
+  "cs-a2-u02-l01": {
+   "unit": "cs-a2-u02",
+   "level": "A2",
+   "title": "Талон і віконце",
+   "language": "vzít si lístek, přepážka, na řadě",
+   "situation": "дочекатися черги"
+  },
+  "cs-a2-u02-l02": {
+   "unit": "cs-a2-u02",
+   "level": "A2",
+   "title": "Формуляр без помилок",
+   "language": "rodné číslo, státní příslušnost, podpis",
+   "situation": "заповнити анкету"
+  },
+  "cs-a2-u02-l03": {
+   "unit": "cs-a2-u02",
+   "level": "A2",
+   "title": "Прошу вас: умовний спосіб",
+   "language": "chtěl bych, mohla byste",
+   "situation": "ввічливо попросити"
+  },
+  "cs-a2-u02-l04": {
+   "unit": "cs-a2-u02",
+   "level": "A2",
+   "title": "Чого не вистачає",
+   "language": "chybí, doložit, potvrzení, kopie",
+   "situation": "донести документи"
+  },
+  "cs-a2-u02-l05": {
+   "unit": "cs-a2-u02",
+   "level": "A2",
+   "title": "Дати й строки",
+   "language": "do 15 dnů, platnost, prodloužit",
+   "situation": "не пропустити термін"
+  },
+  "cs-a2-u02-l06": {
+   "unit": "cs-a2-u02",
+   "level": "A2",
+   "title": "Лист з установи",
+   "language": "vyzvednout, dostavit se, lhůta",
+   "situation": "зрозуміти, чого хочуть"
+  },
+  "cs-a2-u02-l07": {
+   "unit": "cs-a2-u02",
+   "level": "A2",
+   "title": "Банк і рахунок",
+   "language": "účet, převod, trvalý příkaz",
+   "situation": "відкрити рахунок"
+  },
+  "cs-a2-u02-l08": {
+   "unit": "cs-a2-u02",
+   "level": "A2",
+   "title": "Страхування",
+   "language": "zdravotní pojišťovna, přihlásit se",
+   "situation": "зареєструватися"
+  },
+  "cs-a2-u02-l09": {
+   "unit": "cs-a2-u02",
+   "level": "A2",
+   "title": "Причина й тема: kvůli, díky, o",
+   "language": "kvůli, díky, o, po",
+   "situation": "пояснити причину"
+  },
+  "cs-a2-u02-l10": {
+   "unit": "cs-a2-u02",
+   "level": "A2",
+   "title": "Повторення: день в установі",
+   "language": "усе з юніта",
+   "situation": "пройти шлях із документами"
+  },
+  "cs-a2-u03-l01": {
+   "unit": "cs-a2-u03",
+   "level": "A2",
+   "title": "Садочок і школа",
+   "language": "zápis, třída, školka",
+   "situation": "записати дитину"
+  },
+  "cs-a2-u03-l02": {
+   "unit": "cs-a2-u03",
+   "level": "A2",
+   "title": "Повідомлення від учительки",
+   "language": "omluvenka, třídní schůzky",
+   "situation": "відповісти школі"
+  },
+  "cs-a2-u03-l03": {
+   "unit": "cs-a2-u03",
+   "level": "A2",
+   "title": "Дитина хвора",
+   "language": "má horečku, zůstane doma",
+   "situation": "написати поважну причину"
+  },
+  "cs-a2-u03-l04": {
+   "unit": "cs-a2-u03",
+   "level": "A2",
+   "title": "Який, що: сполучник který",
+   "language": "který, která, které",
+   "situation": "уточнити, про кого мова"
+  },
+  "cs-a2-u03-l05": {
+   "unit": "cs-a2-u03",
+   "level": "A2",
+   "title": "Тому що, коли, якщо",
+   "language": "protože, když, jestli, až",
+   "situation": "пояснити рішення"
+  },
+  "cs-a2-u03-l06": {
+   "unit": "cs-a2-u03",
+   "level": "A2",
+   "title": "Порівняння",
+   "language": "lepší, levnější, nejblíž",
+   "situation": "обрати кращий варіант"
+  },
+  "cs-a2-u03-l07": {
+   "unit": "cs-a2-u03",
+   "level": "A2",
+   "title": "Перукар, майстер, сервіс",
+   "language": "objednat se, kdy to bude hotové",
+   "situation": "домовитися про послугу"
+  },
+  "cs-a2-u03-l08": {
+   "unit": "cs-a2-u03",
+   "level": "A2",
+   "title": "Телефон та інтернет",
+   "language": "tarif, smlouva, vypovědět",
+   "situation": "змінити тариф"
+  },
+  "cs-a2-u03-l09": {
+   "unit": "cs-a2-u03",
+   "level": "A2",
+   "title": "Поломка й гарантія",
+   "language": "záruka, reklamovat, vyměnit",
+   "situation": "подати рекламацію"
+  },
+  "cs-a2-u03-l10": {
+   "unit": "cs-a2-u03",
+   "level": "A2",
+   "title": "Повторення: насичений тиждень",
+   "language": "усе з юніта",
+   "situation": "школа, майстер, покупки"
+  },
+  "cs-a2-u04-l01": {
+   "unit": "cs-a2-u04",
+   "level": "A2",
+   "title": "Родовий: з, до, від, без",
+   "language": "z, do, od, bez, vedle",
+   "situation": "розповісти маршрут"
+  },
+  "cs-a2-u04-l02": {
+   "unit": "cs-a2-u04",
+   "level": "A2",
+   "title": "Давальний: кому й до кого",
+   "language": "mi, ti, mu, jí; k, proti",
+   "situation": "зробити подарунок"
+  },
+  "cs-a2-u04-l03": {
+   "unit": "cs-a2-u04",
+   "level": "A2",
+   "title": "Знахідний: кого бачу",
+   "language": "mě, tě, ho, ji; na, pro, za",
+   "situation": "попросити передати"
+  },
+  "cs-a2-u04-l04": {
+   "unit": "cs-a2-u04",
+   "level": "A2",
+   "title": "Місцевий: про що й де",
+   "language": "o, na, v, po",
+   "situation": "розповісти про фільм"
+  },
+  "cs-a2-u04-l05": {
+   "unit": "cs-a2-u04",
+   "level": "A2",
+   "title": "Орудний: з ким і чим",
+   "language": "s, před, nad, za",
+   "situation": "описати фото"
+  },
+  "cs-a2-u04-l06": {
+   "unit": "cs-a2-u04",
+   "level": "A2",
+   "title": "Множина: люди й речі",
+   "language": "dva muži, pět mužů",
+   "situation": "порахувати правильно"
+  },
+  "cs-a2-u04-l07": {
+   "unit": "cs-a2-u04",
+   "level": "A2",
+   "title": "Після pět: родовий множини",
+   "language": "pět korun, hodně lidí",
+   "situation": "назвати кількість"
+  },
+  "cs-a2-u04-l08": {
+   "unit": "cs-a2-u04",
+   "level": "A2",
+   "title": "Займенники в реченні",
+   "language": "Dám ti to, порядок mi, ti, ho",
+   "situation": "говорити коротко"
+  },
+  "cs-a2-u04-l09": {
+   "unit": "cs-a2-u04",
+   "level": "A2",
+   "title": "Прикметники у відмінках",
+   "language": "v novém bytě, s dobrým kamarádem",
+   "situation": "описати докладно"
+  },
+  "cs-a2-u04-l10": {
+   "unit": "cs-a2-u04",
+   "level": "A2",
+   "title": "Повторення: усі відмінки в одній історії",
+   "language": "усе з юніта",
+   "situation": "прочитати історію"
+  },
+  "cs-a2-u05-l01": {
+   "unit": "cs-a2-u05",
+   "level": "A2",
+   "title": "Запрошення й відмова",
+   "language": "Nechceš jít...?, bohužel nemůžu",
+   "situation": "ввічливо відмовити"
+  },
+  "cs-a2-u05-l02": {
+   "unit": "cs-a2-u05",
+   "level": "A2",
+   "title": "Свята в Чехії",
+   "language": "Vánoce, Velikonoce, svátek, k narozeninám",
+   "situation": "привітати колегу"
+  },
+  "cs-a2-u05-l03": {
+   "unit": "cs-a2-u05",
+   "level": "A2",
+   "title": "Погода й плани",
+   "language": "bude pršet, kdyby",
+   "situation": "змінити плани"
+  },
+  "cs-a2-u05-l04": {
+   "unit": "cs-a2-u05",
+   "level": "A2",
+   "title": "Поради: měl bys",
+   "language": "měl bys, zkus",
+   "situation": "порадити другові"
+  },
+  "cs-a2-u05-l05": {
+   "unit": "cs-a2-u05",
+   "level": "A2",
+   "title": "Вибачитися й пояснити",
+   "language": "omlouvám se, že jdu pozdě",
+   "situation": "запізнитися ввічливо"
+  },
+  "cs-a2-u05-l06": {
+   "unit": "cs-a2-u05",
+   "level": "A2",
+   "title": "Скарга без сварки",
+   "language": "vadí mi, že; mohl byste",
+   "situation": "поговорити із сусідом"
+  },
+  "cs-a2-u05-l07": {
+   "unit": "cs-a2-u05",
+   "level": "A2",
+   "title": "Розповісти історію",
+   "language": "nejdřív, potom, nakonec",
+   "situation": "розповісти про пригоду"
+  },
+  "cs-a2-u05-l08": {
+   "unit": "cs-a2-u05",
+   "level": "A2",
+   "title": "Думка: погоджуюся чи ні",
+   "language": "myslím, že; souhlasím",
+   "situation": "обговорити план"
+  },
+  "cs-a2-u05-l09": {
+   "unit": "cs-a2-u05",
+   "level": "A2",
+   "title": "Хибні друзі перекладача",
+   "language": "úžasný, pozor, chytrý, vůně, rodina",
+   "situation": "не сказати зайвого"
+  },
+  "cs-a2-u05-l10": {
+   "unit": "cs-a2-u05",
+   "level": "A2",
+   "title": "Повторення: вечір із чехами",
+   "language": "усе з юніта",
+   "situation": "підтримати розмову"
+  },
+  "cs-a2-u06-l01": {
+   "unit": "cs-a2-u06",
+   "level": "A2",
+   "title": "Короткі оголошення",
+   "language": "зіставлення потреби й оголошення",
+   "situation": "знайти потрібне"
+  },
+  "cs-a2-u06-l02": {
+   "unit": "cs-a2-u06",
+   "level": "A2",
+   "title": "Лист від знайомого",
+   "language": "головна думка й деталі",
+   "situation": "зрозуміти запрошення"
+  },
+  "cs-a2-u06-l03": {
+   "unit": "cs-a2-u06",
+   "level": "A2",
+   "title": "Правила й заборони",
+   "language": "zákaz, povinnost, je nutné",
+   "situation": "зрозуміти правила"
+  },
+  "cs-a2-u06-l04": {
+   "unit": "cs-a2-u06",
+   "level": "A2",
+   "title": "Таблиці, розклади, прайси",
+   "language": "пошук інформації",
+   "situation": "швидко знайти дані"
+  },
+  "cs-a2-u06-l05": {
+   "unit": "cs-a2-u06",
+   "level": "A2",
+   "title": "Довгий текст: де відповідь",
+   "language": "синоніми в питанні",
+   "situation": "не потрапити в пастку"
+  },
+  "cs-a2-u06-l06": {
+   "unit": "cs-a2-u06",
+   "level": "A2",
+   "title": "Пишемо повідомлення",
+   "language": "привітання, причина, прохання, підпис",
+   "situation": "відповісти на e-mail"
+  },
+  "cs-a2-u06-l07": {
+   "unit": "cs-a2-u06",
+   "level": "A2",
+   "title": "Пишемо про себе",
+   "language": "rodina, práce, volný čas",
+   "situation": "розповісти про себе письмово"
+  },
+  "cs-a2-u06-l08": {
+   "unit": "cs-a2-u06",
+   "level": "A2",
+   "title": "Замовлення й скарга письмово",
+   "language": "objednávám, reklamuji",
+   "situation": "написати до магазину"
+  },
+  "cs-a2-u06-l09": {
+   "unit": "cs-a2-u06",
+   "level": "A2",
+   "title": "Типові помилки українців",
+   "language": "bez й без, tvrdé y, číslovky, délky",
+   "situation": "перевірити свій текст"
+  },
+  "cs-a2-u06-l10": {
+   "unit": "cs-a2-u06",
+   "level": "A2",
+   "title": "Повторення: пробне читання й письмо",
+   "language": "усе з юніта",
+   "situation": "пройти тренувальний набір"
+  },
+  "cs-b1-u01-l01": {
+   "unit": "cs-b1-u01",
+   "level": "B1",
+   "title": "Розмовна чеська: dobrej den",
+   "language": "-ej, vokno, von",
+   "situation": "зрозуміти колег"
+  },
+  "cs-b1-u01-l02": {
+   "unit": "cs-b1-u01",
+   "level": "B1",
+   "title": "Чому кажуть seš і jseš",
+   "language": "seš, sem, bysme",
+   "situation": "розрізняти усне й письмове"
+  },
+  "cs-b1-u01-l03": {
+   "unit": "cs-b1-u01",
+   "level": "B1",
+   "title": "Слова-паразити",
+   "language": "prostě, jako, vlastně, hele",
+   "situation": "звучати природно"
+  },
+  "cs-b1-u01-l04": {
+   "unit": "cs-b1-u01",
+   "level": "B1",
+   "title": "Коротко в чаті",
+   "language": "jj, nn, čs, měj se",
+   "situation": "переписка з друзями"
+  },
+  "cs-b1-u01-l05": {
+   "unit": "cs-b1-u01",
+   "level": "B1",
+   "title": "Ввічливо й твердо",
+   "language": "obávám se, že; trvám na tom",
+   "situation": "відстояти своє"
+  },
+  "cs-b1-u01-l06": {
+   "unit": "cs-b1-u01",
+   "level": "B1",
+   "title": "Фрази з головою, рукою, ногою",
+   "language": "mít hlavu v oblacích, z první ruky",
+   "situation": "зрозуміти образний вислів"
+  },
+  "cs-b1-u01-l07": {
+   "unit": "cs-b1-u01",
+   "level": "B1",
+   "title": "Прислів’я, які справді чути",
+   "language": "bez práce nejsou koláče",
+   "situation": "вставити доречно"
+  },
+  "cs-b1-u01-l08": {
+   "unit": "cs-b1-u01",
+   "level": "B1",
+   "title": "Гумор та іронія",
+   "language": "to se ti povedlo, no výborně",
+   "situation": "помітити іронію"
+  },
+  "cs-b1-u01-l09": {
+   "unit": "cs-b1-u01",
+   "level": "B1",
+   "title": "Регіони: Прага й Брно",
+   "language": "šalina, hranolky, tramvaj",
+   "situation": "не розгубитися в Брно"
+  },
+  "cs-b1-u01-l10": {
+   "unit": "cs-b1-u01",
+   "level": "B1",
+   "title": "Повторення: перерва на каву",
+   "language": "усе з юніта",
+   "situation": "розмова з колегами на перерві"
+  },
+  "cs-b1-u02-l01": {
+   "unit": "cs-b1-u02",
+   "level": "B1",
+   "title": "Умовний спосіб: kdybych měl",
+   "language": "kdyby, bych",
+   "situation": "помріяти й домовитися"
+  },
+  "cs-b1-u02-l02": {
+   "unit": "cs-b1-u02",
+   "level": "B1",
+   "title": "Щоб: aby",
+   "language": "chci, abys; aby",
+   "situation": "передати прохання"
+  },
+  "cs-b1-u02-l03": {
+   "unit": "cs-b1-u02",
+   "level": "B1",
+   "title": "Вид дієслова в минулому",
+   "language": "dělal jsem / udělal jsem",
+   "situation": "розповісти точно"
+  },
+  "cs-b1-u02-l04": {
+   "unit": "cs-b1-u02",
+   "level": "B1",
+   "title": "Дієслова руху з префіксами",
+   "language": "přijít, odejít, vyjít, zajít",
+   "situation": "пояснити шлях"
+  },
+  "cs-b1-u02-l05": {
+   "unit": "cs-b1-u02",
+   "level": "B1",
+   "title": "Пасив і безособові речення",
+   "language": "dveře se zavírají, je zakázáno",
+   "situation": "читати інструкції"
+  },
+  "cs-b1-u02-l06": {
+   "unit": "cs-b1-u02",
+   "level": "B1",
+   "title": "Непряма мова",
+   "language": "řekl, že; ptal se, jestli",
+   "situation": "переказати розмову"
+  },
+  "cs-b1-u02-l07": {
+   "unit": "cs-b1-u02",
+   "level": "B1",
+   "title": "Сполучники для складних речень",
+   "language": "přestože, zatímco, místo aby",
+   "situation": "зв’язати думки"
+  },
+  "cs-b1-u02-l08": {
+   "unit": "cs-b1-u02",
+   "level": "B1",
+   "title": "Числівники й дроби",
+   "language": "oba, půl druhého, dvakrát",
+   "situation": "говорити про цифри"
+  },
+  "cs-b1-u02-l09": {
+   "unit": "cs-b1-u02",
+   "level": "B1",
+   "title": "Віддієслівні іменники",
+   "language": "placení, čekání, bydlení",
+   "situation": "читати офіційні тексти"
+  },
+  "cs-b1-u02-l10": {
+   "unit": "cs-b1-u02",
+   "level": "B1",
+   "title": "Повторення: складна розмова",
+   "language": "усе з юніта",
+   "situation": "переконати співрозмовника"
+  },
+  "cs-b1-u03-l01": {
+   "unit": "cs-b1-u03",
+   "level": "B1",
+   "title": "Попросити про підвищення",
+   "language": "zvýšení platu, výsledky",
+   "situation": "підготувати розмову"
+  },
+  "cs-b1-u03-l02": {
+   "unit": "cs-b1-u03",
+   "level": "B1",
+   "title": "Конфлікт на роботі",
+   "language": "nedorozumění, řešit",
+   "situation": "розв’язати ситуацію"
+  },
+  "cs-b1-u03-l03": {
+   "unit": "cs-b1-u03",
+   "level": "B1",
+   "title": "Нарада",
+   "language": "navrhuji, bod programu, termín",
+   "situation": "висловити пропозицію"
+  },
+  "cs-b1-u03-l04": {
+   "unit": "cs-b1-u03",
+   "level": "B1",
+   "title": "Ділове листування",
+   "language": "v příloze, předem děkuji",
+   "situation": "відповісти клієнту"
+  },
+  "cs-b1-u03-l05": {
+   "unit": "cs-b1-u03",
+   "level": "B1",
+   "title": "Безпека праці",
+   "language": "ochranné pomůcky, úraz",
+   "situation": "зрозуміти інструктаж"
+  },
+  "cs-b1-u03-l06": {
+   "unit": "cs-b1-u03",
+   "level": "B1",
+   "title": "Звільнення",
+   "language": "výpověď dohodou, výpovědní doba",
+   "situation": "піти правильно"
+  },
+  "cs-b1-u03-l07": {
+   "unit": "cs-b1-u03",
+   "level": "B1",
+   "title": "Власна справа",
+   "language": "živnost, faktura, IČO",
+   "situation": "виставити рахунок"
+  },
+  "cs-b1-u03-l08": {
+   "unit": "cs-b1-u03",
+   "level": "B1",
+   "title": "Податки: базові слова",
+   "language": "daňové přiznání, sleva na dani",
+   "situation": "зрозуміти бухгалтера"
+  },
+  "cs-b1-u03-l09": {
+   "unit": "cs-b1-u03",
+   "level": "B1",
+   "title": "Навчання й перекваліфікація",
+   "language": "rekvalifikace, kurz, osvědčení",
+   "situation": "обрати курс"
+  },
+  "cs-b1-u03-l10": {
+   "unit": "cs-b1-u03",
+   "level": "B1",
+   "title": "Повторення: зміна роботи",
+   "language": "усе з юніта",
+   "situation": "від розмови до договору"
+  },
+  "cs-b1-u04-l01": {
+   "unit": "cs-b1-u04",
+   "level": "B1",
+   "title": "Як влаштована Чехія",
+   "language": "parlament, prezident, kraj, obec",
+   "situation": "читати новини"
+  },
+  "cs-b1-u04-l02": {
+   "unit": "cs-b1-u04",
+   "level": "B1",
+   "title": "Історія за 10 дат",
+   "language": "1918, 1968, 1989, 1993",
+   "situation": "зрозуміти свята"
+  },
+  "cs-b1-u04-l03": {
+   "unit": "cs-b1-u04",
+   "level": "B1",
+   "title": "Права й обов’язки",
+   "language": "právo na, povinnost",
+   "situation": "відстояти права"
+  },
+  "cs-b1-u04-l04": {
+   "unit": "cs-b1-u04",
+   "level": "B1",
+   "title": "Новини без словника",
+   "language": "podle, uvedl, zvýšit se",
+   "situation": "переказати новину"
+  },
+  "cs-b1-u04-l05": {
+   "unit": "cs-b1-u04",
+   "level": "B1",
+   "title": "Міграція: офіційні терміни",
+   "language": "pobyt, žádost, rozhodnutí",
+   "situation": "читати офіційний лист"
+  },
+  "cs-b1-u04-l06": {
+   "unit": "cs-b1-u04",
+   "level": "B1",
+   "title": "Поліція й протокол",
+   "language": "svědek, nahlásit, krádež",
+   "situation": "заявити про крадіжку"
+  },
+  "cs-b1-u04-l07": {
+   "unit": "cs-b1-u04",
+   "level": "B1",
+   "title": "Медицина: складні ситуації",
+   "language": "vyšetření, zákrok, souhlas",
+   "situation": "розмова в лікарні"
+  },
+  "cs-b1-u04-l08": {
+   "unit": "cs-b1-u04",
+   "level": "B1",
+   "title": "Екологія й міста",
+   "language": "znečištění, udržitelný",
+   "situation": "висловити думку"
+  },
+  "cs-b1-u04-l09": {
+   "unit": "cs-b1-u04",
+   "level": "B1",
+   "title": "Культура: книжки, кіно, музика",
+   "language": "děj, režisér, dojem",
+   "situation": "порадити фільм"
+  },
+  "cs-b1-u04-l10": {
+   "unit": "cs-b1-u04",
+   "level": "B1",
+   "title": "Повторення: громадянська розмова",
+   "language": "усе з юніта",
+   "situation": "обговорити новину"
+  },
+  "cs-b1-u05-l01": {
+   "unit": "cs-b1-u05",
+   "level": "B1",
+   "title": "Іпотека й кредит",
+   "language": "úvěr, úrok, splátka",
+   "situation": "порівняти умови"
+  },
+  "cs-b1-u05-l02": {
+   "unit": "cs-b1-u05",
+   "level": "B1",
+   "title": "Страховка й збитки",
+   "language": "pojistná událost, škoda",
+   "situation": "оформити випадок"
+  },
+  "cs-b1-u05-l03": {
+   "unit": "cs-b1-u05",
+   "level": "B1",
+   "title": "Договір: дрібний шрифт",
+   "language": "závazek, sankce, odstoupit",
+   "situation": "знайти ризики"
+  },
+  "cs-b1-u05-l04": {
+   "unit": "cs-b1-u05",
+   "level": "B1",
+   "title": "Рекламація письмово",
+   "language": "požaduji, na základě",
+   "situation": "написати претензію"
+  },
+  "cs-b1-u05-l05": {
+   "unit": "cs-b1-u05",
+   "level": "B1",
+   "title": "Комунальні й перерахунок",
+   "language": "vyúčtování, přeplatek, nedoplatek",
+   "situation": "перевірити рахунок"
+  },
+  "cs-b1-u05-l06": {
+   "unit": "cs-b1-u05",
+   "level": "B1",
+   "title": "Енергія й постачальник",
+   "language": "dodavatel, záloha",
+   "situation": "змінити постачальника"
+  },
+  "cs-b1-u05-l07": {
+   "unit": "cs-b1-u05",
+   "level": "B1",
+   "title": "Покупка авто",
+   "language": "technická, převod, nájezd",
+   "situation": "оглянути машину"
+  },
+  "cs-b1-u05-l08": {
+   "unit": "cs-b1-u05",
+   "level": "B1",
+   "title": "Онлайн-покупки й шахраї",
+   "language": "podvod, ověřit, odkaz",
+   "situation": "розпізнати шахрая"
+  },
+  "cs-b1-u05-l09": {
+   "unit": "cs-b1-u05",
+   "level": "B1",
+   "title": "Бюджет родини",
+   "language": "výdaje, ušetřit, odložit",
+   "situation": "обговорити витрати"
+  },
+  "cs-b1-u05-l10": {
+   "unit": "cs-b1-u05",
+   "level": "B1",
+   "title": "Повторення: велика покупка",
+   "language": "усе з юніта",
+   "situation": "від вибору до договору"
+  },
+  "cs-b1-u06-l01": {
+   "unit": "cs-b1-u06",
+   "level": "B1",
+   "title": "Структура розповіді",
+   "language": "na začátku, pak, díky tomu",
+   "situation": "розповісти свій шлях"
+  },
+  "cs-b1-u06-l02": {
+   "unit": "cs-b1-u06",
+   "level": "B1",
+   "title": "Описати проблему й рішення",
+   "language": "problém spočívá v, řešením je",
+   "situation": "пояснити ситуацію"
+  },
+  "cs-b1-u06-l03": {
+   "unit": "cs-b1-u06",
+   "level": "B1",
+   "title": "За і проти",
+   "language": "na jedné straně, na druhé straně",
+   "situation": "зважити рішення"
+  },
+  "cs-b1-u06-l04": {
+   "unit": "cs-b1-u06",
+   "level": "B1",
+   "title": "Графік і статистика",
+   "language": "vzrostl, klesl, tvoří",
+   "situation": "описати цифри"
+  },
+  "cs-b1-u06-l05": {
+   "unit": "cs-b1-u06",
+   "level": "B1",
+   "title": "Формальний лист",
+   "language": "Vážená paní, S pozdravem",
+   "situation": "звернутися до установи"
+  },
+  "cs-b1-u06-l06": {
+   "unit": "cs-b1-u06",
+   "level": "B1",
+   "title": "Есе-думка",
+   "language": "podle mého názoru, z toho plyne",
+   "situation": "аргументувати"
+  },
+  "cs-b1-u06-l07": {
+   "unit": "cs-b1-u06",
+   "level": "B1",
+   "title": "Уточнити й перепитати",
+   "language": "chcete tím říct, že",
+   "situation": "не втратити нитку"
+  },
+  "cs-b1-u06-l08": {
+   "unit": "cs-b1-u06",
+   "level": "B1",
+   "title": "Емоції точно",
+   "language": "naštvaný, zklamaný, dojatý",
+   "situation": "назвати почуття"
+  },
+  "cs-b1-u06-l09": {
+   "unit": "cs-b1-u06",
+   "level": "B1",
+   "title": "Синоніми замість повторів",
+   "language": "říct, tvrdit, zmínit",
+   "situation": "урізноманітнити мову"
+  },
+  "cs-b1-u06-l10": {
+   "unit": "cs-b1-u06",
+   "level": "B1",
+   "title": "Повторення: моя історія",
+   "language": "усе з юніта",
+   "situation": "розповісти за дві хвилини"
+  },
+  "cs-b2-u01-l01": {
+   "unit": "cs-b2-u01",
+   "level": "B2",
+   "title": "Префікси змінюють сенс",
+   "language": "dopsat, přepsat, podepsat, zapsat",
+   "situation": "обрати точне дієслово"
+  },
+  "cs-b2-u01-l02": {
+   "unit": "cs-b2-u01",
+   "level": "B2",
+   "title": "Сталі дієслівні сполуки",
+   "language": "vzít v úvahu, dát najevo",
+   "situation": "говорити як носій"
+  },
+  "cs-b2-u01-l03": {
+   "unit": "cs-b2-u01",
+   "level": "B2",
+   "title": "Дієслова з прийменниками",
+   "language": "záležet na, týkat se, spoléhat na",
+   "situation": "не помилятися з керуванням"
+  },
+  "cs-b2-u01-l04": {
+   "unit": "cs-b2-u01",
+   "level": "B2",
+   "title": "Майже синоніми",
+   "language": "dům, budova, barák",
+   "situation": "обрати доречне слово"
+  },
+  "cs-b2-u01-l05": {
+   "unit": "cs-b2-u01",
+   "level": "B2",
+   "title": "Книжна й розмовна мова",
+   "language": "jenž, neboť, bejt",
+   "situation": "впізнати стиль"
+  },
+  "cs-b2-u01-l06": {
+   "unit": "cs-b2-u01",
+   "level": "B2",
+   "title": "Порядок слів і наголос",
+   "language": "нова інформація в кінці",
+   "situation": "виділити головне"
+  },
+  "cs-b2-u01-l07": {
+   "unit": "cs-b2-u01",
+   "level": "B2",
+   "title": "Частки: přece, snad, prý",
+   "language": "přece, snad, prý, vždyť",
+   "situation": "зрозуміти підтекст"
+  },
+  "cs-b2-u01-l08": {
+   "unit": "cs-b2-u01",
+   "level": "B2",
+   "title": "Перехідні форми дієприкметників",
+   "language": "dělající, napsaný",
+   "situation": "читати складні тексти"
+  },
+  "cs-b2-u01-l09": {
+   "unit": "cs-b2-u01",
+   "level": "B2",
+   "title": "Метафори в медіа",
+   "language": "závod s časem, horká půda",
+   "situation": "зрозуміти заголовок"
+  },
+  "cs-b2-u01-l10": {
+   "unit": "cs-b2-u01",
+   "level": "B2",
+   "title": "Повторення: редагую текст",
+   "language": "усе з юніта",
+   "situation": "зробити текст точним"
+  },
+  "cs-b2-u02-l01": {
+   "unit": "cs-b2-u02",
+   "level": "B2",
+   "title": "Презентація",
+   "language": "dovolte mi, shrnu",
+   "situation": "провести презентацію"
+  },
+  "cs-b2-u02-l02": {
+   "unit": "cs-b2-u02",
+   "level": "B2",
+   "title": "Переговори",
+   "language": "vyjít vstříc, kompromis",
+   "situation": "домовитися про ціну"
+  },
+  "cs-b2-u02-l03": {
+   "unit": "cs-b2-u02",
+   "level": "B2",
+   "title": "Складний клієнт",
+   "language": "chápu vaše rozhořčení",
+   "situation": "заспокоїти клієнта"
+  },
+  "cs-b2-u02-l04": {
+   "unit": "cs-b2-u02",
+   "level": "B2",
+   "title": "Звіт",
+   "language": "zjištění, doporučení",
+   "situation": "написати висновок"
+  },
+  "cs-b2-u02-l05": {
+   "unit": "cs-b2-u02",
+   "level": "B2",
+   "title": "Зворотний зв’язок",
+   "language": "oceňuji, příště doporučuji",
+   "situation": "дати відгук колезі"
+  },
+  "cs-b2-u02-l06": {
+   "unit": "cs-b2-u02",
+   "level": "B2",
+   "title": "Офіційне рішення",
+   "language": "odvolání, odůvodnění",
+   "situation": "зрозуміти відмову"
+  },
+  "cs-b2-u02-l07": {
+   "unit": "cs-b2-u02",
+   "level": "B2",
+   "title": "Інструкція й технічний текст",
+   "language": "dbejte na, postupujte",
+   "situation": "пояснити процедуру"
+  },
+  "cs-b2-u02-l08": {
+   "unit": "cs-b2-u02",
+   "level": "B2",
+   "title": "Інтерв’ю",
+   "language": "jak vnímáte, mohl byste upřesnit",
+   "situation": "поставити питання"
+  },
+  "cs-b2-u02-l09": {
+   "unit": "cs-b2-u02",
+   "level": "B2",
+   "title": "Діловий телефон",
+   "language": "spojím vás, ozvu se",
+   "situation": "вирішити питання дзвінком"
+  },
+  "cs-b2-u02-l10": {
+   "unit": "cs-b2-u02",
+   "level": "B2",
+   "title": "Повторення: робочий проєкт",
+   "language": "усе з юніта",
+   "situation": "від ідеї до звіту"
+  },
+  "cs-b2-u03-l01": {
+   "unit": "cs-b2-u03",
+   "level": "B2",
+   "title": "Факт чи думка",
+   "language": "údajně, prokázat",
+   "situation": "перевірити новину"
+  },
+  "cs-b2-u03-l02": {
+   "unit": "cs-b2-u03",
+   "level": "B2",
+   "title": "Коментарі й полеміка",
+   "language": "nesouhlasím s tím, že",
+   "situation": "сперечатися коректно"
+  },
+  "cs-b2-u03-l03": {
+   "unit": "cs-b2-u03",
+   "level": "B2",
+   "title": "Причини й наслідки",
+   "language": "v důsledku, zapříčinit",
+   "situation": "пояснити зв’язок"
+  },
+  "cs-b2-u03-l04": {
+   "unit": "cs-b2-u03",
+   "level": "B2",
+   "title": "Поступка й заперечення",
+   "language": "ačkoli, nicméně, přesto",
+   "situation": "відповісти на аргумент"
+  },
+  "cs-b2-u03-l05": {
+   "unit": "cs-b2-u03",
+   "level": "B2",
+   "title": "Опитування й дані",
+   "language": "většina, zhruba, třetina",
+   "situation": "переказати дослідження"
+  },
+  "cs-b2-u03-l06": {
+   "unit": "cs-b2-u03",
+   "level": "B2",
+   "title": "Психологія спілкування",
+   "language": "empatie, odstup",
+   "situation": "описати стосунки"
+  },
+  "cs-b2-u03-l07": {
+   "unit": "cs-b2-u03",
+   "level": "B2",
+   "title": "Наука просто",
+   "language": "výzkum prokázal, předpoklad",
+   "situation": "пояснити складне"
+  },
+  "cs-b2-u03-l08": {
+   "unit": "cs-b2-u03",
+   "level": "B2",
+   "title": "Реклама й маніпулятивні тексти",
+   "language": "vyvolat dojem, zdánlivě",
+   "situation": "побачити прийом"
+  },
+  "cs-b2-u03-l09": {
+   "unit": "cs-b2-u03",
+   "level": "B2",
+   "title": "Рецензія",
+   "language": "zaujmout, postrádat",
+   "situation": "написати відгук"
+  },
+  "cs-b2-u03-l10": {
+   "unit": "cs-b2-u03",
+   "level": "B2",
+   "title": "Повторення: дебати",
+   "language": "усе з юніта",
+   "situation": "захистити позицію"
+  },
+  "cs-b2-u04-l01": {
+   "unit": "cs-b2-u04",
+   "level": "B2",
+   "title": "Чеська література для читача",
+   "language": "vypravěč, povídka",
+   "situation": "зрозуміти уривок"
+  },
+  "cs-b2-u04-l02": {
+   "unit": "cs-b2-u04",
+   "level": "B2",
+   "title": "Гумор Швейка й сьогодні",
+   "language": "nadsázka, ironie",
+   "situation": "зрозуміти жарт"
+  },
+  "cs-b2-u04-l03": {
+   "unit": "cs-b2-u04",
+   "level": "B2",
+   "title": "Ідіоми про гроші й працю",
+   "language": "mít hluboko do kapsy",
+   "situation": "зрозуміти натяк"
+  },
+  "cs-b2-u04-l04": {
+   "unit": "cs-b2-u04",
+   "level": "B2",
+   "title": "Ідіоми про людей",
+   "language": "mít obě ruce levé",
+   "situation": "описати характер"
+  },
+  "cs-b2-u04-l05": {
+   "unit": "cs-b2-u04",
+   "level": "B2",
+   "title": "Чехи й словаки: схожі слова",
+   "language": "kapusta, chytrý, rohlík",
+   "situation": "уникнути плутанини"
+  },
+  "cs-b2-u04-l06": {
+   "unit": "cs-b2-u04",
+   "level": "B2",
+   "title": "Традиції регіонів",
+   "language": "masopust, hody",
+   "situation": "підтримати розмову"
+  },
+  "cs-b2-u04-l07": {
+   "unit": "cs-b2-u04",
+   "level": "B2",
+   "title": "Дипломатична відмова",
+   "language": "budu o tom přemýšlet",
+   "situation": "почути «ні»"
+  },
+  "cs-b2-u04-l08": {
+   "unit": "cs-b2-u04",
+   "level": "B2",
+   "title": "Натяки й недомовки",
+   "language": "to by šlo, uvidíme",
+   "situation": "зрозуміти справжній зміст"
+  },
+  "cs-b2-u04-l09": {
+   "unit": "cs-b2-u04",
+   "level": "B2",
+   "title": "Мій стиль: сильні й слабкі місця",
+   "language": "самоперевірка типових помилок",
+   "situation": "скласти план"
+  },
+  "cs-b2-u04-l10": {
+   "unit": "cs-b2-u04",
+   "level": "B2",
+   "title": "Повторення: вільно про все",
+   "language": "усе з юніта",
+   "situation": "провести вечір чеською"
+  }
+ }
+}
