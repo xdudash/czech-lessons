@@ -88,3 +88,7 @@ prsi
 snezi
 penezenka
 problem
+cas
+musim
+nemuzu
+pockat
