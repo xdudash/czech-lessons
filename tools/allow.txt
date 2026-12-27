@@ -51,3 +51,6 @@ zpravu
 signal
 halo
 sạc
+balik
+dvere
+mesto
