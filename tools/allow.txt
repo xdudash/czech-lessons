@@ -945,3 +945,12 @@ dil
 skvely
 listek
 cola
+hudba
+zpivam
+pisnicka
+melodie
+koncert
+parket
+skola
+podium
+танцпол
