@@ -803,3 +803,6 @@ prestavku
 telocvik
 výtvarku
 znamku
+nam
+pritel
+skoly
