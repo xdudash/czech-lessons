@@ -450,3 +450,17 @@ cestujici
 konecna
 listek
 zacpa
+pasmo
+predplatne
+skupinova
+zlevnena
+zona
+Валидатор
+Подешевение
+валидатор
+подешевение
+Validator
+validator
+cabin
+пересадочний
+Пересадочний
