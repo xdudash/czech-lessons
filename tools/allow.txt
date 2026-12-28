@@ -587,3 +587,12 @@ guitar
 micro
 saxophone
 violin
+povolani
+praha
+rustina
+varsava
+viden
+zeme
+Kyiv
+Lviv
+Warszawa
