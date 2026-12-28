@@ -1760,3 +1760,11 @@ vylet
 pribehu
 predtucha
 dne
+pricina
+auta
+prsi
+praci
+tobe
+zpozdeni
+zkousky
+nemoci
