@@ -405,3 +405,10 @@ smetak
 koste
 Мусорка
 мусорка
+mokre
+pradlo
+prosteradlo
+suche
+susit
+zehlicka
+віджати
