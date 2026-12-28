@@ -268,3 +268,7 @@ rybiz
 svestka
 Лайм
 лайм
+houbicka
+hrnecek
+mrazak
+podsalek
