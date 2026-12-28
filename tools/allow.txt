@@ -695,3 +695,5 @@ vstavam
 vstavat
 zavrit
 zpozdeni
+lezet
+nadobi
