@@ -1014,3 +1014,14 @@ vysvetli
 veceri
 tise
 scitam
+kurz
+ucebnice
+zacatecnik
+prihlaska
+odkaz
+prednaska
+slovnik
+lektorka
+лекторка
+лекторку
+Лекторка
