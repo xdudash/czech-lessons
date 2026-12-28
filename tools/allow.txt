@@ -1445,3 +1445,9 @@ pokoj
 Минибар
 минибар
 gas
+nadrazi
+vlaku
+cislo
+vlak
+let
+taxi
