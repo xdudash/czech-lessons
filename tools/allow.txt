@@ -196,3 +196,5 @@ pravnik
 dest
 hvezda
 kvetina
+darek
+prekvapeni
