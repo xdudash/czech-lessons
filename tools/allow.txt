@@ -664,3 +664,11 @@ ruy
 cist
 sbirat
 zabava
+behat
+gol
+joga
+remiza
+tym
+zapas
+Yoga
+yoga
