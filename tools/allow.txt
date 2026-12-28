@@ -1279,3 +1279,11 @@ picnic
 penezenku
 praci
 skole
+delsi
+kratsi
+mladsi
+nejlepsi
+slabsi
+vyssi
+horsi
+podobny
