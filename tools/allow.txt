@@ -1451,3 +1451,9 @@ cislo
 vlak
 let
 taxi
+kufr
+pomoc
+klice
+taska
+barva
+klic
