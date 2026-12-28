@@ -887,3 +887,9 @@ salat
 snih
 prset
 vitr
+kalendar
+lyze
+leto
+listi
+trava
+podzim
