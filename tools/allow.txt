@@ -294,3 +294,10 @@ strevice
 slunecno
 snehulak
 zatazeno
+file
+klobasa
+mrazene
+pastika
+pecene
+Pâté
+pâté
