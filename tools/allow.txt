@@ -746,3 +746,5 @@ sandwich
 pernik
 rohlik
 tasku
+vse
+zahradky
