@@ -853,3 +853,7 @@ vuz
 lehky
 dvanact
 letistem
+bazen
+vyhledem
+nhìn
+tầm
