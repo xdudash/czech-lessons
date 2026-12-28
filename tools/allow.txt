@@ -1145,3 +1145,10 @@ knedlo
 кулайду
 kolache
 specialty
+Прожарка
+прожарка
+прожарки
+бургера
+фастфуде
+Doneness
+doneness
