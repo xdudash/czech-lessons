@@ -830,3 +830,12 @@ pes
 рекс
 liska
 ptak
+kvetiny
+rajcata
+ruze
+seminka
+konev
+dzem
+sklenik
+Tulip
+tulip
