@@ -238,3 +238,15 @@ xli
 Мюсли
 круассан
 Круассан
+gulas
+knedlik
+polevka
+spagety
+talir
+Кнедлик
+кнедлик
+salad
+Salad
+vani
+pudding
+Pudding
