@@ -1736,3 +1736,11 @@ sousedu
 zprava
 noviny
 zpravy
+nazor
+chybu
+pravdu
+rodine
+reseni
+duvod
+nazory
+klid
