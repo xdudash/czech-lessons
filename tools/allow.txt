@@ -845,3 +845,7 @@ eskalator
 plny
 listek
 domu
+levna
+mista
+zavrene
+volny
