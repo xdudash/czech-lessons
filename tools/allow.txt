@@ -168,3 +168,6 @@ tmavy
 trava
 cerna
 modra
+dlan
+kuze
+vysoky
