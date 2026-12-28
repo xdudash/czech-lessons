@@ -851,3 +851,5 @@ zavrene
 volny
 vuz
 lehky
+dvanact
+letistem
