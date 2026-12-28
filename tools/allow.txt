@@ -193,3 +193,6 @@ zak
 pravnik
 поліцейський
 Поліцейський
+dest
+hvezda
+kvetina
