@@ -705,3 +705,8 @@ vedet
 horecku
 lek
 rana
+cisto
+kuchyn
+nas
+nejlip
+zachod
