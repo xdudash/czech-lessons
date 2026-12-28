@@ -799,3 +799,7 @@ obrazek
 малюнок
 sesit
 tuzku
+prestavku
+telocvik
+výtvarku
+znamku
