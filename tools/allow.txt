@@ -1632,3 +1632,14 @@ prace
 nahlas
 zprava
 casu
+hristi
+medvidek
+kostek
+skoly
+fotky
+lete
+tridy
+batoh
+Parkour
+parkour
+borscht
