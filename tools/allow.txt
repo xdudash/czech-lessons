@@ -1703,3 +1703,11 @@ mesic
 ucet
 dluh
 банкомате
+pokladna
+jidlo
+telefon
+darek
+auto
+casy
+platba
+Mẩu
