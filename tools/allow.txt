@@ -181,3 +181,7 @@ yoghurt
 siro
 Siro
 goulash
+gauc
+kreslo
+balkone
+else's
