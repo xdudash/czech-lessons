@@ -849,3 +849,5 @@ levna
 mista
 zavrene
 volny
+vuz
+lehky
