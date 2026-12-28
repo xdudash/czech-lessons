@@ -1711,3 +1711,10 @@ auto
 casy
 platba
 Mẩu
+krabici
+police
+odpad
+opravu
+kladivo
+plot
+dvere
