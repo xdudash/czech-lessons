@@ -1006,3 +1006,11 @@ chybu
 rozvrh
 pochvala
 vim
+ukol
+delim
+nasobim
+vysledek
+vysvetli
+veceri
+tise
+scitam
