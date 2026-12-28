@@ -917,3 +917,13 @@ vlny
 rucnik
 more
 sunburnt
+kocka
+kote
+zahrade
+akvarium
+nemocny
+krecka
+stene
+pes
+пестю
+hamster
