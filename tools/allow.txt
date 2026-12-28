@@ -769,3 +769,11 @@ hoodie
 vyzkouset
 boty
 pasek
+cerne
+hnede
+kratke
+modre
+tmave
+vetsi
+cervene
+zrcadlo
