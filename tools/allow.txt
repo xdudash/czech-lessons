@@ -1287,3 +1287,11 @@ slabsi
 vyssi
 horsi
 podobny
+chyba
+preklad
+umim
+neumim
+napoveda
+cviceni
+krok
+opravit
