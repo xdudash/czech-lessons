@@ -1669,3 +1669,11 @@ lekce
 jazyka
 online
 Online
+doba
+karta
+tymem
+notebook
+ukol
+akce
+schuzka
+prace
