@@ -352,3 +352,5 @@ regal
 Штрихкод
 штрихкод
 barcode
+drobne
+пин
