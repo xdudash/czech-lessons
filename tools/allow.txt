@@ -1209,3 +1209,11 @@ zitra
 opravu
 поломки
 Поломки
+stul
+kos
+podlahu
+nadobi
+prasek
+kosili
+skvrnu
+uklizeno
