@@ -1718,3 +1718,4 @@ opravu
 kladivo
 plot
 dvere
+composter
