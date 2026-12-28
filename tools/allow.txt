@@ -1399,3 +1399,11 @@ vino
 nas
 pozvani
 taxi
+naradi
+sul
+vytahem
+domem
+uklid
+rohem
+ctvrt
+centru
