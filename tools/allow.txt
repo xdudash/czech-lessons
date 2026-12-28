@@ -1046,3 +1046,17 @@ sklapovačky
 фитнесе
 Фитнес
 фитнес
+helmu
+rychle
+pomalu
+vpravo
+zamek
+kolo
+brzy
+Řidítka
+řidítka
+Поломка
+зарядю
+Затормозю
+затормозю
+scooter
