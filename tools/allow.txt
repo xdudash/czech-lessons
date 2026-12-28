@@ -1660,3 +1660,12 @@ rocniku
 pobyt
 zkousky
 seminar
+pomoci
+kurz
+kurzu
+skupina
+zasoba
+lekce
+jazyka
+online
+Online
