@@ -898,3 +898,13 @@ ptaci
 odpadky
 vzduch
 stromy
+ohen
+batoh
+boty
+cesta
+nohy
+deka
+kilometr
+vodu
+Сэндвичи
+сэндвичи
