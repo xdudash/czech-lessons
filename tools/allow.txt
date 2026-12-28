@@ -954,3 +954,11 @@ parket
 skola
 podium
 танцпол
+knizky
+prukaz
+kniha
+nahlas
+kapitola
+noviny
+zajimava
+casopis
