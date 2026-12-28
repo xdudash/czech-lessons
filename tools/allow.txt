@@ -108,3 +108,7 @@ samozrejme
 tyden
 vikend
 vzdycky
+dlouha
+kazdy
+vcas
+zastoupi
