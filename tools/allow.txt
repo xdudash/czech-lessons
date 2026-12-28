@@ -596,3 +596,6 @@ zeme
 Kyiv
 Lviv
 Warszawa
+hlasity
+spolehlivy
+usmev
