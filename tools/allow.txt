@@ -134,3 +134,11 @@ pallet
 kbelik
 smeti
 vymenit
+mineralku
+nuz
+objednavka
+vidlicka
+spropitne
+ezert
+rezervaci
+прибори
