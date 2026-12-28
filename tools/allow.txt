@@ -1823,3 +1823,11 @@ jit
 vecer
 hru
 odchazeji
+jinak
+tobe
+palce
+pozor
+kamarada
+radu
+rada
+pockat
