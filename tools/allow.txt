@@ -1463,3 +1463,11 @@ vody
 slunce
 stan
 lod
+lete
+rano
+snih
+lese
+nebe
+taje
+blesky
+moonset
