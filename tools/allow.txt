@@ -354,3 +354,9 @@ regal
 barcode
 drobne
 пин
+cerstve
+orechy
+stanek
+trznice
+Био
+био
