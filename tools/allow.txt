@@ -643,3 +643,10 @@ kuryr
 карри
 Shipper
 shipper
+nejdriv
+pect
+sporak
+utrit
+varit
+варіш
+досолить
