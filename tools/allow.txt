@@ -210,3 +210,6 @@ prijmeni
 kamaradka
 Остраве
 Пльзене
+navsteva
+setkani
+znamy
