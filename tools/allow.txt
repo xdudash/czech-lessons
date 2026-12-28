@@ -743,3 +743,6 @@ heslo
 ветрник
 сэндвич
 sandwich
+pernik
+rohlik
+tasku
