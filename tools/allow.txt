@@ -777,3 +777,8 @@ tmave
 vetsi
 cervene
 zrcadlo
+bourka
+listi
+stupnu
+Pozítří
+скользкость
