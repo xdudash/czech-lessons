@@ -812,3 +812,11 @@ hážu
 jogu
 mic
 gol
+mori
+pisek
+rucnik
+zadech
+zmrzlinu
+rybu
+sprchy
+plavky
