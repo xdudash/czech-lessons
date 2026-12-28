@@ -1235,3 +1235,17 @@ pomoc
 hluk
 Парковочное
 парковочное
+wifi
+data
+aplikaci
+ztlumit
+odeslat
+obrazovka
+internet
+heslo
+Клікнути
+клікнути
+Видеозвонок
+видеозвонок
+Роуминг
+роуминг
