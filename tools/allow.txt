@@ -1333,3 +1333,5 @@ petku
 skolu
 snadne
 zkouseni
+priklad
+soutez
