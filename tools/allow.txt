@@ -792,3 +792,4 @@ horsi
 lepsi
 objednani
 ресепшене
+vari
