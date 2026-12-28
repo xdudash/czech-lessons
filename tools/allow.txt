@@ -1798,3 +1798,11 @@ prosim
 mailem
 signal
 dialed
+nepsal
+brzy
+nam
+sebou
+vedet
+dort
+kamarad
+party
