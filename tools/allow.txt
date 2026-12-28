@@ -1068,3 +1068,15 @@ zprava
 vody
 lekari
 peci
+vedle
+bolest
+lekarny
+nosu
+naplast
+krabicka
+uctenku
+kartou
+Упаковка
+упаковки
+упаковку
+упаковці
