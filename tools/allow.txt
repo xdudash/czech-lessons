@@ -171,3 +171,7 @@ modra
 dlan
 kuze
 vysoky
+kralik
+zaba
+meowing
+meows
