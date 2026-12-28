@@ -1677,3 +1677,11 @@ ukol
 akce
 schuzka
 prace
+pomoc
+terminu
+kolegy
+kolegu
+tymu
+plan
+sef
+vazbu
