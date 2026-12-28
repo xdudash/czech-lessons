@@ -893,3 +893,8 @@ leto
 listi
 trava
 podzim
+prirodu
+ptaci
+odpadky
+vzduch
+stromy
