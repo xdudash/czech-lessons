@@ -1651,3 +1651,12 @@ uceni
 kniha
 testem
 schuzky
+obor
+prukaz
+univerzite
+koleji
+semestr
+rocniku
+pobyt
+zkousky
+seminar
