@@ -1719,3 +1719,12 @@ kladivo
 plot
 dvere
 composter
+kole
+kosikem
+listek
+prednost
+aute
+kolo
+oleje
+Парковочный
+парковочный
