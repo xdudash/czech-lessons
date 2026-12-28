@@ -885,3 +885,5 @@ zajicek
 stromek
 salat
 snih
+prset
+vitr
