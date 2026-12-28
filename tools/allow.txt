@@ -163,3 +163,8 @@ sedesat
 tisic
 curon
 gym
+cervene
+tmavy
+trava
+cerna
+modra
