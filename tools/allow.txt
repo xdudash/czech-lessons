@@ -839,3 +839,4 @@ dzem
 sklenik
 Tulip
 tulip
+chodniku
