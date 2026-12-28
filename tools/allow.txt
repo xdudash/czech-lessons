@@ -1616,3 +1616,11 @@ receptu
 noci
 tablet
 rohu
+okno
+oknem
+kava
+vikend
+okna
+dovolene
+spat
+noc
