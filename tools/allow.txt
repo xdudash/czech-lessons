@@ -840,3 +840,8 @@ sklenik
 Tulip
 tulip
 chodniku
+eskalator
+лінка
+plny
+listek
+domu
