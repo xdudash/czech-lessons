@@ -503,3 +503,8 @@ zavod
 Электровелосипед
 электровелосипед
 прайсе
+cekarna
+kupe
+pruvodci
+rychlik
+smer
