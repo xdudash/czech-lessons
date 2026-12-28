@@ -508,3 +508,6 @@ kupe
 pruvodci
 rychlik
 smer
+kapitan
+letuska
+політом
