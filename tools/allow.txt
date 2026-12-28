@@ -998,3 +998,11 @@ hracku
 skacu
 Скалодром
 скалодром
+taska
+hodina
+tride
+odpoved
+chybu
+rozvrh
+pochvala
+vim
