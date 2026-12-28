@@ -1728,3 +1728,11 @@ kolo
 oleje
 Парковочный
 парковочный
+sveta
+clanku
+noci
+muzeu
+sousedu
+zprava
+noviny
+zpravy
