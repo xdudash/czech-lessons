@@ -698,3 +698,7 @@ zpozdeni
 lezet
 nadobi
 vikendu
+pozdeji
+prochazka
+vedet
+закупиться
