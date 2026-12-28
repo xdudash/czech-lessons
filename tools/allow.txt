@@ -788,3 +788,7 @@ kratasy
 short
 kycham
 spaleninu
+horsi
+lepsi
+objednani
+ресепшене
