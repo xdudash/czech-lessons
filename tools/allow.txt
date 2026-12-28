@@ -710,3 +710,6 @@ kuchyn
 nas
 nejlip
 zachod
+pohodlny
+prazdna
+достирает
