@@ -1276,3 +1276,6 @@ zpravy
 фейки
 фейком
 picnic
+penezenku
+praci
+skole
