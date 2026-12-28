@@ -1407,3 +1407,10 @@ uklid
 rohem
 ctvrt
 centru
+mesto
+meste
+reka
+hrad
+namesti
+поліцейська
+Поліцейська
