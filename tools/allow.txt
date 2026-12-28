@@ -417,3 +417,7 @@ nabytek
 sedacka
 skrinka
 диакритики
+brana
+garaz
+prah
+strecha
