@@ -469,3 +469,11 @@ pesina
 rybnik
 zatacka
 znacka
+odbocit
+priplatek
+radio
+potvrzeni
+автокресло
+таксометр
+Автокресло
+Таксометр
