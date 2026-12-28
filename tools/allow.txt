@@ -155,3 +155,11 @@ leto
 rijen
 snih
 unor
+dvakrat
+mlady
+padesat
+prvni
+sedesat
+tisic
+curon
+gym
