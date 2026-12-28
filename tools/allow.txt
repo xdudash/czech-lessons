@@ -729,3 +729,7 @@ salat
 talire
 vidlicku
 vlocky
+horke
+ostre
+slane
+kysele
