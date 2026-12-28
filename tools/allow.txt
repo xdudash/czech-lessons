@@ -797,3 +797,5 @@ hrat
 obrazek
 доганялки
 малюнок
+sesit
+tuzku
