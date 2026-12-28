@@ -650,3 +650,9 @@ utrit
 varit
 варіш
 досолить
+ohnostroj
+pulnoc
+pulnoci
+stromecek
+svarak
+darek
