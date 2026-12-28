@@ -1225,3 +1225,13 @@ sroubek
 krive
 stolek
 nabytek
+schranka
+klid
+rad
+stiznost
+misto
+travu
+pomoc
+hluk
+Парковочное
+парковочное
