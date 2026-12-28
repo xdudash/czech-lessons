@@ -464,3 +464,8 @@ validator
 cabin
 пересадочний
 Пересадочний
+krizovatka
+pesina
+rybnik
+zatacka
+znacka
