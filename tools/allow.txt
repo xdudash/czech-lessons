@@ -828,3 +828,5 @@ hlad
 pes
 Рекс
 рекс
+liska
+ptak
