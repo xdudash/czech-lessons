@@ -687,3 +687,11 @@ smajlik
 chvili
 nahravka
 zvoni
+Toaster
+kartac
+obleknu
+toaster
+vstavam
+vstavat
+zavrit
+zpozdeni
