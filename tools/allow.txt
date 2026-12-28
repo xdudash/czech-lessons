@@ -1839,3 +1839,10 @@ boty
 chatu
 lesem
 zmoknout
+omluvit
+pokroku
+cestine
+sebejiste
+pozorne
+vyzva
+uspech
