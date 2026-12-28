@@ -341,3 +341,14 @@ marzipan
 глютен
 глютена
 цельнозерновой
+kosik
+pokladni
+vozik
+zasoba
+zbozi
+Прайс
+прайс
+regal
+Штрихкод
+штрихкод
+barcode
