@@ -1752,3 +1752,11 @@ situaci
 hlavou
 planu
 pul
+nahoda
+cekani
+autobus
+mamu
+vylet
+pribehu
+predtucha
+dne
