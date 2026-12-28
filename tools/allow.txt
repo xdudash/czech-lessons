@@ -1624,3 +1624,11 @@ okna
 dovolene
 spat
 noc
+naladu
+radost
+stres
+klidu
+prace
+nahlas
+zprava
+casu
