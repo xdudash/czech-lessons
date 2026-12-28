@@ -446,3 +446,7 @@ vypinac
 вайфай
 роутер
 электрочайник
+cestujici
+konecna
+listek
+zacpa
