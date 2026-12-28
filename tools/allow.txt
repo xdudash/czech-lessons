@@ -131,3 +131,6 @@ regal
 паллеты
 Pallet
 pallet
+kbelik
+smeti
+vymenit

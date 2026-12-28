@@ -1,0 +1,1344 @@
+{
+  "id": "cs-a1-u004",
+  "lessons": [
+    {
+      "title": "Швабра й відро",
+      "goal": "Назвати знаряддя для прибирання й спитати, де воно.",
+      "repeat": [
+        "Dobrý den",
+        "kolega",
+        "Kde je",
+        "Dobře"
+      ],
+      "words": [
+        {
+          "cs": "mop",
+          "uk": "швабра",
+          "say": "моп",
+          "exCs": "Mop je tady.",
+          "exUk": "Швабра тут."
+        },
+        {
+          "cs": "kbelík",
+          "uk": "відро",
+          "say": "кбелік",
+          "exCs": "Kbelík je plný.",
+          "exUk": "Відро повне."
+        },
+        {
+          "cs": "čistič",
+          "uk": "засіб для чищення",
+          "say": "чистіч",
+          "exCs": "Čistič je v kbelíku.",
+          "exUk": "Засіб для чищення у відрі."
+        },
+        {
+          "cs": "uklízet",
+          "uk": "прибирати",
+          "say": "уклізет",
+          "exCs": "Dnes musím uklízet byt.",
+          "exUk": "Сьогодні мені треба прибирати квартиру."
+        },
+        {
+          "cs": "Kde je mop",
+          "uk": "де швабра",
+          "say": "где є моп",
+          "exCs": "Promiňte, kde je mop?",
+          "exUk": "Вибачте, де швабра?"
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти починаєш прибирання. Що шукаєш для підлоги?",
+          "right": "Kde je mop?",
+          "wrong": [
+            "Kde je kbelík?",
+            "Kde je čistič?"
+          ],
+          "why": "Kde je mop — де швабра."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "швабра",
+              "mop"
+            ],
+            [
+              "відро",
+              "kbelík"
+            ],
+            [
+              "засіб для чищення",
+              "čistič"
+            ],
+            [
+              "прибирати",
+              "uklízet"
+            ],
+            [
+              "де швабра",
+              "Kde je mop"
+            ]
+          ],
+          "why": "Це слова про прибирання."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dobrý den. Mám mop a kbelík. Čistič je tady.",
+          "statement": "Людина має швабру.",
+          "answer": true,
+          "why": "Mop — швабра, kbelík — відро."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Колега дає тобі завдання.",
+          "dialogue": [
+            [
+              "Kolega",
+              "Musíte uklízet pokoj."
+            ],
+            [
+              "Ty",
+              "Dobře. Kde je mop?"
+            ]
+          ],
+          "right": "Ти питаєш про швабру.",
+          "wrong": [
+            "Ти питаєш про зарплату.",
+            "Ти просиш вихідний."
+          ],
+          "why": "Kde je mop — де швабра."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «відро».",
+          "sentence": "Kde je ___?",
+          "answers": [
+            "kbelik"
+          ],
+          "hint": "Шість літер, починається на k.",
+          "why": "Kbelík — відро. Без діакритики kbelik."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти питаєш про засіб для чищення.",
+          "sentence": "Kde je [čistič|mop]?",
+          "why": "Čistič — засіб для чищення."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш, де швабра.",
+          "right": "Kde je mop?",
+          "wrong": [
+            "Je kde mop?",
+            "Mop kde je je?"
+          ],
+          "why": "Kde je mop — де швабра."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Сьогодні мені треба прибирати квартиру». Почни зі слова «Dnes».",
+          "sentence": "Dnes musím uklízet byt.",
+          "why": "Uklízet — прибирати."
+        }
+      ]
+    },
+    {
+      "title": "Пилосос, ганчірка, губка",
+      "goal": "Назвати те, чим прибирають, і спитати, де воно.",
+      "repeat": [
+        "potřebuju",
+        "kolega",
+        "Kde je",
+        "pokoj"
+      ],
+      "words": [
+        {
+          "cs": "vysavač",
+          "uk": "пилосос",
+          "say": "висавач",
+          "exCs": "Vysavač je v pokoji.",
+          "exUk": "Пилосос у кімнаті."
+        },
+        {
+          "cs": "hadr",
+          "uk": "ганчірка",
+          "say": "гадр",
+          "exCs": "Potřebuju hadr.",
+          "exUk": "Мені потрібна ганчірка."
+        },
+        {
+          "cs": "houba",
+          "uk": "губка",
+          "say": "гоуба",
+          "exCs": "Houba je mokrá.",
+          "exUk": "Губка мокра."
+        },
+        {
+          "cs": "koště",
+          "uk": "мітла",
+          "say": "кощте",
+          "exCs": "Koště je u dveří.",
+          "exUk": "Мітла біля дверей."
+        },
+        {
+          "cs": "Kde je vysavač",
+          "uk": "де пилосос",
+          "say": "где є висавач",
+          "exCs": "Promiňte, kde je vysavač?",
+          "exUk": "Вибачте, де пилосос?"
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Килим брудний. Що шукаєш?",
+          "right": "Kde je vysavač?",
+          "wrong": [
+            "Kde je hadr?",
+            "Kde je koště?"
+          ],
+          "why": "Kde je vysavač — де пилосос."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Ahoj. Vysavač je v pokoji. Hadr a houba jsou v kuchyni.",
+          "statement": "Пилосос у кімнаті.",
+          "answer": true,
+          "why": "Vysavač — пилосос."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Колега питає про пилосос.",
+          "dialogue": [
+            [
+              "Kolega",
+              "Kde je vysavač?"
+            ],
+            [
+              "Ty",
+              "V pokoji, vedle koštěte."
+            ]
+          ],
+          "right": "Пилосос у кімнаті.",
+          "wrong": [
+            "Пилосос на кухні.",
+            "Пилососа немає."
+          ],
+          "why": "Vysavač — пилосос."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «губка».",
+          "sentence": "Potřebuju ___.",
+          "answers": [
+            "houba"
+          ],
+          "hint": "П’ять літер, починається на h.",
+          "why": "Houba — губка. Слово без діакритики."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти шукаєш ганчірку.",
+          "sentence": "Potřebuju [hadr|houba] na okno.",
+          "why": "Hadr — ганчірка."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш, де пилосос.",
+          "right": "Kde je vysavač?",
+          "wrong": [
+            "Je kde vysavač?",
+            "Vysavač kde je je?"
+          ],
+          "why": "Kde je vysavač — де пилосос."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Мені потрібні ганчірка й мітла». Почни зі слова «Potřebuju».",
+          "sentence": "Potřebuju hadr a koště.",
+          "why": "Hadr — ганчірка, koště — мітла."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "пилосос",
+              "vysavač"
+            ],
+            [
+              "ганчірка",
+              "hadr"
+            ],
+            [
+              "губка",
+              "houba"
+            ],
+            [
+              "мітла",
+              "koště"
+            ],
+            [
+              "де пилосос",
+              "Kde je vysavač"
+            ]
+          ],
+          "why": "Це речі для прибирання."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: знаряддя",
+      "goal": "Повторити швабру, відро, пилосос і ганчірку.",
+      "repeat": [
+        "mop",
+        "kbelík",
+        "čistič",
+        "uklízet",
+        "vysavač",
+        "hadr",
+        "houba",
+        "koště",
+        "Kde je mop",
+        "Kde je vysavač"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "швабра",
+              "mop"
+            ],
+            [
+              "відро",
+              "kbelík"
+            ],
+            [
+              "ганчірка",
+              "hadr"
+            ],
+            [
+              "мітла",
+              "koště"
+            ],
+            [
+              "де пилосос",
+              "Kde je vysavač"
+            ]
+          ],
+          "why": "Це знаряддя для прибирання."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Šéf: Dobrý den. Musíte uklízet byt.",
+            "Ty: Dobře. Kde je mop?",
+            "Šéf: Tady, u kbelíku. Čistič je v kuchyni.",
+            "Ty: Děkuju. Kde je vysavač?"
+          ],
+          "why": "Спершу завдання, потім питання про речі."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «де швабра»?",
+          "right": "Kde je mop",
+          "wrong": [
+            "Kde je vysavač",
+            "Kde je koště"
+          ],
+          "why": "Kde je mop — де швабра."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, mop je tady. Kbelík a houba taky.",
+          "statement": "Швабра тут.",
+          "answer": true,
+          "why": "Mop — швабра."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Обери слово.",
+          "sentence": "Musím [uklízet|koště] byt.",
+          "why": "Uklízet — прибирати."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «відро».",
+          "sentence": "Mop je v ___.",
+          "answers": [
+            "kbelik"
+          ],
+          "hint": "Шість літер, починається на k.",
+          "why": "Kbelík — відро. Без діакритики kbelik."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш, де пилосос.",
+          "right": "Kde je vysavač?",
+          "wrong": [
+            "Vysavač je kde je?",
+            "Je vysavač kde?"
+          ],
+          "why": "Kde je vysavač — де пилосос."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Де швабра й відро?». Почни зі слова «Kde».",
+          "sentence": "Kde je mop a kbelík?",
+          "why": "Mop — швабра, kbelík — відро."
+        }
+      ]
+    },
+    {
+      "title": "Вікно, підлога, туалет",
+      "goal": "Назвати, що прибирати, й зрозуміти прохання помити.",
+      "repeat": [
+        "čistič",
+        "Dobrý den",
+        "Kde je",
+        "Prosím"
+      ],
+      "words": [
+        {
+          "cs": "okno",
+          "uk": "вікно",
+          "say": "окно",
+          "exCs": "Okno je špinavé.",
+          "exUk": "Вікно брудне."
+        },
+        {
+          "cs": "podlaha",
+          "uk": "підлога",
+          "say": "подлага",
+          "exCs": "Podlaha je mokrá.",
+          "exUk": "Підлога мокра."
+        },
+        {
+          "cs": "záchod",
+          "uk": "туалет",
+          "say": "захот",
+          "exCs": "Záchod je vlevo.",
+          "exUk": "Туалет ліворуч."
+        },
+        {
+          "cs": "umyvadlo",
+          "uk": "умивальник",
+          "say": "умивадло",
+          "exCs": "Umyvadlo je čisté.",
+          "exUk": "Умивальник чистий."
+        },
+        {
+          "cs": "Umyjte okno",
+          "uk": "вимийте вікно",
+          "say": "умийте окно",
+          "exCs": "Umyjte okno, prosím.",
+          "exUk": "Вимийте вікно, будь ласка."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Шеф каже, що вікно брудне. Що він просить?",
+          "right": "Umyjte okno.",
+          "wrong": [
+            "Umyjte podlahu.",
+            "Vyluxujte pokoj."
+          ],
+          "why": "Umyjte okno — вимийте вікно."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Шеф дає завдання.",
+          "dialogue": [
+            [
+              "Šéf",
+              "Umyjte okno, prosím."
+            ],
+            [
+              "Ty",
+              "Dobře. Mám čistič?"
+            ]
+          ],
+          "right": "Ти питаєш про засіб.",
+          "wrong": [
+            "Ти питаєш про вихідний.",
+            "Ти відмовляєшся."
+          ],
+          "why": "Umyjte okno — вимийте вікно."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «підлога».",
+          "sentence": "Kde je ___?",
+          "answers": [
+            "podlaha"
+          ],
+          "hint": "Сім літер, починається на p.",
+          "why": "Podlaha — підлога. Слово без діакритики."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти питаєш про туалет.",
+          "sentence": "Kde je [záchod|umyvadlo]?",
+          "why": "Záchod — туалет."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти просиш помити вікно.",
+          "right": "Umyjte okno, prosím.",
+          "wrong": [
+            "Okno umyjte je, prosím.",
+            "Je umyjte okno, prosím."
+          ],
+          "why": "Umyjte okno — вимийте вікно."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Умивальник брудний». Почни зі слова «Umyvadlo».",
+          "sentence": "Umyvadlo je špinavé.",
+          "why": "Umyvadlo — умивальник."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "вікно",
+              "okno"
+            ],
+            [
+              "підлога",
+              "podlaha"
+            ],
+            [
+              "туалет",
+              "záchod"
+            ],
+            [
+              "умивальник",
+              "umyvadlo"
+            ],
+            [
+              "вимийте вікно",
+              "Umyjte okno"
+            ]
+          ],
+          "why": "Це місця для прибирання."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dobrý den. Podlaha je špinavá. Okno je čisté.",
+          "statement": "Підлога брудна.",
+          "answer": true,
+          "why": "Podlaha — підлога."
+        }
+      ]
+    },
+    {
+      "title": "Сміття й смітник",
+      "goal": "Попросити винести сміття й назвати, куди воно йде.",
+      "repeat": [
+        "Promiňte",
+        "Umyjte okno",
+        "Kde je mop",
+        "Kde je"
+      ],
+      "words": [
+        {
+          "cs": "smetí",
+          "uk": "сміття",
+          "say": "сметі",
+          "exCs": "Smetí je v koši.",
+          "exUk": "Сміття у смітнику."
+        },
+        {
+          "cs": "koš",
+          "uk": "смітник",
+          "say": "кош",
+          "exCs": "Koš je plný.",
+          "exUk": "Смітник повний."
+        },
+        {
+          "cs": "odpadky",
+          "uk": "відходи",
+          "say": "одпадки",
+          "exCs": "Odpadky jsou tady.",
+          "exUk": "Відходи тут."
+        },
+        {
+          "cs": "pytel",
+          "uk": "мішок",
+          "say": "питель",
+          "exCs": "Pytel je velký.",
+          "exUk": "Мішок великий."
+        },
+        {
+          "cs": "Vyneste koš",
+          "uk": "винесіть смітник",
+          "say": "винесте кош",
+          "exCs": "Vyneste koš, prosím.",
+          "exUk": "Винесіть смітник, будь ласка."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Смітник повний. Що кажеш колезі?",
+          "right": "Vyneste koš.",
+          "wrong": [
+            "Umyjte okno.",
+            "Kde je mop?"
+          ],
+          "why": "Vyneste koš — винесіть смітник."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «сміття».",
+          "sentence": "Koš je plný ___.",
+          "answers": [
+            "smeti"
+          ],
+          "hint": "П’ять літер, починається на s.",
+          "why": "Smetí — сміття. Без діакритики smeti."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що мішок великий.",
+          "sentence": "[Pytel|Koš] je velký.",
+          "why": "Pytel — мішок."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти просиш винести смітник.",
+          "right": "Vyneste koš, prosím.",
+          "wrong": [
+            "Koš vyneste je, prosím.",
+            "Je vyneste koš, prosím."
+          ],
+          "why": "Vyneste koš — винесіть смітник."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Сміття у смітнику». Почни зі слова «Smetí».",
+          "sentence": "Smetí je v koši.",
+          "why": "Smetí — сміття."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "сміття",
+              "smetí"
+            ],
+            [
+              "смітник",
+              "koš"
+            ],
+            [
+              "відходи",
+              "odpadky"
+            ],
+            [
+              "мішок",
+              "pytel"
+            ],
+            [
+              "винесіть смітник",
+              "Vyneste koš"
+            ]
+          ],
+          "why": "Це слова про сміття."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, koš je plný. Smetí a odpadky jsou v pytli.",
+          "statement": "Смітник повний.",
+          "answer": true,
+          "why": "Koš — смітник."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Шеф дає завдання.",
+          "dialogue": [
+            [
+              "Šéf",
+              "Vyneste koš, prosím."
+            ],
+            [
+              "Ty",
+              "Dobře. Kde je pytel?"
+            ]
+          ],
+          "right": "Ти питаєш про мішок.",
+          "wrong": [
+            "Ти питаєш про швабру.",
+            "Ти просиш вихідний."
+          ],
+          "why": "Pytel — мішок."
+        }
+      ]
+    },
+    {
+      "title": "Розмова з керівником прибирання",
+      "goal": "Закріпити розмову про завдання, речі й сміття.",
+      "repeat": [
+        "mop",
+        "vysavač",
+        "okno",
+        "podlaha",
+        "Vyneste koš",
+        "Umyjte okno",
+        "Děkuju",
+        "Promiňte"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Šéf: Dobrý den. Dnes uklízíte byt.",
+            "Ty: Dobře. Kde je vysavač?",
+            "Šéf: V pokoji. Umyjte okno a podlaha.",
+            "Ty: Rozumím. A koš?"
+          ],
+          "why": "Спершу завдання, потім питання."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Шеф каже, що робити зі сміттям.",
+          "dialogue": [
+            [
+              "Šéf",
+              "Vyneste koš, prosím."
+            ],
+            [
+              "Ty",
+              "Samozřejmě."
+            ]
+          ],
+          "right": "Ти згоден винести смітник.",
+          "wrong": [
+            "Ти відмовляєшся.",
+            "Ти питаєш про кімнату."
+          ],
+          "why": "Vyneste koš — винесіть смітник."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, винесу смітник». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, vynesu koš.",
+          "why": "Vyneste koš — винесіть смітник."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "Питаєш про пилосос",
+              "Kde je vysavač?"
+            ],
+            [
+              "Згоден винести сміття",
+              "Samozřejmě."
+            ],
+            [
+              "Просиш помити вікно",
+              "Umyjte okno."
+            ],
+            [
+              "Питаєш про швабру",
+              "Kde je mop?"
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш, де швабра.",
+          "right": "Kde je mop?",
+          "wrong": [
+            "Mop je kde je?",
+            "Je mop kde?"
+          ],
+          "why": "Kde je mop — де швабра."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, vysavač je v pokoji. Podlaha je čistá.",
+          "statement": "Підлога чиста.",
+          "answer": true,
+          "why": "Podlaha — підлога."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «вимийте вікно»?",
+          "right": "Umyjte okno",
+          "wrong": [
+            "Vyneste koš",
+            "Kde je mop"
+          ],
+          "why": "Umyjte okno — вимийте вікно."
+        }
+      ]
+    },
+    {
+      "title": "Рушники й постіль",
+      "goal": "Попросити поміняти рушники й постільну білизну.",
+      "repeat": [
+        "Dobrý den",
+        "postel",
+        "Kde je",
+        "Dobře"
+      ],
+      "words": [
+        {
+          "cs": "ručník",
+          "uk": "рушник",
+          "say": "ручнік",
+          "exCs": "Ručník je mokrý.",
+          "exUk": "Рушник мокрий."
+        },
+        {
+          "cs": "povlečení",
+          "uk": "постільна білизна",
+          "say": "повлечені",
+          "exCs": "Povlečení je čisté.",
+          "exUk": "Постільна білизна чиста."
+        },
+        {
+          "cs": "polštář",
+          "uk": "подушка",
+          "say": "польштарж",
+          "exCs": "Polštář je na posteli.",
+          "exUk": "Подушка на ліжку."
+        },
+        {
+          "cs": "vyměnit",
+          "uk": "поміняти",
+          "say": "вимнєніт",
+          "exCs": "Musím vyměnit ručníky.",
+          "exUk": "Мені треба поміняти рушники."
+        },
+        {
+          "cs": "Kde jsou ručníky",
+          "uk": "де рушники",
+          "say": "где соу ручніки",
+          "exCs": "Promiňte, kde jsou ručníky?",
+          "exUk": "Вибачте, де рушники?"
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "У номері мокрі рушники. Що питаєш?",
+          "right": "Kde jsou ručníky?",
+          "wrong": [
+            "Kde je polštář?",
+            "Kde je povlečení?"
+          ],
+          "why": "Kde jsou ručníky — де рушники."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що треба поміняти.",
+          "sentence": "Musím [vyměnit|nést] povlečení.",
+          "why": "Vyměnit — поміняти."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш, де рушники.",
+          "right": "Kde jsou ručníky?",
+          "wrong": [
+            "Kde ručníky jsou jsou?",
+            "Jsou kde ručníky?"
+          ],
+          "why": "Kde jsou ručníky — де рушники."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Подушка на ліжку». Почни зі слова «Polštář».",
+          "sentence": "Polštář je na posteli.",
+          "why": "Polštář — подушка."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "рушник",
+              "ručník"
+            ],
+            [
+              "постільна білизна",
+              "povlečení"
+            ],
+            [
+              "подушка",
+              "polštář"
+            ],
+            [
+              "поміняти",
+              "vyměnit"
+            ],
+            [
+              "де рушники",
+              "Kde jsou ručníky"
+            ]
+          ],
+          "why": "Це слова про номер."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dobrý den. Povlečení je čisté. Polštář je na posteli.",
+          "statement": "Постільна білизна чиста.",
+          "answer": true,
+          "why": "Povlečení — постільна білизна."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Шеф дає завдання в номері.",
+          "dialogue": [
+            [
+              "Šéf",
+              "Musíte vyměnit povlečení."
+            ],
+            [
+              "Ty",
+              "Dobře. Kde jsou ručníky?"
+            ]
+          ],
+          "right": "Ти питаєш про рушники.",
+          "wrong": [
+            "Ти питаєш про пилосос.",
+            "Ти відмовляєшся."
+          ],
+          "why": "Kde jsou ručníky — де рушники."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «поміняти».",
+          "sentence": "Musím ___ ručníky.",
+          "answers": [
+            "vymenit"
+          ],
+          "hint": "Сім літер, починається на v.",
+          "why": "Vyměnit — поміняти. Без діакритики vymenit."
+        }
+      ]
+    },
+    {
+      "title": "Пил, пляма, дезінфекція",
+      "goal": "Назвати, що ще треба прибрати, й спитати, що робити.",
+      "repeat": [
+        "okno",
+        "Kde jsou ručníky",
+        "Kde je mop",
+        "Promiňte"
+      ],
+      "words": [
+        {
+          "cs": "prach",
+          "uk": "пил",
+          "say": "прах",
+          "exCs": "Na okně je prach.",
+          "exUk": "На вікні пил."
+        },
+        {
+          "cs": "skvrna",
+          "uk": "пляма",
+          "say": "сквирна",
+          "exCs": "Na podlaze je skvrna.",
+          "exUk": "На підлозі пляма."
+        },
+        {
+          "cs": "dezinfekce",
+          "uk": "дезінфекція",
+          "say": "дезінфекце",
+          "exCs": "Kde je dezinfekce?",
+          "exUk": "Де дезінфекція?"
+        },
+        {
+          "cs": "vyvětrat",
+          "uk": "провітрити",
+          "say": "вивєтрат",
+          "exCs": "Musím vyvětrat pokoj.",
+          "exUk": "Мені треба провітрити кімнату."
+        },
+        {
+          "cs": "Co mám uklidit",
+          "uk": "що мені прибрати",
+          "say": "цо мам уклідіт",
+          "exCs": "Promiňte, co mám uklidit?",
+          "exUk": "Вибачте, що мені прибрати?"
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти новий і не знаєш, що робити. Що питаєш?",
+          "right": "Co mám uklidit?",
+          "wrong": [
+            "Kde je mop?",
+            "Kde jsou ručníky?"
+          ],
+          "why": "Co mám uklidit — що мені прибрати."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш, що прибрати.",
+          "right": "Co mám uklidit?",
+          "wrong": [
+            "Co uklidit mám je?",
+            "Mám co uklidit je?"
+          ],
+          "why": "Co mám uklidit — що мені прибрати."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Мені треба провітрити кімнату». Почни зі слова «Musím».",
+          "sentence": "Musím vyvětrat pokoj.",
+          "why": "Vyvětrat — провітрити."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "пил",
+              "prach"
+            ],
+            [
+              "пляма",
+              "skvrna"
+            ],
+            [
+              "дезінфекція",
+              "dezinfekce"
+            ],
+            [
+              "провітрити",
+              "vyvětrat"
+            ],
+            [
+              "що мені прибрати",
+              "Co mám uklidit"
+            ]
+          ],
+          "why": "Це слова про чистоту."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, na okně je prach. Na podlaze je skvrna.",
+          "statement": "На вікні пил.",
+          "answer": true,
+          "why": "Prach — пил."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Ти питаєш шефа.",
+          "dialogue": [
+            [
+              "Ty",
+              "Promiňte, co mám uklidit?"
+            ],
+            [
+              "Šéf",
+              "Okno a podlahu. A vyvětrat."
+            ]
+          ],
+          "right": "Треба помити й провітрити.",
+          "wrong": [
+            "Треба лише винести смітник.",
+            "Нічого не треба."
+          ],
+          "why": "Co mám uklidit — що мені прибрати."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «пляма».",
+          "sentence": "Na podlaze je ___.",
+          "answers": [
+            "skvrna"
+          ],
+          "hint": "Шість літер, починається на s.",
+          "why": "Skvrna — пляма. Слово без діакритики."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти питаєш про дезінфекцію.",
+          "sentence": "Kde je [dezinfekce|prach]?",
+          "why": "Dezinfekce — дезінфекція."
+        }
+      ]
+    },
+    {
+      "title": "З життя: план, SMS і чат",
+      "goal": "Прочитати план прибирання, SMS від шефа й чат із колегою.",
+      "repeat": [
+        "vysavač",
+        "okno",
+        "dezinfekce",
+        "Vyneste koš",
+        "ručník",
+        "Děkuju",
+        "Promiňte",
+        "koš"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай план прибирання.",
+          "title": "Plán úklidu",
+          "fields": [
+            [
+              "Pokoj 1",
+              "vysavač"
+            ],
+            [
+              "Pokoj 2",
+              "okno"
+            ],
+            [
+              "Koupelna",
+              "dezinfekce"
+            ]
+          ],
+          "question": "Що написано про koupelnu?",
+          "right": "дезінфекція",
+          "wrong": [
+            "пилосос",
+            "вікно"
+          ],
+          "why": "Koupelna — ванна. Dezinfekce — дезінфекція."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай SMS від шефа.",
+          "sender": "Šéf (SMS)",
+          "body": "Dobrý den! Dnes uklízíte tři pokoje. Vyměňte ručníky a vyneste koš. Děkuju.",
+          "question": "Що треба зробити?",
+          "right": "поміняти рушники й винести смітник",
+          "wrong": [
+            "помити вікна й підлогу на кухні",
+            "порахувати пилососи й відра"
+          ],
+          "why": "Ručníky, koš — рушники, смітник."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "У плані «Podlaha». Що це?",
+          "right": "підлога",
+          "wrong": [
+            "вікно",
+            "смітник"
+          ],
+          "why": "Podlaha — підлога."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "вікно",
+              "okno"
+            ],
+            [
+              "сміття",
+              "smetí"
+            ],
+            [
+              "пляма",
+              "skvrna"
+            ],
+            [
+              "рушник",
+              "ručník"
+            ]
+          ],
+          "why": "Це слова про прибирання."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш, де пилосос.",
+          "right": "Kde je vysavač?",
+          "wrong": [
+            "Kde vysavač je je?",
+            "Je kde vysavač?"
+          ],
+          "why": "Kde je vysavač — де пилосос."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай чат із колегою.",
+          "sender": "Kolega (chat)",
+          "body": "Ahoj! Došel čistič. Kde je dezinfekce? A vyvětrejte pokoj.",
+          "question": "Що питає колега?",
+          "right": "де дезінфекція",
+          "wrong": [
+            "де пилосос",
+            "де шеф"
+          ],
+          "why": "Kde je dezinfekce — де дезінфекція."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, vyneste koš a vyměňte ručníky.",
+          "statement": "Треба винести смітник.",
+          "answer": true,
+          "why": "Vyneste koš — винесіть смітник."
+        }
+      ]
+    },
+    {
+      "title": "Гра: прибирання",
+      "goal": "Закріпити все про прибирання в грі.",
+      "repeat": [
+        "Kde je mop",
+        "Kde je vysavač",
+        "Umyjte okno",
+        "Vyneste koš",
+        "Kde jsou ručníky",
+        "Co mám uklidit",
+        "Děkuju",
+        "Promiňte"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "Кіт сусіда пошарпав список. З’єднай.",
+          "pairs": [
+            [
+              "де швабра",
+              "Kde je mop"
+            ],
+            [
+              "де пилосос",
+              "Kde je vysavač"
+            ],
+            [
+              "вимийте вікно",
+              "Umyjte okno"
+            ],
+            [
+              "винесіть смітник",
+              "Vyneste koš"
+            ],
+            [
+              "де рушники",
+              "Kde jsou ručníky"
+            ]
+          ],
+          "why": "Це фрази про прибирання."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den. Co mám uklidit?",
+            "Šéf: Umyjte okno a podlahu.",
+            "Ty: Kde je mop?",
+            "Šéf: V kuchyni. Děkuju."
+          ],
+          "why": "Спершу питання, потім відповідь."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «що мені прибрати»?",
+          "right": "Co mám uklidit",
+          "wrong": [
+            "Kde je mop",
+            "Vyneste koš"
+          ],
+          "why": "Co mám uklidit — що мені прибрати."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, na okně je prach. Umyjte okno, prosím.",
+          "statement": "Вікно треба помити.",
+          "answer": true,
+          "why": "Umyjte okno — вимийте вікно."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш, де рушники.",
+          "right": "Kde jsou ručníky?",
+          "wrong": [
+            "Jsou ručníky kde?",
+            "Ručníky kde jsou jsou?"
+          ],
+          "why": "Kde jsou ručníky — де рушники."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "Kde je {mop}?",
+            "Umyjte {okno}.",
+            "Vyneste {koš}."
+          ],
+          "extra": [
+            "kamion"
+          ],
+          "why": "Mop — швабра, okno — вікно, koš — смітник."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, де пилосос?». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, kde je vysavač?",
+          "why": "Vysavač — пилосос."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «швабра».",
+          "sentence": "Kde je ___?",
+          "answers": [
+            "mop"
+          ],
+          "hint": "Три літери, починається на m.",
+          "why": "Mop — швабра. Слово без діакритики."
+        }
+      ]
+    }
+  ]
+}
