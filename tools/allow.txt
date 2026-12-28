@@ -1457,3 +1457,9 @@ klice
 taska
 barva
 klic
+chata
+cesta
+vody
+slunce
+stan
+lod
