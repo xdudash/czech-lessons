@@ -1312,3 +1312,6 @@ obleceni
 plesaty
 pruhovany
 svalnaty
+vstat
+dojizdet
+выгулять
