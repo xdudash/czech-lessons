@@ -1573,3 +1573,13 @@ wifi
 лінки
 лінків
 story
+doruceni
+recenzi
+obchode
+patku
+obchodu
+prevzeti
+jine
+nakup
+Нераспакованная
+нераспакованная
