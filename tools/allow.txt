@@ -562,3 +562,9 @@ sachy
 Пазл
 пазл
 plasticine
+carodej
+kralovna
+myska
+pohadka
+rytir
+trpaslik
