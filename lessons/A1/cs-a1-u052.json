@@ -3,7 +3,7 @@
   "lessons": [
     {
       "title": "Тигр, зебра, бегемот, папуга",
-      "goal": "Купити дві квитки в зоопарк.",
+      "goal": "Купити два квитки в зоопарк.",
       "repeat": [
         "zoo",
         "Dobrý den",
@@ -41,10 +41,10 @@
         },
         {
           "cs": "Dvě vstupenky",
-          "uk": "дві квитки",
+          "uk": "два квитки",
           "say": "дві вступенки",
           "exCs": "Dobrý den, dvě vstupenky prosím.",
-          "exUk": "Добрий день, дві квитки, будь ласка."
+          "exUk": "Добрий день, два квитки, будь ласка."
         }
       ],
       "tasks": [
@@ -56,7 +56,7 @@
             "Tygr je velký.",
             "Zebra je tady."
           ],
-          "why": "Dvě vstupenky — дві квитки."
+          "why": "Dvě vstupenky — два квитки."
         },
         {
           "type": "matching",
@@ -79,7 +79,7 @@
               "papoušek"
             ],
             [
-              "дві квитки",
+              "два квитки",
               "Dvě vstupenky"
             ]
           ],
@@ -106,12 +106,12 @@
               "Prosím. Tady."
             ]
           ],
-          "right": "Ти береш дві квитки.",
+          "right": "Ти береш два квитки.",
           "wrong": [
             "Ти береш дві кави.",
             "Ти береш два ключі."
           ],
-          "why": "Dvě vstupenky — дві квитки."
+          "why": "Dvě vstupenky — два квитки."
         },
         {
           "type": "fill_blank",
@@ -132,13 +132,13 @@
         {
           "type": "natural_phrase",
           "instruction": "Яка фраза найприродніша?",
-          "situation": "Ти береш дві квитки.",
+          "situation": "Ти береш два квитки.",
           "right": "Dvě vstupenky prosím.",
           "wrong": [
             "Prosím vstupenky dvě je.",
             "Je dvě vstupenky prosím."
           ],
-          "why": "Dvě vstupenky — дві квитки."
+          "why": "Dvě vstupenky — два квитки."
         },
         {
           "type": "sentence_builder",
@@ -387,20 +387,20 @@
         {
           "type": "natural_phrase",
           "instruction": "Яка фраза найприродніша?",
-          "situation": "Ти береш дві квитки.",
+          "situation": "Ти береш два квитки.",
           "right": "Dobrý den, dvě vstupenky prosím.",
           "wrong": [
             "Dobrý den, vstupenky dvě prosím je.",
             "Je dobrý den dvě vstupenky prosím."
           ],
-          "why": "Dvě vstupenky — дві квитки."
+          "why": "Dvě vstupenky — два квитки."
         },
         {
           "type": "sentence_builder",
           "instruction": "Склади речення.",
-          "context": "Скажи: «Дві квитки, будь ласка». Почни зі слова «Dvě».",
+          "context": "Скажи: «Два квитки, будь ласка». Почни зі слова «Dvě».",
           "sentence": "Dvě vstupenky prosím.",
-          "why": "Dvě vstupenky — дві квитки."
+          "why": "Dvě vstupenky — два квитки."
         }
       ]
     },
@@ -779,13 +779,13 @@
         {
           "type": "natural_phrase",
           "instruction": "Яка фраза найприродніша?",
-          "situation": "Ти просиш дві квитки.",
+          "situation": "Ти просиш два квитки.",
           "right": "Promiňte, dvě vstupenky prosím.",
           "wrong": [
             "Promiňte, vstupenky dvě prosím je.",
             "Je promiňte dvě vstupenky prosím."
           ],
-          "why": "Dvě vstupenky — дві квитки."
+          "why": "Dvě vstupenky — два квитки."
         },
         {
           "type": "true_false",
@@ -1242,7 +1242,7 @@
           "instruction": "Кіт сів на лавку. З’єднай.",
           "pairs": [
             [
-              "дві квитки",
+              "два квитки",
               "Dvě vstupenky"
             ],
             [
