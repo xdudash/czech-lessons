@@ -291,3 +291,6 @@ stevice
 strevice
 Заколка
 заколка
+slunecno
+snehulak
+zatazeno
