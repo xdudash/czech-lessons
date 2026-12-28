@@ -1329,3 +1329,7 @@ detstvi
 skákám
 snehulaka
 vzpominam
+petku
+skolu
+snadne
+zkouseni
