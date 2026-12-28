@@ -1435,3 +1435,13 @@ vstupne
 program
 pas
 турагентство
+noc
+dvere
+klic
+rano
+kuchyn
+hostelu
+pokoj
+Минибар
+минибар
+gas
