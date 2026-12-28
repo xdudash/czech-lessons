@@ -1335,3 +1335,9 @@ snadne
 zkouseni
 priklad
 soutez
+bazenu
+denik
+deskovky
+znamky
+пазлы
+board
