@@ -766,3 +766,6 @@ kabat
 salu
 cotton
 hoodie
+vyzkouset
+boty
+pasek
