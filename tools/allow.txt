@@ -748,3 +748,11 @@ rohlik
 tasku
 vse
 zahradky
+klobasu
+maslo
+sunku
+tenke
+uzene
+декаграммов
+decagrams
+salami
