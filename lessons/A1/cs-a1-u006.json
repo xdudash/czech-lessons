@@ -1,0 +1,1342 @@
+{
+  "id": "cs-a1-u006",
+  "lessons": [
+    {
+      "title": "Молоток і цвяхи",
+      "goal": "Назвати інструмент і попросити його подати.",
+      "repeat": [
+        "Děkuju",
+        "prosím",
+        "Dobrý den"
+      ],
+      "words": [
+        {
+          "cs": "nářadí",
+          "uk": "інструменти",
+          "say": "нажаді",
+          "exCs": "Nářadí je tady.",
+          "exUk": "Інструменти тут."
+        },
+        {
+          "cs": "kladivo",
+          "uk": "молоток",
+          "say": "кладіво",
+          "exCs": "Kladivo je těžké.",
+          "exUk": "Молоток важкий."
+        },
+        {
+          "cs": "šroub",
+          "uk": "гвинт",
+          "say": "шроуб",
+          "exCs": "Šroub je malý.",
+          "exUk": "Гвинт маленький."
+        },
+        {
+          "cs": "hřebík",
+          "uk": "цвях",
+          "say": "гржебік",
+          "exCs": "Hřebík je malý.",
+          "exUk": "Цвях маленький."
+        },
+        {
+          "cs": "Podejte mi kladivo",
+          "uk": "подайте мені молоток",
+          "say": "подейте мі кладіво",
+          "exCs": "Podejte mi kladivo, prosím.",
+          "exUk": "Подайте мені молоток, будь ласка."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Колега на драбині просить тебе про молоток. Що він каже?",
+          "right": "Podejte mi kladivo.",
+          "wrong": [
+            "Podejte mi šroub.",
+            "Kde je nářadí?"
+          ],
+          "why": "Podejte mi kladivo — подайте мені молоток."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "інструменти",
+              "nářadí"
+            ],
+            [
+              "молоток",
+              "kladivo"
+            ],
+            [
+              "гвинт",
+              "šroub"
+            ],
+            [
+              "цвях",
+              "hřebík"
+            ],
+            [
+              "подайте мені молоток",
+              "Podejte mi kladivo"
+            ]
+          ],
+          "why": "Це слова про інструменти."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dobrý den. Nářadí je tady. Kladivo a hřebík taky.",
+          "statement": "Інструменти тут.",
+          "answer": true,
+          "why": "Nářadí — інструменти."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Колега просить інструмент.",
+          "dialogue": [
+            [
+              "Kolega",
+              "Podejte mi kladivo, prosím."
+            ],
+            [
+              "Ty",
+              "Tady. Děkuju."
+            ]
+          ],
+          "right": "Ти подаєш молоток.",
+          "wrong": [
+            "Ти подаєш гвинт.",
+            "Ти відмовляєш."
+          ],
+          "why": "Podejte mi kladivo — подайте мені молоток."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «цвях».",
+          "sentence": "Potřebuju ___.",
+          "answers": [
+            "hrebik"
+          ],
+          "hint": "Шість літер, починається на h.",
+          "why": "Hřebík — цвях. Без діакритики hrebik."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти шукаєш гвинт.",
+          "sentence": "Potřebuju [šroub|hřebík].",
+          "why": "Šroub — гвинт."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти просиш молоток.",
+          "right": "Podejte mi kladivo, prosím.",
+          "wrong": [
+            "Kladivo podejte mi je, prosím.",
+            "Je podejte mi kladivo, prosím."
+          ],
+          "why": "Podejte mi kladivo — подайте мені молоток."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Інструменти тут». Почни зі слова «Nářadí».",
+          "sentence": "Nářadí je tady.",
+          "why": "Nářadí — інструменти."
+        }
+      ]
+    },
+    {
+      "title": "Дриль, пила, викрутка",
+      "goal": "Назвати електроінструмент і ручний інструмент.",
+      "repeat": [
+        "potřebuju",
+        "Promiňte",
+        "Tady je",
+        "kolega"
+      ],
+      "words": [
+        {
+          "cs": "vrtačka",
+          "uk": "дриль",
+          "say": "вртачка",
+          "exCs": "Vrtačka je nová.",
+          "exUk": "Дриль новий."
+        },
+        {
+          "cs": "pila",
+          "uk": "пила",
+          "say": "піла",
+          "exCs": "Pila je tady.",
+          "exUk": "Пила тут."
+        },
+        {
+          "cs": "šroubovák",
+          "uk": "викрутка",
+          "say": "шроубовак",
+          "exCs": "Potřebuju šroubovák.",
+          "exUk": "Мені потрібна викрутка."
+        },
+        {
+          "cs": "kleště",
+          "uk": "кліщі",
+          "say": "клешті",
+          "exCs": "Kleště jsou vlevo.",
+          "exUk": "Кліщі ліворуч."
+        },
+        {
+          "cs": "Podejte mi šroub",
+          "uk": "подайте мені гвинт",
+          "say": "подейте мі шроуб",
+          "exCs": "Podejte mi šroub, prosím.",
+          "exUk": "Подайте мені гвинт, будь ласка."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Треба просвердлити стіну. Що шукаєш?",
+          "right": "Vrtačku.",
+          "wrong": [
+            "Pilu.",
+            "Kleště."
+          ],
+          "why": "Vrtačka — дриль."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, vrtačka je nová. Pila a šroubovák jsou tady.",
+          "statement": "Дриль новий.",
+          "answer": true,
+          "why": "Vrtačka — дриль."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Колега просить гвинт.",
+          "dialogue": [
+            [
+              "Kolega",
+              "Podejte mi šroub, prosím."
+            ],
+            [
+              "Ty",
+              "Tady je šroub."
+            ]
+          ],
+          "right": "Ти подаєш гвинт.",
+          "wrong": [
+            "Ти подаєш пилу.",
+            "Ти питаєш про зарплату."
+          ],
+          "why": "Podejte mi šroub — подайте мені гвинт."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «дриль».",
+          "sentence": "Kde je ___?",
+          "answers": [
+            "vrtacka"
+          ],
+          "hint": "Сім літер, починається на v.",
+          "why": "Vrtačka — дриль. Без діакритики vrtacka."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти шукаєш викрутку.",
+          "sentence": "Potřebuju [šroubovák|pila].",
+          "why": "Šroubovák — викрутка."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти просиш гвинт.",
+          "right": "Podejte mi šroub, prosím.",
+          "wrong": [
+            "Šroub podejte mi je, prosím.",
+            "Je podejte mi šroub, prosím."
+          ],
+          "why": "Podejte mi šroub — подайте мені гвинт."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Кліщі ліворуч». Почни зі слова «Kleště».",
+          "sentence": "Kleště jsou vlevo.",
+          "why": "Kleště — кліщі."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "дриль",
+              "vrtačka"
+            ],
+            [
+              "пила",
+              "pila"
+            ],
+            [
+              "викрутка",
+              "šroubovák"
+            ],
+            [
+              "кліщі",
+              "kleště"
+            ],
+            [
+              "подайте мені гвинт",
+              "Podejte mi šroub"
+            ]
+          ],
+          "why": "Це інструменти."
+        }
+      ]
+    },
+    {
+      "title": "Закріплюємо: інструменти",
+      "goal": "Повторити інструменти й прохання подати.",
+      "repeat": [
+        "nářadí",
+        "kladivo",
+        "šroub",
+        "hřebík",
+        "vrtačka",
+        "pila",
+        "šroubovák",
+        "kleště",
+        "Podejte mi kladivo",
+        "Podejte mi šroub"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "молоток",
+              "kladivo"
+            ],
+            [
+              "цвях",
+              "hřebík"
+            ],
+            [
+              "дриль",
+              "vrtačka"
+            ],
+            [
+              "викрутка",
+              "šroubovák"
+            ],
+            [
+              "подайте мені гвинт",
+              "Podejte mi šroub"
+            ]
+          ],
+          "why": "Це слова про інструменти."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Kolega: Dobrý den. Potřebuju kladivo.",
+            "Ty: Podejte mi kladivo? Tady je.",
+            "Kolega: Děkuju. A podejte mi šroub.",
+            "Ty: Samozřejmě."
+          ],
+          "why": "Спершу молоток, потім гвинт."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «подайте мені гвинт»?",
+          "right": "Podejte mi šroub",
+          "wrong": [
+            "Podejte mi kladivo",
+            "Nářadí je tady"
+          ],
+          "why": "Podejte mi šroub — подайте мені гвинт."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, pila je tady. Kleště taky.",
+          "statement": "Пила тут.",
+          "answer": true,
+          "why": "Pila — пила."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Обери слово.",
+          "sentence": "Potřebuju [hřebík|nářadí] a kladivo.",
+          "why": "Hřebík — цвях."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «викрутка».",
+          "sentence": "Potřebuju ___.",
+          "answers": [
+            "sroubovak"
+          ],
+          "hint": "Дев’ять літер, починається на s.",
+          "why": "Šroubovák — викрутка. Без діакритики sroubovak."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти просиш молоток.",
+          "right": "Podejte mi kladivo.",
+          "wrong": [
+            "Kladivo je podejte mi.",
+            "Podejte je mi kladivo."
+          ],
+          "why": "Podejte mi kladivo — подайте мені молоток."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Мені потрібні дриль і пила». Почни зі слова «Potřebuju».",
+          "sentence": "Potřebuju vrtačku a pilu.",
+          "why": "Vrtačka — дриль, pila — пила."
+        }
+      ]
+    },
+    {
+      "title": "Цегла, бетон, пісок",
+      "goal": "Назвати будівельні матеріали й спитати, де вони.",
+      "repeat": [
+        "Promiňte",
+        "kolega",
+        "Kde je",
+        "vedle"
+      ],
+      "words": [
+        {
+          "cs": "cihla",
+          "uk": "цегла",
+          "say": "цигла",
+          "exCs": "Cihla je těžká.",
+          "exUk": "Цегла важка."
+        },
+        {
+          "cs": "beton",
+          "uk": "бетон",
+          "say": "бетон",
+          "exCs": "Beton je mokrý.",
+          "exUk": "Бетон мокрий."
+        },
+        {
+          "cs": "písek",
+          "uk": "пісок",
+          "say": "пісек",
+          "exCs": "Písek je v pytli.",
+          "exUk": "Пісок у мішку."
+        },
+        {
+          "cs": "deska",
+          "uk": "дошка",
+          "say": "деска",
+          "exCs": "Deska je dlouhá.",
+          "exUk": "Дошка довга."
+        },
+        {
+          "cs": "Kde je písek",
+          "uk": "де пісок",
+          "say": "где є пісек",
+          "exCs": "Promiňte, kde je písek?",
+          "exUk": "Вибачте, де пісок?"
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Треба замісити розчин. Що шукаєш?",
+          "right": "Kde je písek?",
+          "wrong": [
+            "Kde je deska?",
+            "Kde je cihla?"
+          ],
+          "why": "Kde je písek — де пісок."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Колега питає про пісок.",
+          "dialogue": [
+            [
+              "Kolega",
+              "Kde je písek?"
+            ],
+            [
+              "Ty",
+              "V pytli, vedle desky."
+            ]
+          ],
+          "right": "Пісок у мішку.",
+          "wrong": [
+            "Пісок на даху.",
+            "Піску немає."
+          ],
+          "why": "Písek — пісок."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «важка».",
+          "sentence": "Cihla je ___.",
+          "answers": [
+            "tezka"
+          ],
+          "hint": "П’ять літер, починається на t.",
+          "why": "Těžká — важка. Без діакритики tezka."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що бетон мокрий.",
+          "sentence": "[Beton|Deska] je mokrý.",
+          "why": "Beton — бетон."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш, де пісок.",
+          "right": "Kde je písek?",
+          "wrong": [
+            "Je kde písek?",
+            "Písek kde je je?"
+          ],
+          "why": "Kde je písek — де пісок."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дошка довга». Почни зі слова «Deska».",
+          "sentence": "Deska je dlouhá.",
+          "why": "Deska — дошка."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "цегла",
+              "cihla"
+            ],
+            [
+              "бетон",
+              "beton"
+            ],
+            [
+              "пісок",
+              "písek"
+            ],
+            [
+              "дошка",
+              "deska"
+            ],
+            [
+              "де пісок",
+              "Kde je písek"
+            ]
+          ],
+          "why": "Це матеріали."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, cihla je těžká. Beton je mokrý.",
+          "statement": "Цегла важка.",
+          "answer": true,
+          "why": "Cihla — цегла."
+        }
+      ]
+    },
+    {
+      "title": "Риштування й драбина",
+      "goal": "Назвати те, що вгорі, й попросити потримати.",
+      "repeat": [
+        "Pozor",
+        "Opatrně",
+        "Podejte mi kladivo",
+        "Kde je písek"
+      ],
+      "words": [
+        {
+          "cs": "lešení",
+          "uk": "риштування",
+          "say": "лешені",
+          "exCs": "Lešení je vysoké.",
+          "exUk": "Риштування високе."
+        },
+        {
+          "cs": "žebřík",
+          "uk": "драбина",
+          "say": "жебржік",
+          "exCs": "Žebřík je tady.",
+          "exUk": "Драбина тут."
+        },
+        {
+          "cs": "střecha",
+          "uk": "дах",
+          "say": "стршеха",
+          "exCs": "Střecha je nahoře.",
+          "exUk": "Дах нагорі."
+        },
+        {
+          "cs": "zeď",
+          "uk": "стіна",
+          "say": "зедь",
+          "exCs": "Zeď je nová.",
+          "exUk": "Стіна нова."
+        },
+        {
+          "cs": "Držte to",
+          "uk": "тримайте це",
+          "say": "држте то",
+          "exCs": "Držte to, prosím.",
+          "exUk": "Тримайте це, будь ласка."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти лізеш на драбину. Що кажеш колезі?",
+          "right": "Držte to.",
+          "wrong": [
+            "Podejte mi kladivo.",
+            "Kde je písek?"
+          ],
+          "why": "Držte to — тримайте це."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «стіна».",
+          "sentence": "Kde je ___?",
+          "answers": [
+            "zed"
+          ],
+          "hint": "Три літери, починається на z.",
+          "why": "Zeď — стіна. Без діакритики zed."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що драбина тут.",
+          "sentence": "[Žebřík|Lešení] je tady.",
+          "why": "Žebřík — драбина."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти просиш потримати.",
+          "right": "Držte to, prosím.",
+          "wrong": [
+            "To držte je, prosím.",
+            "Je držte to, prosím."
+          ],
+          "why": "Držte to — тримайте це."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Риштування високе». Почни зі слова «Lešení».",
+          "sentence": "Lešení je vysoké.",
+          "why": "Lešení — риштування."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "риштування",
+              "lešení"
+            ],
+            [
+              "драбина",
+              "žebřík"
+            ],
+            [
+              "дах",
+              "střecha"
+            ],
+            [
+              "стіна",
+              "zeď"
+            ],
+            [
+              "тримайте це",
+              "Držte to"
+            ]
+          ],
+          "why": "Це слова про висоту."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Pozor, žebřík je tady. Střecha je nahoře.",
+          "statement": "Дах нагорі.",
+          "answer": true,
+          "why": "Střecha — дах."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Колега лізе по драбині.",
+          "dialogue": [
+            [
+              "Kolega",
+              "Držte to, prosím."
+            ],
+            [
+              "Ty",
+              "Držím. Opatrně."
+            ]
+          ],
+          "right": "Ти тримаєш драбину.",
+          "wrong": [
+            "Ти йдеш геть.",
+            "Ти питаєш про обід."
+          ],
+          "why": "Držte to — тримайте це."
+        }
+      ]
+    },
+    {
+      "title": "Розмова на будові",
+      "goal": "Закріпити розмову на будові: інструмент, матеріал, висота.",
+      "repeat": [
+        "Podejte mi kladivo",
+        "Kde je písek",
+        "Držte to",
+        "lešení",
+        "Opatrně",
+        "Děkuju",
+        "Promiňte",
+        "kladivo"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Kolega: Dobrý den. Podejte mi kladivo.",
+            "Ty: Tady. Kde je písek?",
+            "Kolega: V pytli u lešení. Opatrně.",
+            "Ty: Děkuju. Držte to, prosím."
+          ],
+          "why": "Спершу інструмент, потім матеріал."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Колега просить допомоги нагорі.",
+          "dialogue": [
+            [
+              "Kolega",
+              "Držte žebřík, prosím."
+            ],
+            [
+              "Ty",
+              "Samozřejmě."
+            ]
+          ],
+          "right": "Ти допомагаєш.",
+          "wrong": [
+            "Ти відмовляєшся.",
+            "Ти питаєш ціну."
+          ],
+          "why": "Držte to — тримайте це."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дякую, тримайте драбину». Почни зі слова «Děkuju».",
+          "sentence": "Děkuju, držte žebřík.",
+          "why": "Žebřík — драбина."
+        },
+        {
+          "type": "matching",
+          "instruction": "Що скажеш?",
+          "pairs": [
+            [
+              "Просиш молоток",
+              "Podejte mi kladivo."
+            ],
+            [
+              "Питаєш про пісок",
+              "Kde je písek?"
+            ],
+            [
+              "Просиш потримати",
+              "Držte to."
+            ],
+            [
+              "Просиш бути обережним",
+              "Opatrně."
+            ]
+          ],
+          "why": "Кожна ситуація має свою фразу."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти просиш молоток.",
+          "right": "Podejte mi kladivo.",
+          "wrong": [
+            "Mi podejte je kladivo.",
+            "Je kladivo podejte mi."
+          ],
+          "why": "Podejte mi kladivo — подайте мені молоток."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, kladivo je nahoře u lešení.",
+          "statement": "Молоток біля риштування.",
+          "answer": true,
+          "why": "Lešení — риштування."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «де пісок»?",
+          "right": "Kde je písek",
+          "wrong": [
+            "Držte to",
+            "Podejte mi šroub"
+          ],
+          "why": "Kde je písek — де пісок."
+        }
+      ]
+    },
+    {
+      "title": "Метр, рулетка, рівень",
+      "goal": "Назвати інструмент для вимірювання й попросити виміряти.",
+      "repeat": [
+        "deska",
+        "Promiňte",
+        "Držte to",
+        "Prosím"
+      ],
+      "words": [
+        {
+          "cs": "metr",
+          "uk": "метр",
+          "say": "метр",
+          "exCs": "Deska má metr.",
+          "exUk": "Дошка має метр."
+        },
+        {
+          "cs": "pásmo",
+          "uk": "рулетка",
+          "say": "пасмо",
+          "exCs": "Pásmo je tady.",
+          "exUk": "Рулетка тут."
+        },
+        {
+          "cs": "vodováha",
+          "uk": "рівень",
+          "say": "водоваха",
+          "exCs": "Vodováha je nová.",
+          "exUk": "Рівень новий."
+        },
+        {
+          "cs": "měřit",
+          "uk": "міряти",
+          "say": "мержіт",
+          "exCs": "Musím měřit desku.",
+          "exUk": "Мені треба міряти дошку."
+        },
+        {
+          "cs": "Změřte to",
+          "uk": "виміряйте це",
+          "say": "змержте то",
+          "exCs": "Změřte to, prosím.",
+          "exUk": "Виміряйте це, будь ласка."
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Колега хоче знати довжину дошки. Що він каже?",
+          "right": "Změřte to.",
+          "wrong": [
+            "Držte to.",
+            "Kde je pásmo?"
+          ],
+          "why": "Změřte to — виміряйте це."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що рівень новий.",
+          "sentence": "[Vodováha|Pásmo] je nová.",
+          "why": "Vodováha — рівень."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти просиш виміряти.",
+          "right": "Změřte to, prosím.",
+          "wrong": [
+            "To změřte je, prosím.",
+            "Je změřte to, prosím."
+          ],
+          "why": "Změřte to — виміряйте це."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Дошка має метр». Почни зі слова «Deska».",
+          "sentence": "Deska má metr.",
+          "why": "Metr — метр."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "метр",
+              "metr"
+            ],
+            [
+              "рулетка",
+              "pásmo"
+            ],
+            [
+              "рівень",
+              "vodováha"
+            ],
+            [
+              "міряти",
+              "měřit"
+            ],
+            [
+              "виміряйте це",
+              "Změřte to"
+            ]
+          ],
+          "why": "Це слова про вимірювання."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, pásmo je tady. Vodováha taky.",
+          "statement": "Рулетка тут.",
+          "answer": true,
+          "why": "Pásmo — рулетка."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Шеф просить виміряти.",
+          "dialogue": [
+            [
+              "Šéf",
+              "Změřte to, prosím."
+            ],
+            [
+              "Ty",
+              "Kde je pásmo?"
+            ]
+          ],
+          "right": "Ти питаєш про рулетку.",
+          "wrong": [
+            "Ти питаєш про дриль.",
+            "Ти питаєш про обід."
+          ],
+          "why": "Pásmo — рулетка."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «міряти».",
+          "sentence": "Musím ___ desku.",
+          "answers": [
+            "merit"
+          ],
+          "hint": "П’ять літер, починається на m.",
+          "why": "Měřit — міряти. Без діакритики merit."
+        }
+      ]
+    },
+    {
+      "title": "Хто на будові",
+      "goal": "Назвати людей на будові й спитати, хто це.",
+      "repeat": [
+        "kolega",
+        "Dobrý den",
+        "Kde je",
+        "nahoře"
+      ],
+      "words": [
+        {
+          "cs": "zedník",
+          "uk": "муляр",
+          "say": "зедник",
+          "exCs": "Zedník je nahoře.",
+          "exUk": "Муляр нагорі."
+        },
+        {
+          "cs": "stavbyvedoucí",
+          "uk": "виконроб",
+          "say": "ставбиведоуці",
+          "exCs": "Stavbyvedoucí je tady.",
+          "exUk": "Виконроб тут."
+        },
+        {
+          "cs": "elektrikář",
+          "uk": "електрик",
+          "say": "електрікарж",
+          "exCs": "Elektrikář je v domě.",
+          "exUk": "Електрик у будинку."
+        },
+        {
+          "cs": "instalatér",
+          "uk": "сантехнік",
+          "say": "інсталатер",
+          "exCs": "Instalatér je v koupelně.",
+          "exUk": "Сантехнік у ванній."
+        },
+        {
+          "cs": "Kdo je zedník",
+          "uk": "хто муляр",
+          "say": "кдо є зедник",
+          "exCs": "Promiňte, kdo je zedník?",
+          "exUk": "Вибачте, хто муляр?"
+        }
+      ],
+      "tasks": [
+        {
+          "type": "single_choice",
+          "instruction": "Ти новий і шукаєш муляра. Що питаєш?",
+          "right": "Kdo je zedník?",
+          "wrong": [
+            "Kdo je elektrikář?",
+            "Kde je pásmo?"
+          ],
+          "why": "Kdo je zedník — хто муляр."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш, хто муляр.",
+          "right": "Kdo je zedník?",
+          "wrong": [
+            "Je kdo zedník?",
+            "Zedník kdo je je?"
+          ],
+          "why": "Kdo je zedník — хто муляр."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Виконроб тут». Почни зі слова «Stavbyvedoucí».",
+          "sentence": "Stavbyvedoucí je tady.",
+          "why": "Stavbyvedoucí — виконроб."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "муляр",
+              "zedník"
+            ],
+            [
+              "виконроб",
+              "stavbyvedoucí"
+            ],
+            [
+              "електрик",
+              "elektrikář"
+            ],
+            [
+              "сантехнік",
+              "instalatér"
+            ],
+            [
+              "хто муляр",
+              "Kdo je zedník"
+            ]
+          ],
+          "why": "Це люди на будові."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Dobrý den. Zedník je nahoře. Stavbyvedoucí je tady.",
+          "statement": "Виконроб тут.",
+          "answer": true,
+          "why": "Stavbyvedoucí — виконроб."
+        },
+        {
+          "type": "dialogue_choose_reply",
+          "instruction": "Ти шукаєш сантехніка.",
+          "dialogue": [
+            [
+              "Ty",
+              "Kde je instalatér?"
+            ],
+            [
+              "Kolega",
+              "V koupelně."
+            ]
+          ],
+          "right": "Сантехнік у ванній.",
+          "wrong": [
+            "Сантехнік на даху.",
+            "Сантехніка немає."
+          ],
+          "why": "Instalatér — сантехнік."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «муляр».",
+          "sentence": "Kdo je ___?",
+          "answers": [
+            "zednik"
+          ],
+          "hint": "Шість літер, починається на z.",
+          "why": "Zedník — муляр. Без діакритики zednik."
+        },
+        {
+          "type": "dropdown_blank",
+          "instruction": "Ти кажеш, що електрик у будинку.",
+          "sentence": "[Elektrikář|Zedník] je v domě.",
+          "why": "Elektrikář — електрик."
+        }
+      ]
+    },
+    {
+      "title": "З життя: список, SMS і чат",
+      "goal": "Прочитати список матеріалів, SMS від виконроба й чат із колегою.",
+      "repeat": [
+        "písek",
+        "lešení",
+        "žebřík",
+        "Podejte mi kladivo",
+        "Držte to",
+        "Děkuju",
+        "Promiňte",
+        "cihla"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "real_document",
+          "instruction": "Прочитай список матеріалів.",
+          "title": "Materiál na stavbu",
+          "fields": [
+            [
+              "Cihla",
+              "deset"
+            ],
+            [
+              "Písek",
+              "pytel"
+            ],
+            [
+              "Deska",
+              "dvě"
+            ]
+          ],
+          "question": "Що написано про písek?",
+          "right": "мішок",
+          "wrong": [
+            "десять",
+            "дві"
+          ],
+          "why": "Písek — пісок. Pytel — мішок."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай SMS від виконроба.",
+          "sender": "Stavbyvedoucí (SMS)",
+          "body": "Dobrý den! Zítra ráno lešení a žebřík. Přineste helmu a rukavice. Děkuju.",
+          "question": "Що треба принести?",
+          "right": "каску й рукавиці",
+          "wrong": [
+            "молоток і цвяхи",
+            "дриль і пилу"
+          ],
+          "why": "Helma a rukavice — каска й рукавиці."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "У списку «Deska». Що це?",
+          "right": "дошка",
+          "wrong": [
+            "цегла",
+            "пісок"
+          ],
+          "why": "Deska — дошка."
+        },
+        {
+          "type": "matching",
+          "instruction": "З’єднай слово з перекладом.",
+          "pairs": [
+            [
+              "цегла",
+              "cihla"
+            ],
+            [
+              "пісок",
+              "písek"
+            ],
+            [
+              "драбина",
+              "žebřík"
+            ],
+            [
+              "молоток",
+              "kladivo"
+            ]
+          ],
+          "why": "Це слова з будови."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти просиш потримати драбину.",
+          "right": "Držte žebřík, prosím.",
+          "wrong": [
+            "Žebřík držte je, prosím.",
+            "Je držte žebřík, prosím."
+          ],
+          "why": "Držte to — тримайте це."
+        },
+        {
+          "type": "real_message",
+          "instruction": "Прочитай чат із колегою.",
+          "sender": "Kolega (chat)",
+          "body": "Ahoj! Podejte mi kladivo a hřebíky. Držte žebřík.",
+          "question": "Що просить колега?",
+          "right": "подати молоток",
+          "wrong": [
+            "виміряти стіну",
+            "принести пісок"
+          ],
+          "why": "Podejte mi kladivo — подайте мені молоток."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, zítra je lešení. Přineste žebřík.",
+          "statement": "Завтра будуть риштування.",
+          "answer": true,
+          "why": "Lešení — риштування."
+        }
+      ]
+    },
+    {
+      "title": "Гра: будова",
+      "goal": "Закріпити все про будову в грі.",
+      "repeat": [
+        "Podejte mi kladivo",
+        "Kde je písek",
+        "Držte to",
+        "Změřte to",
+        "Kdo je zedník",
+        "Děkuju",
+        "Promiňte"
+      ],
+      "words": [],
+      "tasks": [
+        {
+          "type": "matching",
+          "instruction": "Кіт сусіда пошарпав накладну. З’єднай.",
+          "pairs": [
+            [
+              "подайте мені молоток",
+              "Podejte mi kladivo"
+            ],
+            [
+              "де пісок",
+              "Kde je písek"
+            ],
+            [
+              "тримайте це",
+              "Držte to"
+            ],
+            [
+              "виміряйте це",
+              "Změřte to"
+            ],
+            [
+              "хто муляр",
+              "Kdo je zedník"
+            ]
+          ],
+          "why": "Це фрази з будови."
+        },
+        {
+          "type": "dialogue_order",
+          "instruction": "Віднови порядок реплік.",
+          "lines": [
+            "Ty: Dobrý den. Kdo je zedník?",
+            "Kolega: Je nahoře u lešení.",
+            "Ty: Děkuju. Podejte mi kladivo.",
+            "Kolega: Tady. Opatrně."
+          ],
+          "why": "Спершу питання, потім прохання."
+        },
+        {
+          "type": "single_choice",
+          "instruction": "Яка фраза означає «виміряйте це»?",
+          "right": "Změřte to",
+          "wrong": [
+            "Držte to",
+            "Kde je písek"
+          ],
+          "why": "Změřte to — виміряйте це."
+        },
+        {
+          "type": "true_false",
+          "instruction": "Прочитай і виріши: правда чи неправда.",
+          "text": "Promiňte, vrtačka je nová. Kleště jsou vlevo.",
+          "statement": "Дриль новий.",
+          "answer": true,
+          "why": "Vrtačka — дриль."
+        },
+        {
+          "type": "natural_phrase",
+          "instruction": "Яка фраза найприродніша?",
+          "situation": "Ти питаєш, де пісок.",
+          "right": "Kde je písek?",
+          "wrong": [
+            "Písek je kde je?",
+            "Je písek kde?"
+          ],
+          "why": "Kde je písek — де пісок."
+        },
+        {
+          "type": "word_bank",
+          "instruction": "Встав слова з банку. Одне слово зайве.",
+          "sentences": [
+            "Podejte mi {kladivo}.",
+            "Kde je {písek}?",
+            "{Držte} to."
+          ],
+          "extra": [
+            "kamion"
+          ],
+          "why": "Kladivo — молоток, písek — пісок, držte to — тримайте це."
+        },
+        {
+          "type": "sentence_builder",
+          "instruction": "Склади речення.",
+          "context": "Скажи: «Вибачте, виміряйте це». Почни зі слова «Promiňte».",
+          "sentence": "Promiňte, změřte to, prosím.",
+          "why": "Změřte to — виміряйте це."
+        },
+        {
+          "type": "fill_blank",
+          "instruction": "Напиши слово «драбина».",
+          "sentence": "Držte ___.",
+          "answers": [
+            "zebrik"
+          ],
+          "hint": "Шість літер, починається на z.",
+          "why": "Žebřík — драбина. Без діакритики zebrik."
+        }
+      ]
+    }
+  ]
+}
