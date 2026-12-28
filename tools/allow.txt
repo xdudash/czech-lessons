@@ -1414,3 +1414,15 @@ hrad
 namesti
 поліцейська
 Поліцейська
+ulice
+zastavka
+jizdenku
+kartu
+dvere
+kolo
+silnici
+spoj
+elektrokoloběžka
+Elektrokoloběžka
+электросамокат
+Электросамокат
