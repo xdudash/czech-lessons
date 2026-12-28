@@ -1341,3 +1341,9 @@ deskovky
 znamky
 пазлы
 board
+svalovka
+svalovku
+forme
+strecink
+віджиматися
+крепатура
