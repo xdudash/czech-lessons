@@ -793,3 +793,7 @@ lepsi
 objednani
 ресепшене
 vari
+hrat
+obrazek
+доганялки
+малюнок
