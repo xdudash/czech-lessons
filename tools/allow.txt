@@ -702,3 +702,6 @@ pozdeji
 prochazka
 vedet
 закупиться
+horecku
+lek
+rana
