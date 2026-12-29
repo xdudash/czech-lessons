@@ -2293,3 +2293,11 @@ zpravu
 pravopis
 dopis
 zprava
+termin
+patku
+funguje
+otazky
+chyb
+kurzu
+skupina
+prace
