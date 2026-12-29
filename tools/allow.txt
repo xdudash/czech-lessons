@@ -2140,3 +2140,11 @@ autora
 knize
 kniha
 klub
+kvartet
+solo
+nastroj
+podiem
+rana
+pisnicka
+vecer
+koncert
