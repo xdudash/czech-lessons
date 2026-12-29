@@ -2362,3 +2362,11 @@ stari
 prikaz
 kvalita
 akci
+reference
+stres
+slabiny
+prace
+volno
+kolegou
+pohovor
+kultura
