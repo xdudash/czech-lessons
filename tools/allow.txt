@@ -2236,3 +2236,11 @@ vam
 vedet
 krasne
 pomuzu
+hrdy
+moc
+misto
+znovu
+dokonale
+kazdy
+stranka
+kritika
