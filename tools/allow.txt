@@ -2789,3 +2789,11 @@ dopis
 rodiny
 dum
 odvaze
+konec
+hlas
+zacatku
+pozor
+jinak
+myslenka
+rec
+kontakt
