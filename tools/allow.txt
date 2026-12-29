@@ -2045,3 +2045,11 @@ suvenyru
 cene
 lehatko
 турагентстве
+koreni
+doma
+kroj
+vecere
+prostor
+domove
+jinym
+rodina
