@@ -2387,3 +2387,10 @@ opakovani
 vareni
 motivace
 бакалаврская
+dochazka
+deti
+kamarady
+online
+skole
+vek
+skolou
