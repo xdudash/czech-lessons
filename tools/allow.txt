@@ -2104,3 +2104,11 @@ vydech
 duvery
 starosti
 smich
+ulicich
+minute
+vitezstvi
+dres
+stadion
+hry
+set
+medaile
