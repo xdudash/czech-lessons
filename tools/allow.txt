@@ -2394,3 +2394,10 @@ online
 skole
 vek
 skolou
+krve
+spanek
+testu
+zubu
+rany
+nemocneho
+pohoda
