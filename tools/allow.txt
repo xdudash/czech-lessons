@@ -1899,3 +1899,12 @@ smich
 postylce
 plavat
 пустушка
+tuzka
+cestiny
+dvore
+knizka
+zak
+skolu
+zvoneni
+tabule
+casy
