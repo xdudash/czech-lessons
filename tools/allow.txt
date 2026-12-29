@@ -2423,3 +2423,10 @@ hospodu
 nepije
 doba
 restauraci
+nadrazi
+tura
+zpet
+cestu
+mestem
+vecer
+horecka
