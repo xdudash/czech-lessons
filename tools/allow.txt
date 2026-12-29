@@ -2019,3 +2019,11 @@ hospoda
 domu
 kachny
 obchod
+mapa
+znacka
+setkani
+ceste
+zazitek
+kufr
+cest
+hor
