@@ -2201,3 +2201,12 @@ sucho
 silnice
 vitr
 tyden
+vedouci
+uctence
+dvakrat
+pozdeji
+hned
+zkusenost
+stiznost
+vedoucim
+vyrobek
