@@ -2370,3 +2370,11 @@ volno
 kolegou
 pohovor
 kultura
+udaje
+tymu
+tempo
+vcas
+kolegy
+klientovi
+pondeli
+tym
