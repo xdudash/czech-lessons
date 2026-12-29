@@ -1908,3 +1908,10 @@ skolu
 zvoneni
 tabule
 casy
+prace
+plat
+bonusy
+smlouva
+praci
+podnikat
+cil
