@@ -2797,3 +2797,11 @@ jinak
 myslenka
 rec
 kontakt
+slovnik
+tvar
+slova
+mladych
+cestine
+chyba
+clovek
+radky
