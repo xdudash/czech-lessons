@@ -2512,3 +2512,14 @@ kvetiny
 ockovani
 park
 гука
+linka
+kupon
+tramvaj
+stanice
+chodce
+ulice
+mesta
+trati
+Парковочная
+велополоса
+парковочная
