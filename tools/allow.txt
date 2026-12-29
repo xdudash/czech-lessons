@@ -1969,3 +1969,15 @@ auto
 smlouvy
 Прострочка
 прострочку
+byt
+vyhledem
+bytu
+zahradou
+metr
+dome
+puda
+Гарсоньєра
+гарсоньєра
+Гарсоньерка
+гарсоньерка
+риелтор
