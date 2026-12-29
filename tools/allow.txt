@@ -2148,3 +2148,11 @@ rana
 pisnicka
 vecer
 koncert
+novinach
+web
+regionu
+redaktor
+informace
+clankem
+zprava
+debata
