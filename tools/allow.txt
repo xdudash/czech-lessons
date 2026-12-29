@@ -2540,3 +2540,10 @@ streamovat
 интернет-банкинг
 банкинг
 вайфае
+zpravy
+hostem
+regionu
+medii
+parlament
+platy
+energii
