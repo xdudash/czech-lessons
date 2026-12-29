@@ -2643,3 +2643,12 @@ dopis
 sousedum
 відправкою
 отправкой
+slovo
+posnamky
+poznamky
+navod
+zpravu
+mapu
+radky
+zpravu
+textu
