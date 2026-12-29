@@ -2633,3 +2633,13 @@ plany
 vtip
 nazor
 chybu
+zakonceni
+pozvanku
+dokument
+spojky
+uradu
+pribeh
+dopis
+sousedum
+відправкою
+отправкой
