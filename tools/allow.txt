@@ -2590,3 +2590,11 @@ knihy
 knihu
 stranky
 mesice
+tridu
+usmevem
+vtipalek
+vtip
+pokazi
+hricka
+deti
+humor
