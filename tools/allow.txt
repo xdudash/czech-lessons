@@ -2805,3 +2805,11 @@ cestine
 chyba
 clovek
 radky
+plany
+termin
+kamarady
+novinky
+nekoho
+schuzku
+problem
+dnesek
