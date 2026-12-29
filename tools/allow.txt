@@ -2252,3 +2252,11 @@ trapne
 chut
 radost
 vztek
+dokazat
+noveho
+venkove
+cestu
+lidi
+zacit
+cil
+priorita
