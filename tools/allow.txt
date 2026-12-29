@@ -2011,3 +2011,11 @@ namesti
 mesta
 ulice
 mesto
+zver
+dvore
+jablek
+statek
+hospoda
+domu
+kachny
+obchod
