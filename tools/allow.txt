@@ -2286,3 +2286,10 @@ lide
 rekl
 myslite
 vyhoda
+odpoved
+kopii
+dovolene
+zpravu
+pravopis
+dopis
+zprava
