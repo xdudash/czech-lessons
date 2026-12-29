@@ -1853,3 +1853,9 @@ ticho
 clovek
 lety
 humor
+zahranici
+fotka
+chybi
+usmirime
+noci
+oslavili
