@@ -2652,3 +2652,11 @@ mapu
 radky
 zpravu
 textu
+materialy
+odpovedi
+plakat
+meste
+prace
+rodine
+pruzkum
+uspech
