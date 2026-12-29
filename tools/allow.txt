@@ -1949,3 +1949,12 @@ dress
 імейл
 дресс
 имейл
+prijem
+vydaje
+rezerva
+cena
+nakupech
+zustatek
+rozpocet
+penezence
+банкомата
