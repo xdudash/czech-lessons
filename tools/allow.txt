@@ -2006,3 +2006,8 @@ pes
 Керуючий
 гавкаючий
 керуючий
+metro
+namesti
+mesta
+ulice
+mesto
