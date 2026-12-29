@@ -2781,3 +2781,11 @@ praci
 pritel
 castejí
 casteji
+host
+mapa
+zapletka
+minulosti
+dopis
+rodiny
+dum
+odvaze
