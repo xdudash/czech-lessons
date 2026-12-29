@@ -1958,3 +1958,14 @@ zustatek
 rozpocet
 penezence
 банкомата
+pujcka
+pomalu
+bance
+platba
+kontroly
+smlouvu
+vraceni
+auto
+smlouvy
+Прострочка
+прострочку
